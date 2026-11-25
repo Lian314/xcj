@@ -1,0 +1,486 @@
+[
+  {
+    "scriptId": "DQ01_MILKTEA_DAILY",
+    "chapter": "DQ01",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_DQ01_WANGRUOLI",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "日常委托 DQ01 · 绝情奶茶试喝配料",
+        "bannerSubtitle": "零等待即时刷新 · 赚取星石与特调奶茶"
+      },
+      {
+        "op": "SAY",
+        "speaker": "王若离",
+        "portrait": "npc_wangruoli",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哟，天涯来得正好！我刚研发了一款「星隙草药波波奶茶」新配方，正缺人帮忙试喝调比例顺便搬两箱灵草呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "试喝新口味我第一个举手！只要不放十倍苦瓜汁就行！"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "选择协助王若离完成今日奶茶试喝委托的方式：",
+        "options": [
+          {
+            "id": "dq01_sweet",
+            "text": "建议加三分糖少冰配桂花蜜，主打现世大学生最爱口感！",
+            "effects": [
+              {
+                "op": "GRANT_REWARD",
+                "gold": 600,
+                "starStone": 5,
+                "itemId": "ITEM_TARO_MILKTEA",
+                "qty": 2
+              },
+              {
+                "op": "ADVANCE_QUEST",
+                "questId": "DQ01",
+                "toStage": 3
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "王若离",
+                "portrait": "npc_wangruoli",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "好主意！刚上架三分钟就卖爆了！这5颗星石和两杯刚做好的奶茶拿去补状态！"
+              }
+            ]
+          },
+          {
+            "id": "dq01_herb",
+            "text": "加入少许醒神草药微苦回甘，做成早八续命爆款！",
+            "effects": [
+              {
+                "op": "GRANT_REWARD",
+                "gold": 650,
+                "starStone": 5,
+                "itemId": "ITEM_HERB_TEA",
+                "qty": 2
+              },
+              {
+                "op": "ADVANCE_QUEST",
+                "questId": "DQ01",
+                "toStage": 3
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "王若离",
+                "portrait": "npc_wangruoli",
+                "emotion": "smug",
+                "side": "RIGHT",
+                "text": "绝！江海大学熬夜写代码的同学们直接下单五十杯！报酬收好，随时欢迎再来打工！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "DQ02_SUBWAY_DAILY",
+    "chapter": "DQ02",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_DQ02_WEIYUEYAN",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "日常委托 DQ02 · 地铁夜班清障",
+        "bannerSubtitle": "清理星隙游荡怪 · 丰厚经验与升级丹药"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "方天涯，今晚七号线延长线又渗进来一批星隙游荡怪，快影响到明早头班车发车了！帮我一起清一波，报酬从优！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "没问题危月燕姐，顺手练级赚零花钱！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B41",
+        "allowFlee": true,
+        "canLose": true
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "漂亮！轨道畅通无阻！这是今天的夜班清障补贴和恢复丹药，收好！"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 800,
+        "starStone": 4,
+        "itemId": "ITEM_BIG_HP_PILL",
+        "qty": 2
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "DQ02",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "DQ03_SNACK_DAILY",
+    "chapter": "DQ03",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_DQ03_SHIHUOZHU",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "日常委托 DQ03 · 星宿投喂快递单",
+        "bannerSubtitle": "给群里嘴馋星宿送现世零食 · 赚取零食大礼包"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "方少侠！群里房日兔喊着要胡萝卜汁、娄金狗喊着要烤冷面、虚日鼠喊着要肥宅快乐水——帮我跑一趟星宿零食闪送呗！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "好嘞猪哥，咱们这群星宿一个比一个会享受现世美食！"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "优先给哪组星宿派送今日特惠零食？",
+        "options": [
+          {
+            "id": "dq03_pack_a",
+            "text": "派送胡萝卜汁 + 冰可乐（房日兔 & 虚日鼠狂喜）",
+            "effects": [
+              {
+                "op": "GRANT_REWARD",
+                "gold": 500,
+                "starStone": 4,
+                "itemId": "ITEM_CARROT_DRINK",
+                "qty": 2
+              },
+              {
+                "op": "ADVANCE_QUEST",
+                "questId": "DQ03",
+                "toStage": 3
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "室火猪",
+                "portrait": "xx_xx16",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "五星好评秒到账！兔大姐还多塞了两瓶胡萝卜能量棒给你，快去星盘里投喂补AP吧！"
+              }
+            ]
+          },
+          {
+            "id": "dq03_pack_b",
+            "text": "派送炭火烤五花 + 烤冷面（娄金狗 & 尾火虎狂喜）",
+            "effects": [
+              {
+                "op": "GRANT_REWARD",
+                "gold": 500,
+                "starStone": 4,
+                "itemId": "ITEM_ROAST_PORK",
+                "qty": 2
+              },
+              {
+                "op": "ADVANCE_QUEST",
+                "questId": "DQ03",
+                "toStage": 3
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "室火猪",
+                "portrait": "xx_xx16",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "香迷糊了！大金毛感动得直摇尾巴，多余两串烤五花归你啦！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "DQ04_MINING_DAILY",
+    "chapter": "DQ04",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_DQ04_XURISHU",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "日常委托 DQ04 · 机房挖矿反制",
+        "bannerSubtitle": "击退归墟残余数据卫兵 · 高额金钱与强化金属"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "气死本鼠了！归墟那帮残余傀儡半夜偷偷摸回云海机房挂脚本挖矿，害我打游戏延迟飙到460ms！天涯，帮我物理拔掉它们的网线！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "干掉高延迟罪魁祸首，义不容辞！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B42",
+        "allowFlee": true,
+        "canLose": true
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "延迟降回8ms啦！！这是从它们兜里缴获的高额悬赏金和精炼星金，拿去工坊强化武器吧！"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1500,
+        "starStone": 5,
+        "itemId": "MAT_GOLD_2",
+        "qty": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "DQ04",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "DQ05_FENGDU_DAILY",
+    "chapter": "DQ05",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_DQ05_FENGDU_CLERK",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "日常委托 DQ05 · 鄷都错单纠偏",
+        "bannerSubtitle": "清理幽冥乱流怪 · 顶级阴阳锻造素材"
+      },
+      {
+        "op": "SAY",
+        "speaker": "店员",
+        "portrait": "npc_clerk",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "方大侠救场呀！今天鄷都自助叫号机卡纸，几只幽冥乱流怪趁乱把排队的号码牌叼跑了！麻烦帮我们清一波乱流！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "小事一桩，顺便赚点高阶星火碎片回去锻造神兵。"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B43",
+        "allowFlee": true,
+        "canLose": true
+      },
+      {
+        "op": "SAY",
+        "speaker": "店员",
+        "portrait": "npc_clerk",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太感谢了！叫号大屏恢复正常！这是阎罗殿财务处核发的顶级星火锻造素材和润元丹药！"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1800,
+        "starStone": 6,
+        "itemId": "MAT_STARFIRE_SHARD",
+        "qty": 2
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "DQ05",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "DQ06_TREASURE_DAILY",
+    "chapter": "DQ06",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_DQ06_FANGRITU",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "日常委托 DQ06 · 星隙寻宝雷达",
+        "bannerSubtitle": "房日兔星瞳探宝 · 赢取珍稀灵丹与星石"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哼哼，本群主的耳朵雷达刚扫到江海市星隙里刷新了一批游离宝气！方天涯，选个方位开雷达扫宝，保证不走空！"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "指挥房日兔将星隙寻宝雷达对准哪个方向？",
+        "options": [
+          {
+            "id": "dq06_campus",
+            "text": "扫描江海大学银杏林与星隙夹层（偏重回血回蓝补给）",
+            "effects": [
+              {
+                "op": "GRANT_REWARD",
+                "gold": 1000,
+                "starStone": 6,
+                "itemId": "ITEM_BIG_MP_PILL",
+                "qty": 2
+              },
+              {
+                "op": "ADVANCE_QUEST",
+                "questId": "DQ06",
+                "toStage": 3
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "房日兔",
+                "portrait": "xx_xx00",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "嘀嘀嘀——中大奖啦！挖出两瓶仙元散加六颗星石，全归咱们小队！"
+              }
+            ]
+          },
+          {
+            "id": "dq06_rift",
+            "text": "深度扫描星隙深处高能点（偏重稀缺星动丹与强化星石）",
+            "effects": [
+              {
+                "op": "GRANT_REWARD",
+                "gold": 1200,
+                "starStone": 8,
+                "itemId": "ITEM_STAR_PILL_1",
+                "qty": 1
+              },
+              {
+                "op": "ADVANCE_QUEST",
+                "questId": "DQ06",
+                "toStage": 3
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "房日兔",
+                "portrait": "xx_xx00",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "哇塞欧皇附体！！扫出一颗星动丹外加八颗星石！记得随时再来找本大姐开雷达！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  }
+]

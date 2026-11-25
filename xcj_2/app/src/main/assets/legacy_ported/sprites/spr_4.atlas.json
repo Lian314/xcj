@@ -1,0 +1,779 @@
+{
+    "legacySprId": 4,
+    "actionCount": 17,
+    "frameCount": 57,
+    "frames": [
+        {
+            "frameIndex": 0,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f0.png"
+        },
+        {
+            "frameIndex": 1,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f1.png"
+        },
+        {
+            "frameIndex": 2,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f2.png"
+        },
+        {
+            "frameIndex": 3,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f3.png"
+        },
+        {
+            "frameIndex": 4,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f4.png"
+        },
+        {
+            "frameIndex": 5,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f5.png"
+        },
+        {
+            "frameIndex": 6,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f6.png"
+        },
+        {
+            "frameIndex": 7,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f7.png"
+        },
+        {
+            "frameIndex": 8,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f8.png"
+        },
+        {
+            "frameIndex": 9,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f9.png"
+        },
+        {
+            "frameIndex": 10,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f10.png"
+        },
+        {
+            "frameIndex": 11,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f11.png"
+        },
+        {
+            "frameIndex": 12,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f12.png"
+        },
+        {
+            "frameIndex": 13,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f13.png"
+        },
+        {
+            "frameIndex": 14,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f14.png"
+        },
+        {
+            "frameIndex": 15,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f15.png"
+        },
+        {
+            "frameIndex": 16,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f16.png"
+        },
+        {
+            "frameIndex": 17,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f17.png"
+        },
+        {
+            "frameIndex": 18,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f18.png"
+        },
+        {
+            "frameIndex": 19,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f19.png"
+        },
+        {
+            "frameIndex": 20,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f20.png"
+        },
+        {
+            "frameIndex": 21,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f21.png"
+        },
+        {
+            "frameIndex": 22,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f22.png"
+        },
+        {
+            "frameIndex": 23,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f23.png"
+        },
+        {
+            "frameIndex": 24,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f24.png"
+        },
+        {
+            "frameIndex": 25,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f25.png"
+        },
+        {
+            "frameIndex": 26,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f26.png"
+        },
+        {
+            "frameIndex": 27,
+            "width": 78,
+            "height": 90,
+            "anchorX": 0,
+            "anchorY": 22,
+            "fileName": "spr_4_f27.png"
+        },
+        {
+            "frameIndex": 28,
+            "width": 76,
+            "height": 76,
+            "anchorX": 0,
+            "anchorY": 8,
+            "fileName": "spr_4_f28.png"
+        },
+        {
+            "frameIndex": 29,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f29.png"
+        },
+        {
+            "frameIndex": 30,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f30.png"
+        },
+        {
+            "frameIndex": 31,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f31.png"
+        },
+        {
+            "frameIndex": 32,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f32.png"
+        },
+        {
+            "frameIndex": 33,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f33.png"
+        },
+        {
+            "frameIndex": 34,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f34.png"
+        },
+        {
+            "frameIndex": 35,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f35.png"
+        },
+        {
+            "frameIndex": 36,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f36.png"
+        },
+        {
+            "frameIndex": 37,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f37.png"
+        },
+        {
+            "frameIndex": 38,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f38.png"
+        },
+        {
+            "frameIndex": 39,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f39.png"
+        },
+        {
+            "frameIndex": 40,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f40.png"
+        },
+        {
+            "frameIndex": 41,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f41.png"
+        },
+        {
+            "frameIndex": 42,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f42.png"
+        },
+        {
+            "frameIndex": 43,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f43.png"
+        },
+        {
+            "frameIndex": 44,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f44.png"
+        },
+        {
+            "frameIndex": 45,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f45.png"
+        },
+        {
+            "frameIndex": 46,
+            "width": 68,
+            "height": 78,
+            "anchorX": 0,
+            "anchorY": 10,
+            "fileName": "spr_4_f46.png"
+        },
+        {
+            "frameIndex": 47,
+            "width": 72,
+            "height": 78,
+            "anchorX": 0,
+            "anchorY": 10,
+            "fileName": "spr_4_f47.png"
+        },
+        {
+            "frameIndex": 48,
+            "width": 76,
+            "height": 78,
+            "anchorX": 0,
+            "anchorY": 10,
+            "fileName": "spr_4_f48.png"
+        },
+        {
+            "frameIndex": 49,
+            "width": 72,
+            "height": 78,
+            "anchorX": 0,
+            "anchorY": 10,
+            "fileName": "spr_4_f49.png"
+        },
+        {
+            "frameIndex": 50,
+            "width": 68,
+            "height": 78,
+            "anchorX": 0,
+            "anchorY": 10,
+            "fileName": "spr_4_f50.png"
+        },
+        {
+            "frameIndex": 51,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f51.png"
+        },
+        {
+            "frameIndex": 52,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f52.png"
+        },
+        {
+            "frameIndex": 53,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f53.png"
+        },
+        {
+            "frameIndex": 54,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f54.png"
+        },
+        {
+            "frameIndex": 55,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f55.png"
+        },
+        {
+            "frameIndex": 56,
+            "width": 68,
+            "height": 68,
+            "anchorX": 0,
+            "anchorY": 0,
+            "fileName": "spr_4_f56.png"
+        }
+    ],
+    "actions": [
+        [
+            1,
+            29,
+            1,
+            30,
+            1,
+            31,
+            1,
+            32,
+            1,
+            33,
+            1,
+            34,
+            1,
+            35,
+            1,
+            36
+        ],
+        [
+            4,
+            0,
+            4,
+            1,
+            4,
+            0,
+            4,
+            1
+        ],
+        [
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            3
+        ],
+        [
+            2,
+            4,
+            2,
+            5,
+            2,
+            4,
+            2,
+            5,
+            2,
+            4,
+            2,
+            5,
+            2,
+            4,
+            2,
+            5
+        ],
+        [
+            2,
+            11,
+            2,
+            12,
+            2,
+            11,
+            2,
+            12,
+            2,
+            11,
+            2,
+            12,
+            2,
+            11,
+            2,
+            12
+        ],
+        [
+            1,
+            25,
+            1,
+            26,
+            1,
+            25,
+            1,
+            26,
+            1,
+            25,
+            1,
+            26,
+            2,
+            27,
+            2,
+            28,
+            2,
+            27,
+            2,
+            28,
+            2,
+            28
+        ],
+        [
+            2,
+            21,
+            2,
+            20,
+            2,
+            19,
+            2,
+            20,
+            2,
+            21,
+            2,
+            20,
+            2,
+            19,
+            2,
+            20
+        ],
+        [
+            2,
+            22,
+            2,
+            23,
+            2,
+            23,
+            6,
+            24
+        ],
+        [
+            3,
+            13,
+            3,
+            14,
+            10,
+            15
+        ],
+        [
+            4,
+            8,
+            4,
+            9,
+            8,
+            10
+        ],
+        [
+            2,
+            6,
+            2,
+            7,
+            2,
+            6,
+            2,
+            7,
+            2,
+            6,
+            2,
+            7,
+            2,
+            6,
+            2,
+            7
+        ],
+        [
+            2,
+            16,
+            2,
+            17,
+            2,
+            18,
+            2,
+            16,
+            2,
+            17,
+            2,
+            18,
+            2,
+            16,
+            2,
+            17
+        ],
+        [
+            2,
+            39,
+            2,
+            37,
+            2,
+            38,
+            2,
+            39,
+            2,
+            37,
+            2,
+            38,
+            2,
+            39,
+            2,
+            37
+        ],
+        [
+            1,
+            40,
+            1,
+            41,
+            1,
+            40,
+            1,
+            41,
+            1,
+            40,
+            1,
+            41,
+            1,
+            40,
+            1,
+            41,
+            1,
+            40,
+            1,
+            41,
+            1,
+            40,
+            1,
+            41,
+            1,
+            40,
+            1,
+            41,
+            1,
+            40,
+            1,
+            41
+        ],
+        [
+            2,
+            42,
+            1,
+            43,
+            2,
+            42,
+            1,
+            43,
+            3,
+            42,
+            1,
+            44,
+            6,
+            45
+        ],
+        [
+            1,
+            46,
+            1,
+            47,
+            1,
+            47,
+            1,
+            47,
+            1,
+            48,
+            1,
+            48,
+            1,
+            49,
+            1,
+            49,
+            1,
+            50,
+            1,
+            50,
+            1,
+            49,
+            1,
+            49,
+            1,
+            48,
+            1,
+            48,
+            1,
+            46
+        ],
+        [
+            2,
+            51,
+            2,
+            52,
+            2,
+            51,
+            2,
+            52,
+            2,
+            53,
+            1,
+            54,
+            1,
+            55,
+            1,
+            55,
+            1,
+            56,
+            1,
+            56
+        ]
+    ],
+    "viewRect": [
+        0,
+        -11,
+        36,
+        34
+    ]
+}

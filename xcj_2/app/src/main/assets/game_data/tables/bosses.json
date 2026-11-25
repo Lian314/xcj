@@ -1,0 +1,4453 @@
+[
+  {
+    "id": "B00",
+    "name": "星隙巡察傀儡·试用版",
+    "level": 3,
+    "maxHp": 648,
+    "pAtk": 73,
+    "pDef": 61,
+    "mAtk": 73,
+    "mDef": 61,
+    "spd": 39,
+    "maxShield": 2,
+    "weaknesses": [
+      "PHYSICAL",
+      "YANG"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M00",
+    "roomId": "S00:R02",
+    "spriteId": "boss_b00",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_01",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_02": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 2,
+        "onEnterEvent": "PHASE2_B00",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_01",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_01": 35,
+              "SK_EN_02": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 490,
+    "goldReward": 375,
+    "starStoneReward": 3,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B01",
+    "name": "失控·娄金狗",
+    "level": 8,
+    "maxHp": 1756,
+    "pAtk": 144,
+    "pDef": 120,
+    "mAtk": 144,
+    "mDef": 120,
+    "spd": 64,
+    "maxShield": 3,
+    "weaknesses": [
+      "WOOD",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M01",
+    "roomId": "S01:R02",
+    "spriteId": "boss_b01",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LOU_GOLD",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_02": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 3,
+        "onEnterEvent": "PHASE2_B01",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LOU_GOLD",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LOU_GOLD": 35,
+              "SK_EN_02": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 940,
+    "goldReward": 700,
+    "starStoneReward": 3,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B02",
+    "name": "执纪·井木犴",
+    "level": 13,
+    "maxHp": 3438,
+    "pAtk": 219,
+    "pDef": 184,
+    "mAtk": 219,
+    "mDef": 184,
+    "spd": 89,
+    "maxShield": 4,
+    "weaknesses": [
+      "GOLD",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M02",
+    "roomId": "S02:R04",
+    "spriteId": "boss_b02",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_JING_JAIL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_04": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 4,
+        "onEnterEvent": "PHASE2_B02",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_JING_JAIL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_JING_JAIL": 35,
+              "SK_EN_04": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 1390,
+    "goldReward": 1025,
+    "starStoneReward": 3,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B03",
+    "name": "凌霜华（幻影试探）",
+    "level": 18,
+    "maxHp": 5696,
+    "pAtk": 300,
+    "pDef": 250,
+    "mAtk": 300,
+    "mDef": 250,
+    "spd": 114,
+    "maxShield": 5,
+    "weaknesses": [
+      "YIN",
+      "EARTH"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M03",
+    "roomId": "S06:R01",
+    "spriteId": "boss_b03",
+    "retreatAtHpPct": 50,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LING_GALE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_09": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 5,
+        "onEnterEvent": "PHASE2_B03",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LING_GALE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LING_GALE": 35,
+              "SK_EN_09": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 1840,
+    "goldReward": 1350,
+    "starStoneReward": 4,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B04",
+    "name": "暴走·室火猪",
+    "level": 24,
+    "maxHp": 9164,
+    "pAtk": 403,
+    "pDef": 336,
+    "mAtk": 403,
+    "mDef": 336,
+    "spd": 144,
+    "maxShield": 5,
+    "weaknesses": [
+      "WATER",
+      "EARTH"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M04",
+    "roomId": "S03:R05",
+    "spriteId": "boss_b04",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_PIG_FEAST",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_06": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 5,
+        "onEnterEvent": "PHASE2_B04",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_PIG_FEAST",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_PIG_FEAST": 35,
+              "SK_EN_06": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 2380,
+    "goldReward": 1740,
+    "starStoneReward": 4,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B05",
+    "name": "翼火蛇 & 焚毁矩阵",
+    "level": 30,
+    "maxHp": 13460,
+    "pAtk": 514,
+    "pDef": 427,
+    "mAtk": 514,
+    "mDef": 427,
+    "spd": 174,
+    "maxShield": 6,
+    "weaknesses": [
+      "WATER",
+      "GOLD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M05",
+    "roomId": "S04:R04",
+    "spriteId": "boss_b05",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_SNAKE_BURN",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_07": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 6,
+        "onEnterEvent": "PHASE2_B05",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_SNAKE_BURN",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SNAKE_BURN": 35,
+              "SK_EN_07": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 2920,
+    "goldReward": 2130,
+    "starStoneReward": 5,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B06",
+    "name": "天庭法务·斗木獬",
+    "level": 35,
+    "maxHp": 17672,
+    "pAtk": 611,
+    "pDef": 507,
+    "mAtk": 611,
+    "mDef": 507,
+    "spd": 199,
+    "maxShield": 6,
+    "weaknesses": [
+      "FIRE",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M06",
+    "roomId": "S00:R05",
+    "spriteId": "boss_b06",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LAW_FINE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_AUDIT_DISPEL": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 6,
+        "onEnterEvent": "PHASE2_B06",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LAW_FINE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LAW_FINE": 35,
+              "SK_BOSS_AUDIT_DISPEL": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 3370,
+    "goldReward": 2455,
+    "starStoneReward": 5,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B07",
+    "name": "心魔幻影·伪血魔",
+    "level": 41,
+    "maxHp": 23486,
+    "pAtk": 735,
+    "pDef": 608,
+    "mAtk": 735,
+    "mDef": 608,
+    "spd": 229,
+    "maxShield": 7,
+    "weaknesses": [
+      "YANG",
+      "WOOD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M07",
+    "roomId": "S07:R04",
+    "spriteId": "boss_b07",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_BLOOD_ILLUSION",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_09": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 7,
+        "onEnterEvent": "PHASE2_B07",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_BLOOD_ILLUSION",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_BLOOD_ILLUSION": 35,
+              "SK_EN_09": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 3910,
+    "goldReward": 2845,
+    "starStoneReward": 5,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B08",
+    "name": "凌霜华 + 星日马 + 张月鹿",
+    "level": 47,
+    "maxHp": 30128,
+    "pAtk": 865,
+    "pDef": 714,
+    "mAtk": 865,
+    "mDef": 714,
+    "spd": 259,
+    "maxShield": 7,
+    "weaknesses": [
+      "YIN",
+      "WATER",
+      "GOLD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M08",
+    "roomId": "S08:R04",
+    "spriteId": "boss_b08",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LING_GALE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SOLAR_FLARE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 7,
+        "onEnterEvent": "PHASE2_B08",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LING_GALE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LING_GALE": 35,
+              "SK_BOSS_SOLAR_FLARE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 4450,
+    "goldReward": 3235,
+    "starStoneReward": 6,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B09",
+    "name": "天机机甲·太一零号",
+    "level": 53,
+    "maxHp": 37598,
+    "pAtk": 1003,
+    "pDef": 827,
+    "mAtk": 1003,
+    "mDef": 827,
+    "spd": 289,
+    "maxShield": 8,
+    "weaknesses": [
+      "GOLD",
+      "FIRE",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M09",
+    "roomId": "S10:R03",
+    "spriteId": "boss_b09",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_TAIYI_LASER",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_05": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 8,
+        "onEnterEvent": "PHASE2_B09",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_TAIYI_LASER",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_TAIYI_LASER": 35,
+              "SK_EN_05": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 4990,
+    "goldReward": 3625,
+    "starStoneReward": 6,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B10",
+    "name": "失控冷却核心·壁水貐",
+    "level": 59,
+    "maxHp": 45896,
+    "pAtk": 1149,
+    "pDef": 944,
+    "mAtk": 1149,
+    "mDef": 944,
+    "spd": 319,
+    "maxShield": 8,
+    "weaknesses": [
+      "EARTH",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M10",
+    "roomId": "S05:R05",
+    "spriteId": "boss_b10",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_05": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 8,
+        "onEnterEvent": "PHASE2_B10",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_AUDIT_DISPEL": 35,
+              "SK_EN_05": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 5530,
+    "goldReward": 4015,
+    "starStoneReward": 6,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B11",
+    "name": "青鸾神使·凌霜华（完全体）",
+    "level": 65,
+    "maxHp": 55022,
+    "pAtk": 1301,
+    "pDef": 1068,
+    "mAtk": 1301,
+    "mDef": 1068,
+    "spd": 349,
+    "maxShield": 9,
+    "weaknesses": [
+      "YIN",
+      "EARTH",
+      "GOLD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M11",
+    "roomId": "S06:R04",
+    "spriteId": "boss_b11",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_KPI_EXEC",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LING_GALE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 9,
+        "onEnterEvent": "PHASE2_B11",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_KPI_EXEC",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_KPI_EXEC": 35,
+              "SK_BOSS_LING_GALE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 6070,
+    "goldReward": 4405,
+    "starStoneReward": 7,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B12",
+    "name": "仙帝道念投影·日月双曜",
+    "level": 70,
+    "maxHp": 63260,
+    "pAtk": 1434,
+    "pDef": 1174,
+    "mAtk": 1434,
+    "mDef": 1174,
+    "spd": 374,
+    "maxShield": 9,
+    "weaknesses": [
+      "YANG",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M12",
+    "roomId": "S06:R06",
+    "spriteId": "boss_b12",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [
+          "SOLAR_PHYS_IMMUNE",
+          "LUNAR_MAGIC_IMMUNE"
+        ],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_SOLAR_FLARE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LUNAR_BIND": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [
+          "SOLAR_PHYS_IMMUNE",
+          "LUNAR_MAGIC_IMMUNE"
+        ],
+        "cycleTurns": 3,
+        "shieldReset": 9,
+        "onEnterEvent": "PHASE2_B12",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_SOLAR_FLARE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SOLAR_FLARE": 35,
+              "SK_BOSS_LUNAR_BIND": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 6520,
+    "goldReward": 4730,
+    "starStoneReward": 7,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B13",
+    "name": "鄷都守渡官·女土蝠",
+    "level": 75,
+    "maxHp": 72072,
+    "pAtk": 1571,
+    "pDef": 1285,
+    "mAtk": 1571,
+    "mDef": 1285,
+    "spd": 399,
+    "maxShield": 8,
+    "weaknesses": [
+      "YANG",
+      "WOOD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M13",
+    "roomId": "S11:R02",
+    "spriteId": "boss_b13",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_10",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LUNAR_BIND": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 8,
+        "onEnterEvent": "PHASE2_B13",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_10",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_10": 35,
+              "SK_BOSS_LUNAR_BIND": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 6970,
+    "goldReward": 5055,
+    "starStoneReward": 8,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B14",
+    "name": "太白稽核官（实体完全体）",
+    "level": 81,
+    "maxHp": 83406,
+    "pAtk": 1743,
+    "pDef": 1423,
+    "mAtk": 1743,
+    "mDef": 1423,
+    "spd": 429,
+    "maxShield": 10,
+    "weaknesses": [
+      "YANG",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M14",
+    "roomId": "S11:R06",
+    "spriteId": "boss_b14",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LAW_FINE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 10,
+        "onEnterEvent": "PHASE2_B14",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_AUDIT_DISPEL": 35,
+              "SK_BOSS_LAW_FINE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 7510,
+    "goldReward": 5445,
+    "starStoneReward": 8,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B15",
+    "name": "昔日之影（经典三主角镜像）",
+    "level": 86,
+    "maxHp": 93484,
+    "pAtk": 1891,
+    "pDef": 1542,
+    "mAtk": 1891,
+    "mDef": 1542,
+    "spd": 454,
+    "maxShield": 9,
+    "weaknesses": [
+      "PHYSICAL",
+      "WOOD",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M15",
+    "roomId": "S12:R04",
+    "spriteId": "boss_b15",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_BLOOD_ILLUSION",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SOLAR_FLARE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 9,
+        "onEnterEvent": "PHASE2_B15",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_BLOOD_ILLUSION",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_BLOOD_ILLUSION": 35,
+              "SK_BOSS_SOLAR_FLARE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 7960,
+    "goldReward": 5770,
+    "starStoneReward": 8,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B16",
+    "name": "破阵守卫·穹顶星傀",
+    "level": 88,
+    "maxHp": 97676,
+    "pAtk": 1952,
+    "pDef": 1591,
+    "mAtk": 1952,
+    "mDef": 1591,
+    "spd": 464,
+    "maxShield": 10,
+    "weaknesses": [
+      "GOLD",
+      "YIN",
+      "WATER"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M15",
+    "roomId": "S12:R05",
+    "spriteId": "boss_b16",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_TAIYI_LASER",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_KPI_EXEC": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 10,
+        "onEnterEvent": "PHASE2_B16",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_TAIYI_LASER",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_TAIYI_LASER": 35,
+              "SK_BOSS_KPI_EXEC": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 8140,
+    "goldReward": 5900,
+    "starStoneReward": 8,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B17",
+    "name": "昆仑之主·西王母（两阶段）",
+    "level": 95,
+    "maxHp": 158301,
+    "pAtk": 2171,
+    "pDef": 1767,
+    "mAtk": 2171,
+    "mDef": 1767,
+    "spd": 499,
+    "maxShield": 12,
+    "weaknesses": [
+      "YANG",
+      "WOOD",
+      "PHYSICAL"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M16",
+    "roomId": "S14:R03",
+    "spriteId": "boss_b17",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_QUEEN_CANOPY",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_QUEEN_PIN": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 12,
+        "onEnterEvent": "PHASE2_B17",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_QUEEN_CANOPY",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_QUEEN_CANOPY": 35,
+              "SK_BOSS_QUEEN_PIN": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 8770,
+    "goldReward": 6355,
+    "starStoneReward": 9,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B18",
+    "name": "仙帝·日月双曜（真身一阶）",
+    "level": 100,
+    "maxHp": 174664,
+    "pAtk": 2334,
+    "pDef": 1897,
+    "mAtk": 2334,
+    "mDef": 1897,
+    "spd": 524,
+    "maxShield": 12,
+    "weaknesses": [
+      "YANG",
+      "YIN",
+      "PHYSICAL"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M17",
+    "roomId": "S15:R04",
+    "spriteId": "boss_b18",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [
+          "SOLAR_PHYS_IMMUNE",
+          "LUNAR_MAGIC_IMMUNE"
+        ],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_ECLIPSE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SOLAR_FLARE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [
+          "SOLAR_PHYS_IMMUNE",
+          "LUNAR_MAGIC_IMMUNE"
+        ],
+        "cycleTurns": 3,
+        "shieldReset": 12,
+        "onEnterEvent": "PHASE2_B18",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_ECLIPSE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_ECLIPSE": 35,
+              "SK_BOSS_SOLAR_FLARE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 9220,
+    "goldReward": 6680,
+    "starStoneReward": 9,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B19",
+    "name": "天道化身·无极天书（二阶）",
+    "level": 105,
+    "maxHp": 191831,
+    "pAtk": 2501,
+    "pDef": 2031,
+    "mAtk": 2501,
+    "mDef": 2031,
+    "spd": 549,
+    "maxShield": 14,
+    "weaknesses": [
+      "PHYSICAL",
+      "GOLD",
+      "WOOD",
+      "WATER",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M17",
+    "roomId": "S15:R04",
+    "spriteId": "boss_b19",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_ECLIPSE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_AUDIT_DISPEL": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 14,
+        "onEnterEvent": "PHASE2_B19",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_ECLIPSE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_ECLIPSE": 35,
+              "SK_BOSS_AUDIT_DISPEL": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 9670,
+    "goldReward": 7005,
+    "starStoneReward": 10,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B20",
+    "name": "归寂之源·概念熵死（隐藏三阶）",
+    "level": 112,
+    "maxHp": 217218,
+    "pAtk": 2744,
+    "pDef": 2224,
+    "mAtk": 2744,
+    "mDef": 2224,
+    "spd": 584,
+    "maxShield": 16,
+    "weaknesses": [
+      "PHYSICAL",
+      "GOLD",
+      "WOOD",
+      "WATER",
+      "FIRE",
+      "EARTH",
+      "YIN",
+      "YANG"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M17",
+    "roomId": "S15:R04",
+    "spriteId": "boss_b20",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_ENTROPY_END",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_ECLIPSE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 16,
+        "onEnterEvent": "PHASE2_B20",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_ENTROPY_END",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_ENTROPY_END": 35,
+              "SK_BOSS_ECLIPSE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 10300,
+    "goldReward": 7460,
+    "starStoneReward": 10,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B21",
+    "name": "涉水疾影·箕水豹",
+    "level": 17,
+    "maxHp": 5198,
+    "pAtk": 283,
+    "pDef": 237,
+    "mAtk": 283,
+    "mDef": 237,
+    "spd": 109,
+    "maxShield": 4,
+    "weaknesses": [
+      "EARTH",
+      "WOOD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ01",
+    "roomId": "S01:R01",
+    "spriteId": "boss_b21",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_03",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_02": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 4,
+        "onEnterEvent": "PHASE2_B21",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_03",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_03": 35,
+              "SK_EN_02": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 1750,
+    "goldReward": 1285,
+    "starStoneReward": 4,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B22",
+    "name": "烧烤烈焰·尾火虎",
+    "level": 23,
+    "maxHp": 8528,
+    "pAtk": 385,
+    "pDef": 321,
+    "mAtk": 385,
+    "mDef": 321,
+    "spd": 139,
+    "maxShield": 5,
+    "weaknesses": [
+      "WATER",
+      "EARTH"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ02",
+    "roomId": "S03:R05",
+    "spriteId": "boss_b22",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_06",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SNAKE_BURN": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 5,
+        "onEnterEvent": "PHASE2_B22",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_06",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_06": 35,
+              "SK_BOSS_SNAKE_BURN": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 2290,
+    "goldReward": 1675,
+    "starStoneReward": 4,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B23",
+    "name": "外卖大盗·毕月乌",
+    "level": 18,
+    "maxHp": 5696,
+    "pAtk": 300,
+    "pDef": 250,
+    "mAtk": 300,
+    "mDef": 250,
+    "spd": 114,
+    "maxShield": 4,
+    "weaknesses": [
+      "YANG",
+      "GOLD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ03",
+    "roomId": "S00:R03",
+    "spriteId": "boss_b23",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_01",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_05": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 4,
+        "onEnterEvent": "PHASE2_B23",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_01",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_01": 35,
+              "SK_EN_05": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 1840,
+    "goldReward": 1350,
+    "starStoneReward": 4,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B24",
+    "name": "盲盒奸商·氐土貉",
+    "level": 28,
+    "maxHp": 11936,
+    "pAtk": 476,
+    "pDef": 396,
+    "mAtk": 476,
+    "mDef": 396,
+    "spd": 164,
+    "maxShield": 5,
+    "weaknesses": [
+      "WOOD",
+      "WATER"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ04",
+    "roomId": "S03:R02",
+    "spriteId": "boss_b24",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_08",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_04": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 5,
+        "onEnterEvent": "PHASE2_B24",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_08",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_08": 35,
+              "SK_EN_04": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 2740,
+    "goldReward": 2000,
+    "starStoneReward": 4,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B25",
+    "name": "密室考官·觜火猴",
+    "level": 36,
+    "maxHp": 18584,
+    "pAtk": 631,
+    "pDef": 523,
+    "mAtk": 631,
+    "mDef": 523,
+    "spd": 204,
+    "maxShield": 6,
+    "weaknesses": [
+      "WATER",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ05",
+    "roomId": "S01:R04",
+    "spriteId": "boss_b25",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_06",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_07": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 6,
+        "onEnterEvent": "PHASE2_B25",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_06",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_06": 35,
+              "SK_EN_07": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 3460,
+    "goldReward": 2520,
+    "starStoneReward": 5,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B26",
+    "name": "铁血教练·奎木狼",
+    "level": 42,
+    "maxHp": 24536,
+    "pAtk": 756,
+    "pDef": 625,
+    "mAtk": 756,
+    "mDef": 625,
+    "spd": 234,
+    "maxShield": 6,
+    "weaknesses": [
+      "GOLD",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ06",
+    "roomId": "S01:R05",
+    "spriteId": "boss_b26",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_02",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_04": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 6,
+        "onEnterEvent": "PHASE2_B26",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_02",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_02": 35,
+              "SK_EN_04": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 4000,
+    "goldReward": 2910,
+    "starStoneReward": 5,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B27",
+    "name": "液冷宗师·胃土雉",
+    "level": 38,
+    "maxHp": 20476,
+    "pAtk": 672,
+    "pDef": 557,
+    "mAtk": 672,
+    "mDef": 557,
+    "spd": 214,
+    "maxShield": 6,
+    "weaknesses": [
+      "WOOD",
+      "GOLD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ07",
+    "roomId": "S04:R02",
+    "spriteId": "boss_b27",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_05",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_07": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 6,
+        "onEnterEvent": "PHASE2_B27",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_05",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_05": 35,
+              "SK_EN_07": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 3640,
+    "goldReward": 2650,
+    "starStoneReward": 5,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B28",
+    "name": "记忆幻影·心月狐",
+    "level": 52,
+    "maxHp": 36296,
+    "pAtk": 980,
+    "pDef": 808,
+    "mAtk": 980,
+    "mDef": 808,
+    "spd": 284,
+    "maxShield": 7,
+    "weaknesses": [
+      "YANG",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ08",
+    "roomId": "S10:R02",
+    "spriteId": "boss_b28",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LUNAR_BIND",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_10": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 7,
+        "onEnterEvent": "PHASE2_B28",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LUNAR_BIND",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LUNAR_BIND": 35,
+              "SK_EN_10": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 4900,
+    "goldReward": 3560,
+    "starStoneReward": 6,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B29",
+    "name": "狂化旧友·角木蛟",
+    "level": 54,
+    "maxHp": 38924,
+    "pAtk": 1027,
+    "pDef": 846,
+    "mAtk": 1027,
+    "mDef": 846,
+    "spd": 294,
+    "maxShield": 7,
+    "weaknesses": [
+      "GOLD",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ09",
+    "roomId": "S09:R02",
+    "spriteId": "boss_b29",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_JING_JAIL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_09": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 7,
+        "onEnterEvent": "PHASE2_B29",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_JING_JAIL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_JING_JAIL": 35,
+              "SK_EN_09": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 5080,
+    "goldReward": 3690,
+    "starStoneReward": 6,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B30",
+    "name": "失控绿植·柳土獐",
+    "level": 64,
+    "maxHp": 53444,
+    "pAtk": 1275,
+    "pDef": 1047,
+    "mAtk": 1275,
+    "mDef": 1047,
+    "spd": 344,
+    "maxShield": 8,
+    "weaknesses": [
+      "WOOD",
+      "WATER"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ10",
+    "roomId": "S06:R03",
+    "spriteId": "boss_b30",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_08",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_09": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 8,
+        "onEnterEvent": "PHASE2_B30",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_08",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_08": 35,
+              "SK_EN_09": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 5980,
+    "goldReward": 4340,
+    "starStoneReward": 7,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B31",
+    "name": "暴怒黄牛·牛金牛",
+    "level": 65,
+    "maxHp": 55022,
+    "pAtk": 1301,
+    "pDef": 1068,
+    "mAtk": 1301,
+    "mDef": 1068,
+    "spd": 349,
+    "maxShield": 8,
+    "weaknesses": [
+      "FIRE",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ11",
+    "roomId": "S06:R02",
+    "spriteId": "boss_b31",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_KPI_EXEC",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_02": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 8,
+        "onEnterEvent": "PHASE2_B31",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_KPI_EXEC",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_KPI_EXEC": 35,
+              "SK_EN_02": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 6070,
+    "goldReward": 4405,
+    "starStoneReward": 7,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B32",
+    "name": "档案暴走·轸水蚓",
+    "level": 80,
+    "maxHp": 81460,
+    "pAtk": 1714,
+    "pDef": 1400,
+    "mAtk": 1714,
+    "mDef": 1400,
+    "spd": 424,
+    "maxShield": 9,
+    "weaknesses": [
+      "EARTH",
+      "GOLD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ12",
+    "roomId": "S11:R04",
+    "spriteId": "boss_b32",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_10": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 9,
+        "onEnterEvent": "PHASE2_B32",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_AUDIT_DISPEL": 35,
+              "SK_EN_10": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 7420,
+    "goldReward": 5380,
+    "starStoneReward": 8,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B33",
+    "name": "东方孟章守印龙影",
+    "level": 58,
+    "maxHp": 44456,
+    "pAtk": 1124,
+    "pDef": 924,
+    "mAtk": 1124,
+    "mDef": 924,
+    "spd": 314,
+    "maxShield": 8,
+    "weaknesses": [
+      "GOLD",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ19",
+    "roomId": "S09:R03",
+    "spriteId": "boss_b33",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_JING_JAIL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_09": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 8,
+        "onEnterEvent": "PHASE2_B33",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_JING_JAIL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_JING_JAIL": 35,
+              "SK_EN_09": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 5440,
+    "goldReward": 3950,
+    "starStoneReward": 6,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B34",
+    "name": "西方监兵白虎战魂",
+    "level": 62,
+    "maxHp": 50356,
+    "pAtk": 1224,
+    "pDef": 1005,
+    "mAtk": 1224,
+    "mDef": 1005,
+    "spd": 334,
+    "maxShield": 8,
+    "weaknesses": [
+      "FIRE",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ20",
+    "roomId": "S09:R04",
+    "spriteId": "boss_b34",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LOU_GOLD",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_KPI_EXEC": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 8,
+        "onEnterEvent": "PHASE2_B34",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LOU_GOLD",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LOU_GOLD": 35,
+              "SK_BOSS_KPI_EXEC": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 5800,
+    "goldReward": 4210,
+    "starStoneReward": 7,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B35",
+    "name": "东海玄冥巨鼋",
+    "level": 68,
+    "maxHp": 59896,
+    "pAtk": 1380,
+    "pDef": 1131,
+    "mAtk": 1380,
+    "mDef": 1131,
+    "spd": 364,
+    "maxShield": 9,
+    "weaknesses": [
+      "EARTH",
+      "WOOD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ21",
+    "roomId": "S08:R03",
+    "spriteId": "boss_b35",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LUNAR_BIND",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_03": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 9,
+        "onEnterEvent": "PHASE2_B35",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LUNAR_BIND",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LUNAR_BIND": 35,
+              "SK_EN_03": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 6340,
+    "goldReward": 4600,
+    "starStoneReward": 7,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B36",
+    "name": "南方陵光真炎凤影",
+    "level": 88,
+    "maxHp": 97676,
+    "pAtk": 1952,
+    "pDef": 1591,
+    "mAtk": 1952,
+    "mDef": 1591,
+    "spd": 464,
+    "maxShield": 10,
+    "weaknesses": [
+      "WATER",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ22",
+    "roomId": "S12:R02",
+    "spriteId": "boss_b36",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_SNAKE_BURN",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SOLAR_FLARE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 10,
+        "onEnterEvent": "PHASE2_B36",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_SNAKE_BURN",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SNAKE_BURN": 35,
+              "SK_BOSS_SOLAR_FLARE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 8140,
+    "goldReward": 5900,
+    "starStoneReward": 8,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B37",
+    "name": "猫巷星隙鼠王",
+    "level": 16,
+    "maxHp": 4724,
+    "pAtk": 267,
+    "pDef": 223,
+    "mAtk": 267,
+    "mDef": 223,
+    "spd": 104,
+    "maxShield": 4,
+    "weaknesses": [
+      "FIRE",
+      "YANG"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ25",
+    "roomId": "S01:R03",
+    "spriteId": "boss_b37",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_02",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_05": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 4,
+        "onEnterEvent": "PHASE2_B37",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_02",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_02": 35,
+              "SK_EN_05": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 1660,
+    "goldReward": 1220,
+    "starStoneReward": 4,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B38",
+    "name": "剧本杀失控剧魂",
+    "level": 24,
+    "maxHp": 9164,
+    "pAtk": 403,
+    "pDef": 336,
+    "mAtk": 403,
+    "mDef": 336,
+    "spd": 144,
+    "maxShield": 5,
+    "weaknesses": [
+      "YANG",
+      "GOLD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ24",
+    "roomId": "S03:R04",
+    "spriteId": "boss_b38",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_01",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_10": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 5,
+        "onEnterEvent": "PHASE2_B38",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_01",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_01": 35,
+              "SK_EN_10": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 2380,
+    "goldReward": 1740,
+    "starStoneReward": 4,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B39",
+    "name": "顾辞·加班狂暴态",
+    "level": 34,
+    "maxHp": 16784,
+    "pAtk": 591,
+    "pDef": 490,
+    "mAtk": 591,
+    "mDef": 490,
+    "spd": 194,
+    "maxShield": 6,
+    "weaknesses": [
+      "WOOD",
+      "YIN"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "M06",
+    "roomId": "S01:R05",
+    "spriteId": "boss_b39",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_08",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LAW_FINE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 6,
+        "onEnterEvent": "PHASE2_B39",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_EN_08",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_EN_08": 35,
+              "SK_BOSS_LAW_FINE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 3280,
+    "goldReward": 2390,
+    "starStoneReward": 5,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B40",
+    "name": "瑶池青鸾追缉官",
+    "level": 92,
+    "maxHp": 106336,
+    "pAtk": 2076,
+    "pDef": 1691,
+    "mAtk": 2076,
+    "mDef": 1691,
+    "spd": 484,
+    "maxShield": 10,
+    "weaknesses": [
+      "YIN",
+      "GOLD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ27",
+    "roomId": "S13:R02",
+    "spriteId": "boss_b40",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LING_GALE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_QUEEN_CANOPY": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 10,
+        "onEnterEvent": "PHASE2_B40",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LING_GALE",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LING_GALE": 35,
+              "SK_BOSS_QUEEN_CANOPY": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 8500,
+    "goldReward": 6160,
+    "starStoneReward": 9,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B41",
+    "name": "东方青龙七宿联军",
+    "level": 102,
+    "maxHp": 181434,
+    "pAtk": 2400,
+    "pDef": 1950,
+    "mAtk": 2400,
+    "mDef": 1950,
+    "spd": 534,
+    "maxShield": 12,
+    "weaknesses": [
+      "GOLD",
+      "FIRE"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ28",
+    "roomId": "S12:R06",
+    "spriteId": "boss_b41",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_JING_JAIL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SOLAR_FLARE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 12,
+        "onEnterEvent": "PHASE2_B41",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_JING_JAIL",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_JING_JAIL": 35,
+              "SK_BOSS_SOLAR_FLARE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 9400,
+    "goldReward": 6810,
+    "starStoneReward": 9,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B42",
+    "name": "西方白虎七宿联军",
+    "level": 104,
+    "maxHp": 188333,
+    "pAtk": 2467,
+    "pDef": 2004,
+    "mAtk": 2467,
+    "mDef": 2004,
+    "spd": 544,
+    "maxShield": 12,
+    "weaknesses": [
+      "FIRE",
+      "WATER"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ28",
+    "roomId": "S12:R06",
+    "spriteId": "boss_b42",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LOU_GOLD",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_KPI_EXEC": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 12,
+        "onEnterEvent": "PHASE2_B42",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LOU_GOLD",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LOU_GOLD": 35,
+              "SK_BOSS_KPI_EXEC": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 9580,
+    "goldReward": 6940,
+    "starStoneReward": 9,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B43",
+    "name": "南方朱雀七宿联军",
+    "level": 106,
+    "maxHp": 195361,
+    "pAtk": 2535,
+    "pDef": 2058,
+    "mAtk": 2535,
+    "mDef": 2058,
+    "spd": 554,
+    "maxShield": 12,
+    "weaknesses": [
+      "WATER",
+      "EARTH"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ28",
+    "roomId": "S12:R06",
+    "spriteId": "boss_b43",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_SNAKE_BURN",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SOLAR_FLARE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 12,
+        "onEnterEvent": "PHASE2_B43",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_SNAKE_BURN",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_SNAKE_BURN": 35,
+              "SK_BOSS_SOLAR_FLARE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 9760,
+    "goldReward": 7070,
+    "starStoneReward": 10,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B44",
+    "name": "北方玄武七宿联军",
+    "level": 108,
+    "maxHp": 202518,
+    "pAtk": 2604,
+    "pDef": 2113,
+    "mAtk": 2604,
+    "mDef": 2113,
+    "spd": 564,
+    "maxShield": 12,
+    "weaknesses": [
+      "EARTH",
+      "YANG"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ28",
+    "roomId": "S12:R06",
+    "spriteId": "boss_b44",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LUNAR_BIND",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_AUDIT_DISPEL": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 12,
+        "onEnterEvent": "PHASE2_B44",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_LUNAR_BIND",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_LUNAR_BIND": 35,
+              "SK_BOSS_AUDIT_DISPEL": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 9940,
+    "goldReward": 7200,
+    "starStoneReward": 10,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B45",
+    "name": "昔日大反派复仇组",
+    "level": 112,
+    "maxHp": 217218,
+    "pAtk": 2744,
+    "pDef": 2224,
+    "mAtk": 2744,
+    "mDef": 2224,
+    "spd": 584,
+    "maxShield": 14,
+    "weaknesses": [
+      "YANG",
+      "WOOD"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ28",
+    "roomId": "S12:R06",
+    "spriteId": "boss_b45",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_BLOOD_ILLUSION",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_ECLIPSE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 14,
+        "onEnterEvent": "PHASE2_B45",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_BLOOD_ILLUSION",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_BLOOD_ILLUSION": 35,
+              "SK_BOSS_ECLIPSE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 10300,
+    "goldReward": 7460,
+    "starStoneReward": 10,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B46",
+    "name": "仙帝与西王母·双神协奏",
+    "level": 116,
+    "maxHp": 232433,
+    "pAtk": 2887,
+    "pDef": 2339,
+    "mAtk": 2887,
+    "mDef": 2339,
+    "spd": 604,
+    "maxShield": 15,
+    "weaknesses": [
+      "YANG",
+      "YIN",
+      "PHYSICAL"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ28",
+    "roomId": "S12:R06",
+    "spriteId": "boss_b46",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_QUEEN_PIN",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_ECLIPSE": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 15,
+        "onEnterEvent": "PHASE2_B46",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_QUEEN_PIN",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_QUEEN_PIN": 35,
+              "SK_BOSS_ECLIPSE": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 10660,
+    "goldReward": 7720,
+    "starStoneReward": 10,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  },
+  {
+    "id": "B47",
+    "name": "神秘独立开发者·老陆",
+    "level": 120,
+    "maxHp": 248163,
+    "pAtk": 3034,
+    "pDef": 2455,
+    "mAtk": 3034,
+    "mDef": 2455,
+    "spd": 624,
+    "maxShield": 16,
+    "weaknesses": [
+      "PHYSICAL",
+      "GOLD",
+      "WOOD",
+      "WATER",
+      "FIRE",
+      "EARTH",
+      "YIN",
+      "YANG"
+    ],
+    "immunities": [],
+    "chapterOrQuest": "SQ28",
+    "roomId": "S12:R06",
+    "spriteId": "boss_b47",
+    "retreatAtHpPct": null,
+    "phases": [
+      {
+        "phaseIndex": 1,
+        "hpMinPct": 51,
+        "hpMaxPct": 100,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_DEV_HOTFIX",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_ENTROPY_END": 65,
+              "BASIC_ATK": 35
+            },
+            "weight": 100
+          }
+        ]
+      },
+      {
+        "phaseIndex": 2,
+        "hpMinPct": 0,
+        "hpMaxPct": 50,
+        "stanceCycle": [],
+        "cycleTurns": 3,
+        "shieldReset": 16,
+        "onEnterEvent": "PHASE2_B47",
+        "rules": [
+          {
+            "condition": "TURN_MOD_3_EQ_0",
+            "action": "TELEGRAPH_ULTIMATE",
+            "skillId": "SK_BOSS_DEV_HOTFIX",
+            "breakToCancel": true,
+            "weight": 100
+          },
+          {
+            "condition": "PLAYER_HAS_BUFFS >= 3",
+            "action": "CAST",
+            "skillId": "SK_BOSS_AUDIT_DISPEL",
+            "weight": 70
+          },
+          {
+            "condition": "ALWAYS",
+            "action": "WEIGHTED_POOL",
+            "weightedSkills": {
+              "SK_BOSS_DEV_HOTFIX": 35,
+              "SK_BOSS_ENTROPY_END": 45,
+              "BASIC_ATK": 20
+            },
+            "weight": 100
+          }
+        ]
+      }
+    ],
+    "expReward": 11020,
+    "goldReward": 7980,
+    "starStoneReward": 11,
+    "drops": [
+      {
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1,
+        "dropChancePct": 100
+      }
+    ]
+  }
+]

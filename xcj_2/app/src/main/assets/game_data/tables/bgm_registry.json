@@ -1,0 +1,110 @@
+[
+  {
+    "id": "bgm_legacy_00_crisis",
+    "source": "Part 1 med/0.mp3",
+    "assetPath": "legacy_ported/audio/bgm/legacy_0.mp3",
+    "mood": "突发危机/怀旧战"
+  },
+  {
+    "id": "bgm_legacy_01_battle",
+    "source": "Part 1 med/1.mp3",
+    "assetPath": "legacy_ported/audio/bgm/legacy_1.mp3",
+    "mood": "星辰界残墟战斗"
+  },
+  {
+    "id": "bgm_legacy_02_warm",
+    "source": "Part 1 med/2.mp3",
+    "assetPath": "legacy_ported/audio/bgm/legacy_2.mp3",
+    "mood": "喜剧日常/怀旧插曲"
+  },
+  {
+    "id": "bgm_legacy_03_remembrance",
+    "source": "Part 1 med/3.mp3",
+    "assetPath": "legacy_ported/audio/bgm/legacy_3.mp3",
+    "mood": "星海梦境/抒情重逢"
+  },
+  {
+    "id": "bgm_legacy_04_mystery",
+    "source": "Part 1 med/4.mp3",
+    "assetPath": "legacy_ported/audio/bgm/legacy_4.mp3",
+    "mood": "星辰界探索/通天阁"
+  },
+  {
+    "id": "bgm_legacy_05_peace",
+    "source": "Part 1 med/5.mp3",
+    "assetPath": "legacy_ported/audio/bgm/legacy_5.mp3",
+    "mood": "和平村镇/绝情旧庭"
+  },
+  {
+    "id": "bgm_campus_morning",
+    "source": "Part 2 (fallback legacy_2)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_2.mp3",
+    "mood": "江海大学早八日常"
+  },
+  {
+    "id": "bgm_night_market",
+    "source": "Part 2 (fallback legacy_5)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_5.mp3",
+    "mood": "银杏路商业街与夜市"
+  },
+  {
+    "id": "bgm_subway_rift",
+    "source": "Part 2 (fallback legacy_4)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_4.mp3",
+    "mood": "地铁七号线星隙里界"
+  },
+  {
+    "id": "bgm_guixu_corp",
+    "source": "Part 2 (fallback legacy_4)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_4.mp3",
+    "mood": "归墟体验馆与总部"
+  },
+  {
+    "id": "bgm_modern_battle",
+    "source": "Part 2 (fallback legacy_1)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_1.mp3",
+    "mood": "现世都市常规战斗"
+  },
+  {
+    "id": "bgm_boss_xingxiu",
+    "source": "Part 2 (fallback legacy_0)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_0.mp3",
+    "mood": "星宿/归墟精英BOSS战"
+  },
+  {
+    "id": "bgm_awakening_wanqing",
+    "source": "Part 2 (fallback legacy_0)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_0.mp3",
+    "mood": "叶婉青觉醒撕剧本"
+  },
+  {
+    "id": "bgm_xiyu_descent",
+    "source": "Part 2 (fallback legacy_3)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_3.mp3",
+    "mood": "滨海暴雨胡惜雨降临"
+  },
+  {
+    "id": "bgm_underworld_fengdu",
+    "source": "Part 2 (fallback legacy_4)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_4.mp3",
+    "mood": "信息化幽冥鄷都"
+  },
+  {
+    "id": "bgm_yaochi_war",
+    "source": "Part 2 (fallback legacy_1)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_1.mp3",
+    "mood": "大闹瑶池决战西王母"
+  },
+  {
+    "id": "bgm_tianxingyan_final",
+    "source": "Part 2 (fallback legacy_0)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_0.mp3",
+    "mood": "二十八宿同耀终章"
+  },
+  {
+    "id": "bgm_ending_peachblossom",
+    "source": "Part 2 (fallback legacy_3)",
+    "assetPath": "legacy_ported/audio/bgm/legacy_3.mp3",
+    "mood": "真结局后日谈与片尾"
+  }
+]

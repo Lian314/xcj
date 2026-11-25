@@ -1,0 +1,938 @@
+[
+  {
+    "scriptId": "EPILOGUE_E1",
+    "chapter": "M12",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_guixu_corp"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "结局 1 · 最优解囚笼",
+        "bannerSubtitle": "Early Bad End — 完美无痛的银色牢笼"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "签下豁免协议的次日清晨，七点五十分，江海大学男寝404室阳光明媚，温度恒定在最宜人的23.5摄氏度。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "方天涯没有从上铺摔下来，床底下也没有酸菜面箱。手机屏幕上，《天书OS 3.0》弹出温柔提示：「今日通勤最优路径已规划，早八点名豁免成功。」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "早安，天涯。系统评估我们今天上午学习效率可达99.4%，我已经帮你点好零糖零卡无苦味冰美式了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "……谢谢，阿远。对了，今天早八徐教授怎么没骂我？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "徐教授也升级了最新版本，他说情绪波动会增加心血管风险，所以决定永远温和微笑。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "走进第三教学楼，前排坐着仪态端庄的叶婉青。她礼貌地回头微笑，眼神清澈却陌生得像一潭不起波澜的镜水。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "早安，方同学。你的数据结构作业格式很规范。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "……叶同学，你今天……不吃糖葫芦了吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "《天书OS》提示过量蔗糖不利于健康，所以我已经把糖葫芦从偏好列表里永久删除了。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "方天涯忽然觉得胸口空落落的。他低头抿了一口手中那杯完美配比的冰美式——没有苦味，也没有香气，像一杯温吞的白水。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "手机角落里，「星宿互助群」早已灰暗注销。他隐约觉得自己好像忘了一个怀抱古琴的红袖女孩、一只爱喝胡萝卜汁的白毛兔子，还有一场原本炽热喧闹的约定。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "……真奇怪。一切都是最优解，没有挂科，没有争吵，没有离别……可为什么，我连糖葫芦是什么味道都想不起来了呢？"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【早退坏结局 1 · 最优解囚笼 达成 —— 提示：随时可读档回到M12星隙镜廊，撕毁协议书写真正的未来！】"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "CAST_FAREWELL_E1"
+      },
+      {
+        "op": "UNLOCK_ENDING",
+        "endingId": "E1_OPTIMAL_CAGE"
+      },
+      {
+        "op": "ROLL_CREDITS",
+        "endingId": "E1_OPTIMAL_CAGE"
+      }
+    ]
+  },
+  {
+    "scriptId": "EPILOGUE_E2",
+    "chapter": "M17",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_03_remembrance"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "结局 2 · 新任孤星君",
+        "bannerSubtitle": "Bittersweet — 以一人之孤寂，换两界百年安宁"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "二十八宿未能尽数归位，无极天书崩裂后的巨大能量裂口眼看就要反噬现世江海市。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "仙帝，你的天道枷锁已经碎了——但若星宫必须有一人坐镇稳住灵脉潮汐，那就由我方天涯来接这副担子！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "方天涯！你疯了吗？！说好了一起回去毕业的，你怎么能学轩明子一个人留在天上？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "天哥，星宫三千载有多冷，我比谁都清楚！让我留下陪你——"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "不行，你们俩都要替我去看看江海市的春天。放心，我有陆知远留下的跨界中继器，咱们的星宿互助群不会断线的！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "金色星轨缓缓合拢，方天涯独自踏上寂静的天星岩玉阶，披上新任星君的靛蓝星袍，将失衡的两界潮汐稳稳托于掌心。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "百年光阴在星宫不过指尖微尘。每当夜深，江海市万家灯火倒映在天星岩的水镜里——银杏路人声鼎沸，老城夜市烤串飘香。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "（点亮屏幕微微泛黄的旧手机，对话框里早已打好一行字：「晚安，青儿，惜雨，阿远，慕兄，见微。」）"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "屏幕右上角显示【信号 0/5 格 · 跨界通道已闭】。他轻笑一声，没有按下删除，只是静静凝望着那片属于人间的不完美星空。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "……只要你们在下面吵吵闹闹地好好活着，我这班值一百年，也不算亏。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【命运结局 2 · 新任孤星君 达成 —— 提示：集齐全部28星宿并坚守人道星火，可彻底打破宿命迎来无憾大团圆！】"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "CAST_FAREWELL_E2"
+      },
+      {
+        "op": "UNLOCK_ENDING",
+        "endingId": "E2_LONE_STAR_LORD"
+      },
+      {
+        "op": "ROLL_CREDITS",
+        "endingId": "E2_LONE_STAR_LORD"
+      }
+    ]
+  },
+  {
+    "scriptId": "EPILOGUE_E3",
+    "chapter": "M17",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_ending_peachblossom"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "结局 3 · 银杏路晴日",
+        "bannerSubtitle": "Normal · 婉青线 — 银杏叶落满长街，晴日正好"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "无极天书轰然瓦解，狂暴的星门潮汐开始闭合。为了稳住星辰界残存灵脉，胡惜雨轻抚凤鸣琴，微笑着向二人挥手道别。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "天哥，青儿，星辰界尚需我与娘亲暂留维系平衡。不必难过——天道枷锁已破，待两界灵脉平息，我们终有重逢之日。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "惜雨……说好了，明年中秋星门再开，我存着现世最好喝的芋泥波波等你！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "半年后，秋风吹黄了江海大学整条银杏大道。穿着学士服的方天涯抱着刚答辩过关的毕业论文，气喘吁吁跑向路边熟悉的身影。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "报告叶老板！徐教授居然给了我论文一个「良」，没让我延毕！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "算你争气。喏，奖励你的——两串刚熬好糖壳的山楂糖葫芦，外加一杯少冰三分糖芋泥波波。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哟，二位别撒狗粮啦！慕哥和若离姐的绝情奶茶连锁店今天开第三家分店，喊咱们全员过去剪彩呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "就是就是！本大姐还等着吃剪彩自助胡萝卜沙拉呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "天涯，你看今天的太阳多暖和。从前无崖观的雪总下个不停，可现在，银杏路上的每个晴天都有你在身边。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "嗯！走吧青儿，还有好多顿火锅和好多场冒险等着咱们呢！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "金黄银杏叶随风旋转，落在紧握的十指之间。虽有远方星辰界的淡淡牵挂，但此刻眼前人正笑靥如花。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【命运结局 3 · 银杏路晴日 达成 —— 提示：集齐28星宿并提升双姝同心度，可解锁双美大团圆真结局 7 与至臻真结局 8！】"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "CAST_FAREWELL_E3"
+      },
+      {
+        "op": "UNLOCK_ENDING",
+        "endingId": "E3_GINKGO_SUNSHINE"
+      },
+      {
+        "op": "ROLL_CREDITS",
+        "endingId": "E3_GINKGO_SUNSHINE"
+      }
+    ]
+  },
+  {
+    "scriptId": "EPILOGUE_E4",
+    "chapter": "M17",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_ending_peachblossom"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "结局 4 · 无崖新烟火",
+        "bannerSubtitle": "Normal · 惜雨线 — 重建无崖山，旧梦换新烟火"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "天星岩之战落幕，星门即将步入长期休眠。望着即将归返星辰界的胡惜雨，方天涯握紧她的手，坚定地跨过光廊。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "惜雨，这一次我绝不放开你的手。你去哪儿，我就跟你去哪儿！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "去吧方天涯！别回头磨磨唧唧的——现世这边有我、阿远、苏姐还有王师姐看着呢！回头我把咱们这趟经历写成畅销小说《星辰劫》，版税分你一半！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "青儿，多保重。天哥，我们回家。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "三年后，星辰界无崖山巅桃花烂漫。没有灭门惨案，也没有冰冷天庭诏书，一座热热闹闹的新无崖观在春风中炊烟袅袅。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "院子里，扎着双丫髻、拖着一条雪白毛茸茸小尾巴的幼童「星念」正追着房日兔满院子讨糖葫芦吃。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星念",
+        "portrait": "npc_xingnian",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "爹爹！娘亲！兔姨又不分给我胡萝卜干，还说我抢了她VIP位置！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "星念乖，别欺负兔大姐。天哥，刚才亢金龙跨界送信，带来了青儿在现世出版的新书《星辰劫Ⅱ》，销量破百万了呢。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈，青儿把我在教室滑铲躲徐教授点名那段也写进去了？！这下两界读者都知道我丢人了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "无妨。在惜雨心里，那个为了我们敢掀翻天星岩的早八剑仙，永远是最耀眼的。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "晚霞映红无崖山巅，古琴清音与孩童笑声融作最温柔的新烟火。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【命运结局 4 · 无崖新烟火 达成 —— 提示：集齐28星宿并激活人道零号密钥，可解锁两界无憾大团圆真结局！】"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "CAST_FAREWELL_E4"
+      },
+      {
+        "op": "UNLOCK_ENDING",
+        "endingId": "E4_WUYA_FIREWORKS"
+      },
+      {
+        "op": "ROLL_CREDITS",
+        "endingId": "E4_WUYA_FIREWORKS"
+      }
+    ]
+  },
+  {
+    "scriptId": "EPILOGUE_E5",
+    "chapter": "M17",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_night_market"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "结局 5 · 无神之世",
+        "bannerSubtitle": "True-Chaos — 天道碎裂，全民新修仙互联网时代！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "二十八星宿合力一击，巍峨的《天道之书》巨石彻底化作亿万道灵气星雨倾泻人间！天界垄断终结，现世灵气全面复苏！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "三个月后的江海市，画风已经彻底朝着不可预知但无比生机勃勃的方向狂奔而去——"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "家人们快看今日热搜第一：【江海市车管所正式宣布：御剑飞行纳入驾照科目二必考项，侧方停剑压线直接扣100分】！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "什么？！在下练了二十年太素剑诀，居然还要去考交规科目一？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "王若离",
+        "portrait": "npc_wangruoli",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "别嚎了云峰，市场监管局昨天刚给咱绝情奶茶发了《修仙炼丹级食品安全许可证》，隔壁老王还靠自学引气入体把快递时效提速了三倍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "归墟科技已经破产重组为「江海自由灵网开源基金会」。没有天道替人做选择之后，大家虽然每天都在吵架、踩坑、发明离谱法器，但每个人眼睛里都在发光。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "是啊！你看街上拿折扇御风去买菜的大妈、拿扫帚练剑的小学生——虽然乱哄哄的，可真热闹！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "而且仙界再也无人敢强封星君。天哥，青儿，今天音游厅新进了联机曲目，咱们去刷榜吧？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "等等我！！我刚把星隙Wi-Fi铺满全江海市，下载速度每秒100G！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈，虽然偶尔也会怀念安静的早八……但这副热气腾腾、谁也预测不了明天的无神之世，才配得上二十八星宿一起拼出来的自由！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【真结局 5 · 无神之世 达成 —— 提示：激活「人道零号密钥」击败隐藏真BOSS B20，还能揭开更深层的真结局 6/7/8！】"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "CAST_FAREWELL_E5"
+      },
+      {
+        "op": "UNLOCK_ENDING",
+        "endingId": "E5_GODLESS_ERA"
+      },
+      {
+        "op": "ROLL_CREDITS",
+        "endingId": "E5_GODLESS_ERA"
+      }
+    ]
+  },
+  {
+    "scriptId": "EPILOGUE_E6",
+    "chapter": "M17",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_campus_morning"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "结局 6 · 星宿科技有限公司",
+        "bannerSubtitle": "Secret Comedy — 恋爱哪有敲钟上市香！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "击败概念热寂「归寂之源」一年后，江海市金融中心最高层的鎏金铜锣前彩带漫天飞舞！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "横幅赫然写着：【热烈庆祝「星宿科技股份有限公司（股票代码：0028.XJ）」成功登陆主板上市！】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "感谢各位股东、各位星宿合伙人！想当年我兜里只剩38块钱，如今咱们把归墟科技全资收购，彻底实现全员双休、五险二金、拒绝996！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "作为本公司CTO，我宣布「开源灵能操作系统·人道OS 1.0」今日正式免费开源！顺便帮虚日鼠总监把机房辣条预算翻倍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "本公司首席安保官兼员工食堂主厨慕云峰向诸位汇报：今日午餐为室火猪秘制烤五花配若离草药奶茶，不限量管饱！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "首席法务与风控官苏见微补充：经斗木獬总法律顾问核验，本公司财报零造假、零压榨，西王母发来的碰瓷律师函已被我司依法驳回。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈！小神氐土貉身为首席市场销售总监，光靠「星宿防挂科盲盒」就冲出三个亿营收！V我50的传奇终于名正言顺上市了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "……方董事长，你光顾着敲钟数钱，打算什么时候把我和惜雨的年终分红结一下？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呵呵，青儿别急，方董事长刚才偷偷签字，把公司51%的决策表决权全划到咱俩名下了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "徐教授",
+        "portrait": "npc_xu",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "咳咳！作为星宿科技特聘首席算法顾问，老夫必须提醒方董事长一句——上市归上市，你的本科毕业设计终稿今晚十二点前不交，照样不给过！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧槽！！我都身家百亿了怎么还是逃不过徐教授的论文催命符啊！！全员快跑！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【隐藏喜剧彩蛋结局 6 · 星宿科技有限公司 达成 —— 恭喜解锁全游最欢乐的事业线大结局！】"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "CAST_FAREWELL_E6"
+      },
+      {
+        "op": "UNLOCK_ENDING",
+        "endingId": "E6_XINGXIU_TECH_INC"
+      },
+      {
+        "op": "ROLL_CREDITS",
+        "endingId": "E6_XINGXIU_TECH_INC"
+      }
+    ]
+  },
+  {
+    "scriptId": "EPILOGUE_E7",
+    "chapter": "M17",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_ending_peachblossom"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "结局 7 · 人间桃花长相守",
+        "bannerSubtitle": "True Reunion — 废除飞升恶法，双姝牵手共赴毕业季！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "概念热寂「归寂之源」被二十八星宿同耀星火彻底击碎！天星岩重归朗朗星河，仙帝亲颁新诏：永久废除强封星君恶法，开放两界平等自由往来！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "次年六月，江海大学毕业季。银杏大道微风和煦，穿学士服的方天涯与叶婉青刚拍完毕业照，便见一道明媚优雅的倩影抱着一束桃花款款走来。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "天哥、青儿，毕业快乐。旁听生结业证书我也一并领回来了——徐教授夸我的古典文献课拿了全班最高分呢。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "那当然，惜雨姐姐可是正儿八经背过三千年星宿卷宗的学霸！来，把小星念抱过来一起合影！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "胡惜雨温柔弯腰，牵起身边扎着红绳小辫、眼里闪着星光的可爱小女孩「星念」。叶婉青顺手牵住小家伙的另一只手。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星念",
+        "portrait": "npc_xingnian",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "爹爹！青姨！娘亲！咱们拍完照去吃王姑姑的奶茶和烤五花肉好不好！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "好！今天天涯哥请客——全队六人外加二十八星宿，老城夜市不醉不归！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "三、二、一，茄子！！——哎呀房日兔你别把墨镜伸进镜头最前面挡着慕哥脸啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "本群主C位出道怎么了！咔嚓！完美！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "镜头定格在绚烂日光下：曾经在第一部里被迫二选一、天各一方的遗憾彻底烟消云散，两代人的牵挂终于在这片烟火滚烫的人间开花结果。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "方天涯，谢谢你没有听天道的剧本。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "往后余生，人间桃花长相守。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "嗯——这一次，我们谁也不缺席！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【真结局 7 · 人间桃花长相守 达成 —— 提示：若同时达成平衡新约、饶恕凌霜华、鄷都双魂善终与双姝同心>=90，还可解锁终极隐藏结局 8！】"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "CAST_FAREWELL_E7"
+      },
+      {
+        "op": "UNLOCK_ENDING",
+        "endingId": "E7_PEACH_BLOSSOM_REUNION"
+      },
+      {
+        "op": "ROLL_CREDITS",
+        "endingId": "E7_PEACH_BLOSSOM_REUNION"
+      }
+    ]
+  },
+  {
+    "scriptId": "EPILOGUE_E8",
+    "chapter": "M17",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_ending_peachblossom"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "结局 8 · 未定义的新纪元（Unscripted）",
+        "bannerSubtitle": "Grand True End — 三界开源新约 · 全部遗憾圆满落幕"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "概念热寂彻底消散。天星岩上，方天涯与仙帝共同将《天道之书》重写为全新的《三界开源共生协议》——仙界拆掉闭环高墙，人间保有鲜活意外，二十八星宿自由往返两界，不再受奴役亦不再孤独。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【后日谈 · 第一幕：老城夜市里的神秘白发老顾客】"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "一年后的江海老城夜市灯火通明。烧烤摊角落里，一位穿着素雅长衫、气质尊贵却略显拘谨的银发长者正小心翼翼接过一串滋滋冒油的烤腰子。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "老头，别光盯着看呀！趁热咬一口，撒了尾火虎秘制孜然的！比你天星岩上啃十万年风沙香多了吧？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "……唔？！这凡尘烟火之味……滚烫、辛辣、竟带着一丝令沉寂道心微微颤动的鲜活生机！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "陛下慢用。青鸾一族如今在江海滨海安了新家，每日看潮起潮落，比守着冷冰冰的瑶池快活百倍。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈……方天涯那小子说的不错。与其关起门来守着一池死水，不如走下来尝尝这人间百味！老板，再来十串，再加一杯王姑娘的草药奶茶！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【后日谈 · 第二幕：江海大学答辩教室的满分奇迹】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "徐教授",
+        "portrait": "npc_xu",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "方天涯、陆知远，你们俩这篇《基于非确定性人道变量的分布式多界共识架构》——虽说术语还是带点修仙味儿，但逻辑滴水不漏。我给100分，满分通过！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "卧槽！！徐教授给满分了！！我不是在做梦吧？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "掐你一下——痛吧？不是梦！快出来，惜雨带着小星念和苏姐、慕哥已经在银杏大道等你拍毕业全家福啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "天哥，今天风和日丽。外祖父与娘亲也借星门过来观礼了，连娘亲都把《甄嬛传》和《琅琊榜》全套追完啦。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "我也把大伯1998年的那封未寄家书亲手交给了我爸。二十多年的心结，今天终于彻底圆满。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【后日谈 · 第三幕：二十年后的江海市桃花树下】"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "二十载春风转瞬而过。江海市滨江公园的千亩桃花开得如云似霞。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "花瓣纷飞的小径上，一名背着素色画夹的温润青年与一位捧着热茶的明媚女子擦肩而过。两人的目光在漫天桃雨中轻轻交汇，同时微微一怔。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "画夹青年",
+        "portrait": "npc_xuanmingzi",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "……奇怪，姑娘，我们是不是在哪里见过？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "捧茶女子",
+        "portrait": "npc_qiuyuelan",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "真巧……我方才也正想问先生，百年前那场桃花之约，先生这次怎么没有迟到？"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "二人相视一笑，春风拂落满肩桃花。百年前鄷都的血书遗愿，终在这方自由温暖的现世得偿所愿。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "星海温柔流转，手机群聊「星宿互助群（34人）」依然热闹地叮咚作响。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "「天道给你写好了最优解，但人类偏要选那个带Bug的选项。」"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "「也许每一个不完美的现世，都藏着属于自己的星辰劫。8 个结局，大侠这次可曾无憾？」"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "CAST_FAREWELL_E8"
+      },
+      {
+        "op": "UNLOCK_ENDING",
+        "endingId": "E8_UNSCRIPTED_ERA"
+      },
+      {
+        "op": "ROLL_CREDITS",
+        "endingId": "E8_UNSCRIPTED_ERA"
+      }
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+name: Build iOS IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'XCJ/app/src/main/java/com/**'
+      - 'assets_hd/**'
+      - 'ios_game/**'
+      - 'XCJ_iOS/**'
+      - '.github/workflows/build-ios.yml'
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 7.6.4
+
+      - name: Compile Java game core with TeaVM
+        working-directory: ios_game
+        run: gradle generateJavaScript --no-daemon --console=plain
+
+      - name: Package HD assets for WebApp bundle
+        run: python3 ios_game/build_web_bundle.py
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project and archive unsigned iOS app
+        working-directory: XCJ_iOS
+        run: |
+          xcodegen generate
+          xcodebuild clean archive \
+            -project XCJ.xcodeproj \
+            -scheme XCJ \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/XCJ.xcarchive \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Package unsigned IPA
+        working-directory: XCJ_iOS
+        run: |
+          test -f build/XCJ.xcarchive/Products/Applications/XCJ.app/WebApp/index.html
+          test -f build/XCJ.xcarchive/Products/Applications/XCJ.app/WebApp/js/xcj-game.js
+          test -f build/XCJ.xcarchive/Products/Applications/XCJ.app/WebApp/assets/data_pack.json
+          python3 - << 'EOF'
+          import plistlib
+          pl = plistlib.load(open("build/XCJ.xcarchive/Products/Applications/XCJ.app/Info.plist", "rb"))
+          for k in ["LSRequiresIPhoneOS", "UISupportedInterfaceOrientations", "UILaunchScreen", "UIApplicationSceneManifest", "CFBundleDisplayName"]:
+              assert k in pl, f"Missing {k} in compiled Info.plist!"
+          print("Verified compiled Info.plist keys:", sorted(pl.keys()))
+          EOF
+          mkdir -p build/Payload
+          cp -R build/XCJ.xcarchive/Products/Applications/XCJ.app build/Payload/
+          cd build
+          zip -qry ../XCJ-iOS-unsigned.ipa Payload
+          ls -lh ../XCJ-iOS-unsigned.ipa
+
+      - name: Upload unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: XCJ-iOS-unsigned-ipa
+          path: XCJ_iOS/XCJ-iOS-unsigned.ipa
+          retention-days: 30
+
+      - name: Publish unsigned IPA to GitHub Release (latest)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="latest-ios"
+          TITLE="XCJ iOS Unsigned Build (Latest)"
+          NOTES="Automatic iOS unsigned IPA build from commit \`${GITHUB_SHA::7}\` (run #${GITHUB_RUN_NUMBER})."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" XCJ_iOS/XCJ-iOS-unsigned.ipa --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
+          else
+            gh release create "$TAG" XCJ_iOS/XCJ-iOS-unsigned.ipa \
+              --title "$TITLE" \
+              --notes "$NOTES" \
+              --target "$GITHUB_SHA" \
+              --latest
+          fi

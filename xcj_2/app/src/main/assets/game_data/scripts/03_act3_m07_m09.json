@@ -1,0 +1,1155 @@
+[
+  {
+    "scriptId": "S07_AUTO_ARRIVE_GATE",
+    "chapter": "M07",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S07:R01",
+      "condition": "!flags.s07_gate_seen",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_04_mystery"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "踏过校园后山的紫色裂隙，空气骤然化作清冽松雪。青石牌坊上「无崖观」三个苍劲大字在星雪中若隐若现。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧槽……这画风一秒切回古风仙侠！连石阶上的青苔都带着第一部复古滤镜！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "这里就是……师父和两位师兄住过的地方吗？为什么我站在台阶下，眼泪自己就掉下来了……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "青儿，别怕。那些悲剧是过去的星辰界留下的疤，咱们今天是来替它画上句号的。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "这片星隙里盘踞着归墟种下的心魔障气，诸位紧随我身后，直上断崖旧誓台。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "小心脚下，心魔最擅长拿记忆里最痛的选择题当武器。婉青，别顺着它的逻辑走。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "放心吧苏姐。我叶婉青在人文学院写论文最擅长的，就是把导师出的烂题目推翻重写！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "s07_gate_seen",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "M07_WANQING_AWAKENING",
+    "chapter": "M07",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M07_AWAKEN",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_awakening_wanqing"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第七章 · 无崖残雪，旧梦重圆",
+        "bannerSubtitle": "青儿不是谁的选项，是执扇破局的人"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "无崖断崖旧誓台，漫天星雪纷扬。一团翻涌着暗红血雾与金色数据流的扭曲黑影挡在悬崖尽头——那是归墟用无崖观灭门惨案捏造出的「天道心魔·伪血魔」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "天道心魔（伪血魔幻影）",
+        "portrait": "npc_emperor",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "看到了吗，叶婉青？这就是《天道之书》早就写死的宿命——前世无崖观灭门，你与胡惜雨之间永远只能留下一个！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "天道心魔（伪血魔幻影）",
+        "portrait": "npc_emperor",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "要么她被强封星君永隔天涯，要么你在玄阴山禁制下香消玉殒。签下归墟的现世安稳协议吧，删掉这些痛苦记忆，当个无忧无虑的普通大学生不好吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "闭嘴！！狗屁心魔少拿第一部的虐心剧本吓唬人！青儿，别听它胡说，这一次我绝不会再——"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "方天涯，退后半步。这笔账，该由我自己算。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "叶婉青一步步走向心魔。眼前浮现无崖观主递来糖葫芦的慈爱笑颜，浮现大师兄孙叔礼与二师兄周季智挡在门前的背影，也浮现胡惜雨飞升前回眸微笑托付的一幕。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "一滴清泪滑过她脸颊，却在半空轰然化作璀璨青金星火！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "忘掉师父？忘掉两位师兄？忘掉惜雨拿命护住我们的情分？就为了换你算法里那套所谓「零痛苦、零风险、最优解」的假人生？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "听好了，狗屁天道！我叶婉青这辈子最讨厌做别人递过来的选择题——<em c=\"gold\">师父的糖葫芦我要吃，惜雨我要一起救回来，至于你这二选一破剧本，老娘今天亲手撕了！！</em>"
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_4"
+      },
+      {
+        "op": "SHADER_PULSE",
+        "effect": "WANQING_AWAKEN",
+        "durationMs": 500
+      },
+      {
+        "op": "CAM_SHAKE",
+        "intensity": 10,
+        "durationMs": 350
+      },
+      {
+        "op": "NARRATOR",
+        "text": "轰——！青鸾清啸响彻云霄！前世小青儿的赤诚灵力与现世叶婉青的锐利决断彻底合一，掌中折扇绽放出无崖观至高奥义《青鸾断尘扇》！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "这就是反套路大女主的含金量吗？！太帅了叶姐！以后你就是我们队里的精神股东！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "漂亮。把强行二选一的霸王条款撕得粉碎，这才像我们的人。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "方天涯，别摆出那副欠了我八百顿火锅的愧疚表情了——先一起把这团装神弄鬼的心魔拍成渣，再把你另一个女朋友从天庭工位上捞下来算总账！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B07",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "伪血魔化作青烟消散，无崖残雪渐渐转暖。断崖石碑旁，一只浑身雪白、头顶金冠、气场堪比班主任的雄鸡神兽猛地跳了出来！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "昴日鸡",
+        "portrait": "xx_xx07",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "咯咯——吵死了！！睡个回笼觉都能被心魔吵醒！还有，先声明一件事：本座乃西方白虎宿<term id=\"GL_WEST_BAIHU\">昴（mǎo）日鸡</term>！三声！谁再敢读成昂日鸡，本座啄烂他的语文课本！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "是、是昴（mǎo）大哥！！我小学拼音满分绝对不念错！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "昴日鸡",
+        "portrait": "xx_xx07",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "算你识相！青儿丫头刚才那番撕剧本的宣言甚合本座胃口——走吧，本座入队给你们当人工防迟到闹钟兼护盾闪避专家！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "雪雾散尽，断崖石台上留下一串淡淡的糖葫芦香气。叶婉青望着东方天际，轻轻转头看向方天涯。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "方天涯，认真问你一句——前世今生，在无崖残雪前，你心底最深的执念究竟是什么？"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX07"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【抉择点 4】无崖残雪前，方天涯最深的执念是什么？",
+        "options": [
+          {
+            "id": "c4_both",
+            "text": "绝不再让剧本把你和惜雨拆散",
+            "effects": [
+              {
+                "op": "ADD_STAT",
+                "key": "dual_harmony",
+                "delta": 15
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 6
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 6
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "当年我眼睁睁看着天道逼我们在离别和牺牲之间选一边。这一次，我要你和惜雨都能笑着站在阳光底下，谁也不用成全谁的遗憾。"
+              },
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "嗯。那咱们拉钩——先去滨海古天文台，把星君大人接回现世喝奶茶！"
+              }
+            ]
+          },
+          {
+            "id": "c4_wq",
+            "text": "再也不要让你孤身面对无崖旧梦",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 14
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "无崖观的雪太冷了，我绝不会再让你一个人扛下所有痛。从今往后，我都在你身旁。"
+              },
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "blush",
+                "side": "RIGHT",
+                "text": "……笨蛋，突然这么正经干嘛。好了，别磨蹭，去滨海吧！"
+              }
+            ]
+          },
+          {
+            "id": "c4_team",
+            "text": "拉着兄弟们一起掀翻天庭算力！",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "team",
+                "delta": 15
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "smug",
+                "side": "LEFT",
+                "text": "最遗憾的是以前太弱，只能被动挨打！现在有阿远、慕兄、苏姐还有大家，我要把西王母的服务器连根拔起！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "慕云峰",
+                "portrait": "hero_muyunfeng",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "好！慕某愿随方兄血战到底！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "大喜讯！！我跟苏姐破译了胡惜雨留在群里的加密星图——今晚满月涨潮，只要重启滨海百年古天文台的赤道仪，就能撕开一道高带宽跨界星门，直接把惜雨真身接回现世！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "太好了！全员出发，滨海古天文台！"
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M07",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M08",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_010_MAORIJI_PRONUNCIATION",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX07"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M07"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "S08_AUTO_ARRIVE_COAST",
+    "chapter": "M08",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S08:R01",
+      "condition": "!flags.s08_coast_seen",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_00_crisis"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "东海暴雨倾盆，浪涛拍碎在百年灯塔的礁石滩上。海雾深处，归墟科技的银白无人机阵列正疯狂盘旋。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "凌霜华比我们想得更快——她已经带人封锁了赤道仪穹顶和礁石星门祭坛！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "别慌，我用手机热点给索星石做中继信号，只要冲到海边祭坛稳住15秒，惜雨姐就能满格下载到现世！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "「下载」这个词听起来怪怪的，但听着就很提神！方天涯，冲锋！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "s08_coast_seen",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "M08_XIYU_DESCENT",
+    "chapter": "M08",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M08_PORTAL",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_xiyu_descent"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第八章 · 跨界信号满格",
+        "bannerSubtitle": "星君辞职信已发送，违约金拿拳头结"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "暴雨如注，海风呼啸。归墟CEO凌霜华率领两尊银甲月华的南方朱雀大将矗立于星门祭坛前，一道青鸾风刃轰然击碎了百年赤道仪主轴！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "赤道仪已经碎了，星门倒计时归零。方天涯，你以为凭几块残片和一台二手平板，就能从西王母眼皮底下接走天庭星君？别天真了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "吾乃南方朱雀先锋<term id=\"GL_SOUTH_ZHUQUE\">星日马</term>！奉西王母谕令封锁东海星门，凡人速速退散！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "星日马……我们真的要对星君大人的现世友人出手吗？总觉得西王母的命令透着古怪……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "可恶！赤道仪断电了，星门漩涡正在缩小——惜雨！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "就在星门缩成最后一点微光的刹那，一声清越得足以劈开暴风黑夜的古琴长鸣，竟直接自九天雷云之上轰然贯落！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "？？？",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "谁说……星门只能从外面开？",
+        "glossaryTags": [
+          "GL_XINGJUN"
+        ]
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_4"
+      },
+      {
+        "op": "SHADER_PULSE",
+        "effect": "XIYU_DESCENT",
+        "durationMs": 500
+      },
+      {
+        "op": "CAM_SHAKE",
+        "intensity": 10,
+        "durationMs": 400
+      },
+      {
+        "op": "NARRATOR",
+        "text": "漫天金赤狐火顺着裂纹倒灌人间！半残的星君霞衣在海风中猎猎翻飞，怀抱凤鸣古琴的绝美少女踏碎雷雨缓步落下——正是<term id=\"GL_XINGJUN\">胡惜雨</term>真身！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "她落地后先不慌不忙地扶稳被海风吹歪的红玉发簪，随即清冷目光如刀般扫向凌霜华。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "替我转告西王母——辞职信我已留在星宿宫案头。天庭无双休、克扣自由、还妄动我外祖父与我心爱之人……这星君，我不干了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "惜雨……你真的下来了！信号终于不是1格了！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "叶婉青潇洒走上前，将一把透明长柄雨伞稳稳撑在胡惜雨头顶，歪头嫣然一笑。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "欢迎辞职下凡，星君大人。刚才你出场特效经费挺贵吧？等把对面那位归墟CEO打跑，我请你喝现世的芋泥波波奶茶——三分糖少冰，比天上不死药好喝一万倍。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "青儿……现世的衣裳很衬你。好，天哥、青儿——如当年一样，并肩破阵吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "全员六大主角正式满编集结！！顺便检测到超高能<term id=\"GL_COMBO_LINK\">星轨连携合击</term>波动——双姝同心·逆星斩已解锁！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "等等！星君本尊降临，凌霜华竟敢下令直接抹杀星君？！西王母不是说只是「请星君回宫休养」吗？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "休得多问！执行最高清除指令！"
+      },
+      {
+        "op": "ADD_HERO",
+        "heroId": "xiyu",
+        "minLevel": 45
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B08",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX19"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX20"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "凌霜华青鸾羽翼受创，冷哼一声化作青光遁入雷云。星日马收起长枪单膝跪地，张月鹿亦轻抚白鹿琴弦施礼。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "星君大人恕罪！属下受西王母蒙蔽，险些铸成大错！既然西王母欲害星君与狐王，我星日马与张月鹿愿临阵倒戈，誓死追随新星君与方少侠！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "请让我用月华星愈为诸位疗伤。现世的海风与轻音乐……比冷冰冰的星宫温柔多了。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "战后众人回到老城编辑部烘干衣服。方才还霸气侧漏的胡惜雨刚跨进屋门，突然对着地板上嗡嗡滑过的白色圆盘拔出了凤鸣琴——"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "且慢！此乃何方圆盘铁妖，竟敢在屋内自行巡逻、还妄图吞噬我裙摆？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈停手！！那是扫地机器人！！我分十二期免息买的，劈坏了咱今晚只能喝西北风！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "众人笑作一团。随后胡惜雨神色转为温柔，从袖中捧出一枚泛着暖光的玉铃铛——里面静静沉睡着一团毛茸茸的九尾光影。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "天哥，青儿……这是我冒死保下的未生星灵小狐「<term id=\"GL_XINGNIAN\">星念</term>」。待此战彻底平息，她就能平安降临在这方温暖人间了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "真可爱呀……好啦，既然星君大人都辞职下凡了，方天涯，老实交代——以后你这颗榆木脑袋到底归谁管？"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【抉择点 5】双姝重逢，叶婉青笑问你以后归谁管？",
+        "options": [
+          {
+            "id": "c5_both",
+            "text": "归你们俩共管，谁也别想再拆散我们！",
+            "effects": [
+              {
+                "op": "ADD_STAT",
+                "key": "dual_harmony",
+                "delta": 25
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 6
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 6
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "我归你们俩共管！单号日陪青儿吃糖葫芦，双号日陪惜雨逛现世，谁也别想再把咱们写进悲剧里！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "smug",
+                "side": "RIGHT",
+                "text": "算你小子有觉悟！惜雨，咱们俩击掌成交！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "胡惜雨",
+                "portrait": "hero_xiyu",
+                "emotion": "blush",
+                "side": "RIGHT",
+                "text": "……青儿惯会打趣。不过，能与你们二人同行，惜雨心满意足。"
+              }
+            ]
+          },
+          {
+            "id": "c5_wq",
+            "text": "先听青儿的！",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 14
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "blush",
+                "side": "LEFT",
+                "text": "便利店那天是青儿第一时间挡在我前面，我当然先听叶老板排班！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "哼哼，记你表现良好。"
+              }
+            ]
+          },
+          {
+            "id": "c5_xy",
+            "text": "绝不负惜雨！",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 14
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "惜雨为了咱们连星君之位都掀了，我这辈子绝不负她。"
+              },
+              {
+                "op": "SAY",
+                "speaker": "胡惜雨",
+                "portrait": "hero_xiyu",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "天哥此言，胜过三界一切誓约。"
+              }
+            ]
+          },
+          {
+            "id": "c5_team",
+            "text": "先归陆知远排班干活搞事业！",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "team",
+                "delta": 15
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "smug",
+                "side": "LEFT",
+                "text": "感情先缓一缓！现在阿远刚排好攻坚排期表，咱们先搞定西王母再谈恋爱！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "陆知远",
+                "portrait": "hero_lu",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "好兄弟！今晚加鸡腿，全员965冲刺反攻计划！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "对了，还有一件万分火急的军情——西王母为了逼我交出星君权柄，已将外祖父九尾狐王胡翌晨囚于瑶池禁殿。咱们必须先借星门短暂返回<term id=\"GL_XINGCHENJIE\">星辰界</term>玄阴雪峰，会合娘亲<term id=\"GL_HUQINGNING\">胡清凝</term>与仇月岚谷主共商破局！"
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_024_CRAZY_THURSDAY",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_019_VACUUM_BOSS",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M08",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M09",
+        "toStage": 1
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX19"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX20"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M08"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "M09_STAR_REALM_ALLIANCE",
+    "chapter": "M09",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M09_HUQINGNING",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_05_peace"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第九章 · 旧界回响·两界之盟",
+        "bannerSubtitle": "带岳母大人逛菜市场需要多大勇气"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "借由胡惜雨稳固的跨界星门，六人踏上了久违的星辰界玄阴雪峰。云海翻涌，九尾狐祠前的古亭在雪色中静静伫立。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "家人们谁懂啊！！活的修仙界5A景区！！连空气里都没有汽车尾气味！赶紧让我拍两张Vlog留念——回去发朋友圈绝对全系点赞第一！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "红白长裙随风轻扬，气场两米八的九尾狐太后<term id=\"GL_HUQINGNING\">胡清凝</term>缓步走出古亭，身旁站着神色清冷坚定的绝情谷主<term id=\"GL_QIUYUELAN\">仇月岚</term>。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "胡、胡伯母好！初次正式登门，一点现世薄礼不成敬意——这是一盒无糖即食燕窝，外加一台提前离线缓存好76集《甄嬛传》的高清平板！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡清凝",
+        "portrait": "npc_qingning",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "嗯？现世竟有此等无需灵气就能放映世态人情的发光玉板？让本宫瞧一集……"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "十分钟后，九尾狐太后双眸放光，紧紧抱着平板爱不释手。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡清凝",
+        "portrait": "npc_qingning",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "妙啊！这现世宫斗兵法步步为营，比西王母那老妖婆只会拿武力扣人的粗鄙手段高明一百倍！天涯，你这孩子很懂事。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "娘亲，咱们不是来商讨营救外祖父和反攻归墟的大计吗……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仇月岚",
+        "portrait": "npc_qiuyuelan",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "诸位，容月岚插一句。月前我循着华夏镇老妇的线索探访幽冥渡口，发现<term id=\"GL_XUANMINGZI\">轩明子</term>的魂魄并未进入轮回——他和前任星君<term id=\"GL_SUXINGLAN\">苏星澜</term>的残魂，全被天庭审计司强行锁在了鄷都死档库！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "大伯的残魂竟然在鄷都？！那我们一定要闯一趟幽冥界！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "正说话间，雪峰天际骤然响起轰鸣引擎声！一尊融合了仙界金色符阵与现世重工炮管的巨型机甲从天而降，后面还追着一条气喘吁吁、满脸写着「加班怨气」的威武金龙！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "救命啊方天涯！！西王母派跨界清道夫追杀本龙就算了，这破机甲还拿我当充电宝！！本龙<term id=\"GL_EAST_QINGLONG\">亢金龙</term>强烈要求按三倍法定节假日工资结算加班费！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "天机机甲「太一零号」？！西王母居然把仙界大阵和现世重工业缝合在一起了！全员迎战，把亢金龙大哥救下来！"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_boss_xingxiu"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B09",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX10"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "太一零号轰然炸成满地齿轮与符纸。亢金龙甩了甩金须，舒坦地伸了个大懒腰。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "爽快！还是跟着方小子打架痛快！我顺手把两界自由传送锚点给你们焊死了，以后现世和星辰界随便飞，绝不收费！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "傍晚时分，胡清凝独自在雪峰望月台叫住方天涯，目光深邃而锐利。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡清凝",
+        "portrait": "npc_qingning",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "天涯，老实回答本宫一个问题。西王母已将两界命运死死绑在一处——若最终决战只能保全「现世地球」或「星辰界」其一，你会如何抉择？"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【抉择点 6】胡清凝试探：现世与星辰界如何抉择？",
+        "options": [
+          {
+            "id": "c6_both",
+            "text": "全都要，两界本就互为因果！",
+            "effects": [
+              {
+                "op": "ADD_STAT",
+                "key": "humanity_spark",
+                "delta": 10
+              },
+              {
+                "op": "ADD_STAT",
+                "key": "dual_harmony",
+                "delta": 15
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "smug",
+                "side": "LEFT",
+                "text": "伯母，借用婉青的话——我们这帮人最讨厌做二选一的破选择题！两界互为因果，现世和星辰界，我一个都不放弃！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "胡清凝",
+                "portrait": "npc_qingning",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "好狂的口气……像极了当年那个傻小子苏星澜。行，本宫信你一回！"
+              }
+            ]
+          },
+          {
+            "id": "c6_real",
+            "text": "优先守护现世普通人",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 8
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "现世有千万毫无修为的普通人，我生于斯长于斯，绝不能看着江海市沦为天道电池。"
+              },
+              {
+                "op": "SAY",
+                "speaker": "胡清凝",
+                "portrait": "npc_qingning",
+                "emotion": "normal",
+                "side": "RIGHT",
+                "text": "不忘本心，倒也是大丈夫所为。"
+              }
+            ]
+          },
+          {
+            "id": "c6_star",
+            "text": "绝不负惜雨与星辰界",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 10
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "这里有惜雨的家、有青儿的无崖观，我拼死也会护住星辰界一草一木！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "胡清凝",
+                "portrait": "npc_qingning",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "好孩子，惜雨没有看错人。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "好了，两界同盟达成！现在咱们立刻传回现世，直捣江海新区「云海超算数据中心」，拔掉《天书OS》的算力命门！"
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M09",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M10",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_020_QINGNING_DRAMA",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX10"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M09"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  }
+]

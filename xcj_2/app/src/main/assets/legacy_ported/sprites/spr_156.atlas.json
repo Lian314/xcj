@@ -1,0 +1,27 @@
+{
+    "legacySprId": 156,
+    "actionCount": 1,
+    "frameCount": 1,
+    "frames": [
+        {
+            "frameIndex": 0,
+            "width": 372,
+            "height": 496,
+            "anchorX": 410,
+            "anchorY": 496,
+            "fileName": "spr_156_f0.png"
+        }
+    ],
+    "actions": [
+        [
+            1,
+            0
+        ]
+    ],
+    "viewRect": [
+        -205,
+        -248,
+        186,
+        248
+    ]
+}

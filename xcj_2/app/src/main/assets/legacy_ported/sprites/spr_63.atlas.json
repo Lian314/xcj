@@ -1,0 +1,119 @@
+{
+    "legacySprId": 63,
+    "actionCount": 2,
+    "frameCount": 10,
+    "frames": [
+        {
+            "frameIndex": 0,
+            "width": 158,
+            "height": 102,
+            "anchorX": 80,
+            "anchorY": 102,
+            "fileName": "spr_63_f0.png"
+        },
+        {
+            "frameIndex": 1,
+            "width": 138,
+            "height": 188,
+            "anchorX": 78,
+            "anchorY": 188,
+            "fileName": "spr_63_f1.png"
+        },
+        {
+            "frameIndex": 2,
+            "width": 174,
+            "height": 248,
+            "anchorX": 78,
+            "anchorY": 248,
+            "fileName": "spr_63_f2.png"
+        },
+        {
+            "frameIndex": 3,
+            "width": 224,
+            "height": 268,
+            "anchorX": 102,
+            "anchorY": 272,
+            "fileName": "spr_63_f3.png"
+        },
+        {
+            "frameIndex": 4,
+            "width": 256,
+            "height": 274,
+            "anchorX": 120,
+            "anchorY": 272,
+            "fileName": "spr_63_f4.png"
+        },
+        {
+            "frameIndex": 5,
+            "width": 62,
+            "height": 64,
+            "anchorX": 46,
+            "anchorY": 92,
+            "fileName": "spr_63_f5.png"
+        },
+        {
+            "frameIndex": 6,
+            "width": 60,
+            "height": 118,
+            "anchorX": 66,
+            "anchorY": 168,
+            "fileName": "spr_63_f6.png"
+        },
+        {
+            "frameIndex": 7,
+            "width": 128,
+            "height": 224,
+            "anchorX": 62,
+            "anchorY": 226,
+            "fileName": "spr_63_f7.png"
+        },
+        {
+            "frameIndex": 8,
+            "width": 136,
+            "height": 262,
+            "anchorX": 66,
+            "anchorY": 262,
+            "fileName": "spr_63_f8.png"
+        },
+        {
+            "frameIndex": 9,
+            "width": 198,
+            "height": 262,
+            "anchorX": 98,
+            "anchorY": 262,
+            "fileName": "spr_63_f9.png"
+        }
+    ],
+    "actions": [
+        [
+            1,
+            0,
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            10,
+            4
+        ],
+        [
+            1,
+            5,
+            1,
+            6,
+            1,
+            7,
+            1,
+            8,
+            10,
+            9
+        ]
+    ],
+    "viewRect": [
+        -60,
+        -136,
+        68,
+        122
+    ]
+}

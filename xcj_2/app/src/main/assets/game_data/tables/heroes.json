@@ -1,0 +1,422 @@
+[
+  {
+    "id": "fang",
+    "index": 0,
+    "name": "方天涯",
+    "chatNickname": "早八剑仙(在线求捞)",
+    "weaponType": "LIGHT_SWORD",
+    "roleSummary": "高速物攻连击手 / 破势先手 / 全能净化辅助",
+    "portraitKey": "hero_fang",
+    "defaultWeaponId": "W00",
+    "reserveEntryEffect": "星隙剑鸣：登场速度微幅提升",
+    "growth": {
+      "baseHp": 120,
+      "hpGrowth": 42,
+      "baseMp": 60,
+      "mpGrowth": 4,
+      "basePAtk": 42,
+      "pAtkGrowth": 15,
+      "basePDef": 40,
+      "pDefGrowth": 16,
+      "baseMAtk": 38,
+      "mAtkGrowth": 12,
+      "baseMDef": 45,
+      "mDefGrowth": 9,
+      "baseSpd": 34,
+      "spdGrowth": 8,
+      "baseCritPct": 20
+    },
+    "skills": [
+      {
+        "learnLevel": 1,
+        "skillId": "SK_FANG_01"
+      },
+      {
+        "learnLevel": 5,
+        "skillId": "SK_FANG_02"
+      },
+      {
+        "learnLevel": 12,
+        "skillId": "SK_FANG_03"
+      },
+      {
+        "learnLevel": 20,
+        "skillId": "SK_FANG_04"
+      },
+      {
+        "learnLevel": 30,
+        "skillId": "SK_FANG_05"
+      },
+      {
+        "learnLevel": 42,
+        "skillId": "SK_FANG_06"
+      },
+      {
+        "learnLevel": 55,
+        "skillId": "SK_FANG_07"
+      },
+      {
+        "learnLevel": 68,
+        "skillId": "SK_FANG_08"
+      },
+      {
+        "learnLevel": 82,
+        "skillId": "SK_FANG_09"
+      },
+      {
+        "learnLevel": 98,
+        "skillId": "SK_FANG_10"
+      }
+    ]
+  },
+  {
+    "id": "wanqing",
+    "index": 1,
+    "name": "叶婉青",
+    "chatNickname": "青儿(糖葫芦原教旨主义)",
+    "weaponType": "SPIRIT_FAN",
+    "roleSummary": "双防均衡战辅 / 五行全覆盖破盾 / 护盾反制",
+    "portraitKey": "hero_wanqing",
+    "defaultWeaponId": "W20",
+    "reserveEntryEffect": "青风入阵：登场微护全队",
+    "growth": {
+      "baseHp": 115,
+      "hpGrowth": 38,
+      "baseMp": 85,
+      "mpGrowth": 6,
+      "basePAtk": 36,
+      "pAtkGrowth": 12,
+      "basePDef": 38,
+      "pDefGrowth": 16,
+      "baseMAtk": 38,
+      "mAtkGrowth": 14,
+      "baseMDef": 38,
+      "mDefGrowth": 16,
+      "baseSpd": 26,
+      "spdGrowth": 6,
+      "baseCritPct": 20
+    },
+    "skills": [
+      {
+        "learnLevel": 1,
+        "skillId": "SK_WQ_01"
+      },
+      {
+        "learnLevel": 8,
+        "skillId": "SK_WQ_02"
+      },
+      {
+        "learnLevel": 16,
+        "skillId": "SK_WQ_03"
+      },
+      {
+        "learnLevel": 25,
+        "skillId": "SK_WQ_04"
+      },
+      {
+        "learnLevel": 34,
+        "skillId": "SK_WQ_05"
+      },
+      {
+        "learnLevel": 46,
+        "skillId": "SK_WQ_06"
+      },
+      {
+        "learnLevel": 58,
+        "skillId": "SK_WQ_07"
+      },
+      {
+        "learnLevel": 70,
+        "skillId": "SK_WQ_08"
+      },
+      {
+        "learnLevel": 84,
+        "skillId": "SK_WQ_09"
+      },
+      {
+        "learnLevel": 98,
+        "skillId": "SK_WQ_10"
+      }
+    ]
+  },
+  {
+    "id": "lu",
+    "index": 2,
+    "name": "陆知远",
+    "chatNickname": "野生架构师·阿远",
+    "weaponType": "RUNE_DECK",
+    "roleSummary": "弱点解析师 / 破盾专家 / 团队回蓝与科技干扰",
+    "portraitKey": "hero_lu",
+    "defaultWeaponId": "W30",
+    "reserveEntryEffect": "终端热插拔：登场扫描敌弱点",
+    "growth": {
+      "baseHp": 105,
+      "hpGrowth": 34,
+      "baseMp": 95,
+      "mpGrowth": 7,
+      "basePAtk": 26,
+      "pAtkGrowth": 8,
+      "basePDef": 32,
+      "pDefGrowth": 12,
+      "baseMAtk": 40,
+      "mAtkGrowth": 14,
+      "baseMDef": 40,
+      "mDefGrowth": 15,
+      "baseSpd": 32,
+      "spdGrowth": 7,
+      "baseCritPct": 18
+    },
+    "skills": [
+      {
+        "learnLevel": 1,
+        "skillId": "SK_LU_01"
+      },
+      {
+        "learnLevel": 7,
+        "skillId": "SK_LU_02"
+      },
+      {
+        "learnLevel": 15,
+        "skillId": "SK_LU_03"
+      },
+      {
+        "learnLevel": 24,
+        "skillId": "SK_LU_04"
+      },
+      {
+        "learnLevel": 35,
+        "skillId": "SK_LU_05"
+      },
+      {
+        "learnLevel": 48,
+        "skillId": "SK_LU_06"
+      },
+      {
+        "learnLevel": 60,
+        "skillId": "SK_LU_07"
+      },
+      {
+        "learnLevel": 72,
+        "skillId": "SK_LU_08"
+      },
+      {
+        "learnLevel": 86,
+        "skillId": "SK_LU_09"
+      },
+      {
+        "learnLevel": 98,
+        "skillId": "SK_LU_10"
+      }
+    ]
+  },
+  {
+    "id": "xiyu",
+    "index": 3,
+    "name": "胡惜雨",
+    "chatNickname": "星君已离线(勿cue)",
+    "weaponType": "GUQIN",
+    "roleSummary": "绝对法核炮台 / 末速沉着双法连发 / 全体大奶与驱散",
+    "portraitKey": "hero_xiyu",
+    "defaultWeaponId": "W13",
+    "reserveEntryEffect": "抚琴登场：全队回复10%真元",
+    "growth": {
+      "baseHp": 110,
+      "hpGrowth": 36,
+      "baseMp": 120,
+      "mpGrowth": 9,
+      "basePAtk": 30,
+      "pAtkGrowth": 10,
+      "basePDef": 32,
+      "pDefGrowth": 11,
+      "baseMAtk": 46,
+      "mAtkGrowth": 17,
+      "baseMDef": 44,
+      "mDefGrowth": 21,
+      "baseSpd": 16,
+      "spdGrowth": 4,
+      "baseCritPct": 22
+    },
+    "skills": [
+      {
+        "learnLevel": 1,
+        "skillId": "SK_XIYU_01"
+      },
+      {
+        "learnLevel": 10,
+        "skillId": "SK_XIYU_02"
+      },
+      {
+        "learnLevel": 18,
+        "skillId": "SK_XIYU_03"
+      },
+      {
+        "learnLevel": 28,
+        "skillId": "SK_XIYU_04"
+      },
+      {
+        "learnLevel": 38,
+        "skillId": "SK_XIYU_05"
+      },
+      {
+        "learnLevel": 48,
+        "skillId": "SK_XIYU_06"
+      },
+      {
+        "learnLevel": 60,
+        "skillId": "SK_XIYU_07"
+      },
+      {
+        "learnLevel": 72,
+        "skillId": "SK_XIYU_08"
+      },
+      {
+        "learnLevel": 86,
+        "skillId": "SK_XIYU_09"
+      },
+      {
+        "learnLevel": 98,
+        "skillId": "SK_XIYU_10"
+      }
+    ]
+  },
+  {
+    "id": "muyunfeng",
+    "index": 4,
+    "name": "慕云峰",
+    "chatNickname": "剑修慕某(语音转文字)",
+    "weaponType": "GREATSWORD",
+    "roleSummary": "前排重装坦克 / 援护嘲讽 / 反击反伤流核心",
+    "portraitKey": "hero_muyunfeng",
+    "defaultWeaponId": "W42",
+    "reserveEntryEffect": "护道重锋：登场自动获得20%MaxHP护盾",
+    "growth": {
+      "baseHp": 150,
+      "hpGrowth": 50,
+      "baseMp": 65,
+      "mpGrowth": 4,
+      "basePAtk": 40,
+      "pAtkGrowth": 14,
+      "basePDef": 48,
+      "pDefGrowth": 20,
+      "baseMAtk": 28,
+      "mAtkGrowth": 9,
+      "baseMDef": 36,
+      "mDefGrowth": 13,
+      "baseSpd": 22,
+      "spdGrowth": 5,
+      "baseCritPct": 18
+    },
+    "skills": [
+      {
+        "learnLevel": 1,
+        "skillId": "SK_MU_01"
+      },
+      {
+        "learnLevel": 10,
+        "skillId": "SK_MU_02"
+      },
+      {
+        "learnLevel": 20,
+        "skillId": "SK_MU_03"
+      },
+      {
+        "learnLevel": 30,
+        "skillId": "SK_MU_04"
+      },
+      {
+        "learnLevel": 42,
+        "skillId": "SK_MU_05"
+      },
+      {
+        "learnLevel": 54,
+        "skillId": "SK_MU_06"
+      },
+      {
+        "learnLevel": 66,
+        "skillId": "SK_MU_07"
+      },
+      {
+        "learnLevel": 78,
+        "skillId": "SK_MU_08"
+      },
+      {
+        "learnLevel": 88,
+        "skillId": "SK_MU_09"
+      },
+      {
+        "learnLevel": 98,
+        "skillId": "SK_MU_10"
+      }
+    ]
+  },
+  {
+    "id": "su",
+    "index": 5,
+    "name": "苏见微",
+    "chatNickname": "见微(拒绝加班版)",
+    "weaponType": "TWIN_BLADES",
+    "roleSummary": "极限高速暴击刺客 / 阴阳双形态 / 异常引爆核爆手",
+    "portraitKey": "hero_su",
+    "defaultWeaponId": "W52",
+    "reserveEntryEffect": "审计突袭：登场速度+20%",
+    "growth": {
+      "baseHp": 100,
+      "hpGrowth": 33,
+      "baseMp": 80,
+      "mpGrowth": 6,
+      "basePAtk": 44,
+      "pAtkGrowth": 16,
+      "basePDef": 30,
+      "pDefGrowth": 11,
+      "baseMAtk": 42,
+      "mAtkGrowth": 15,
+      "baseMDef": 34,
+      "mDefGrowth": 12,
+      "baseSpd": 40,
+      "spdGrowth": 10,
+      "baseCritPct": 32
+    },
+    "skills": [
+      {
+        "learnLevel": 1,
+        "skillId": "SK_SU_01"
+      },
+      {
+        "learnLevel": 12,
+        "skillId": "SK_SU_02"
+      },
+      {
+        "learnLevel": 22,
+        "skillId": "SK_SU_03"
+      },
+      {
+        "learnLevel": 34,
+        "skillId": "SK_SU_04"
+      },
+      {
+        "learnLevel": 46,
+        "skillId": "SK_SU_05"
+      },
+      {
+        "learnLevel": 58,
+        "skillId": "SK_SU_06"
+      },
+      {
+        "learnLevel": 70,
+        "skillId": "SK_SU_07"
+      },
+      {
+        "learnLevel": 82,
+        "skillId": "SK_SU_08"
+      },
+      {
+        "learnLevel": 90,
+        "skillId": "SK_SU_09"
+      },
+      {
+        "learnLevel": 98,
+        "skillId": "SK_SU_10"
+      }
+    ]
+  }
+]

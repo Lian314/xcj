@@ -1,0 +1,824 @@
+[
+  {
+    "scriptId": "S05_AUTO_ARRIVE_DC",
+    "chapter": "M10",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S05:R01",
+      "condition": "!flags.s05_dc_seen",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_subway_rift"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "江海云海超算数据中心冷气森森，成排机柜闪烁着幽蓝与琥珀色指示灯，星隙视野下每条光纤都化作了流淌灵气的河道。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "终于到我的主场了！修仙界炼丹靠八卦炉，咱现世破天道靠机柜和终端！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "此地灵气运转好生奇特，虽有天庭禁制气息，却夹杂着一股……烤薯片与碳酸甜水的味道？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "十有八九有某位极客星宿提前溜进机房偷网打游戏了！走，杀去核心室！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "s05_dc_seen",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "M10_DATACENTER_CLIMAX",
+    "chapter": "M10",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M10_CORE",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_guixu_corp"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第十章 · 机房捉鼠记",
+        "bannerSubtitle": "修仙靠丹炉，黑客靠机柜，异曲同工"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "穿过蜿蜒的光纤迷宫，众人推开核心机房大门，顿时看傻了眼——一只戴着发光VR眼镜、盘腿飘在悬浮八卦主板上的银蓝灵鼠，正把千兆光纤当卫龙辣条嚼得嘎嘣脆！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嘿嘿嘿，把西王母的边缘算力挪30%来挖虚拟星石、再开一局3A大作全高画质，简直美滋滋——哟，来客人啦？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧槽！！<term id=\"GL_NORTH_XUANWU\">北方玄武</term>·虚日鼠？！哥们，你刚才把归墟防火墙改出了三个死锁漏洞，用的居然是异步协程抢占锁？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哟呵！现世还有识货的同行！你懂个屁，仙界《天道之书》底层居然是单线程同步阻塞架构，老古董得要死，随便丢几个并发异常就能让它CPU飙到100%！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "高山流水遇知音啊鼠哥！！来来来，咱俩现场合写一套「人道随机性注入病毒：Chaos.exe」，专门把《天书OS》的最优解算法搅成一锅粥！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "……这俩人一见面就已经彻底忘掉旁边还有四个大活人了。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "警报声骤然撕裂机房！半空中降下一道冷峻的全息天庭审计官投影，身旁一头覆盖玄冰水甲的巨兽被迫迈出沉重步伐。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "太白稽核官（投影）",
+        "portrait": "npc_guci",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "检测到非法入侵！太白防火墙阵列启动——激活水冷核心<term id=\"GL_NORTH_XUANWU\">壁水貐</term>，清除全部异常进程！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "……好吵……人好多……社恐犯了……但我脖子上的控制符在催我动手……对不起各位，你们快把我打醒吧，好想回水塔里听摇滚乐……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "放心壁水貐兄弟！咱们下手轻点——阿远、虚日鼠，注入Chaos.exe，强行击穿太白防火墙！"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_boss_xingxiu"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B10",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX21"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX22"
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "team",
+        "delta": 15
+      },
+      {
+        "op": "NARRATOR",
+        "text": "滋啦一声！满屏蓝屏代码滚过，太白防火墙应声崩溃！壁水貐松了口气，害羞地把头埋进厚重水盾后面。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "谢、谢谢你们救我出来……以后打架我站最前面给全队套45%护盾，只要不让我上台演讲就行……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "搞定！归墟总部88层顶楼的动态密钥已经被本鼠顺手扒下来啦！还顺带给你们每人发了个天庭内网福利红包！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "太好了！拿到动态密钥，下一站——总攻88层归墟科技总部大厦，彻底瘫痪《天书OS》！"
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M10",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M11",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_021_XURISHU_HACK",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX21"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX22"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M10"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "M11_GUIXU_HQ_CLIMAX",
+    "chapter": "M11",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M11_LING",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_guixu_corp"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第十一章 · 突袭归墟大厦",
+        "bannerSubtitle": "欢迎来到没有双休的现代天庭"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "众人乔装潜入88层归墟大厦——慕云峰被迫换上一身高定西装伪装海归霸总，却因为习惯性背手踱步，一路被保洁阿姨夸「这小伙子仪态真像老干部」。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "一路杀穿42层「996 KPI渡劫室」与66层「绿植压榨花园」后，六人终于推开88层全景落地窗总裁办公室大门。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "你们果然打到这里了。方天涯、苏见微，还有……星君胡惜雨。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "凌霜华缓缓摘下金丝眼镜，眼底浮现凌厉却疲惫的青鸾羽纹。窗外，整座江海市上空的金色同化网格已亮至刺眼。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "凌霜华，你的「天书覆盖网」马上就会被Chaos.exe彻底清空。别再替西王母卖命了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "……你以为我愿意看凡人变成行尸走肉吗？西王母手里攥着青鸾一族三百余口仙籍。我若不完成现世同步，全族都会在瑶池化为飞灰。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "凌姐姐……当年在星宿宫，爹爹曾说过你是唯一肯私下替他传信给娘亲的故交。为何今日要走到这一步？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "因为天道不可违！！若你们连我这关都过不去，又拿什么去瑶池面对西王母、拿什么去天星岩面对仙帝？！拔剑吧！让我看看你们配不配改写天书！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "既然你要亲自考校我们的觉悟——那就接招吧，青鸾神使！"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_boss_xingxiu"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B11",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "青色羽刃漫天飘散。凌霜华单膝触地，发丝微乱，却在抬头看见落地窗外逐渐消散的金色网格时，露出一丝如释重负的苦笑。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "伴随着陆知远敲下最后一个回车键，《天书OS》主服务器彻底瘫痪！楼下大街瞬间沸腾起来——学生奔向夜宵摊、情侣吵架又相拥、广场舞音响再度响彻江海夜空！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "你们看窗外！这才是活生生的人间烟火气！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "……我输了。地下灵能反应堆的最高权限交给你了，苏见微。里面封存着《天道之书》的现世镜像页，以及关于苏星澜与轩明子魂魄被锁在鄷都死档区的密档。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "现在，按你们的规矩处置我吧。"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【抉择点 7】击败青鸾神使凌霜华，是否留她一命共同反抗西王母？",
+        "options": [
+          {
+            "id": "c7_spare",
+            "text": "相信她的苦衷，约定推翻西王母还青鸾自由",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "lingshuanghua_alive",
+                "boolValue": true
+              },
+              {
+                "op": "ADD_STAT",
+                "key": "humanity_spark",
+                "delta": 10
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "站起来吧，凌总。冤有头债有主，逼你低头的是西王母。我们推翻瑶池那天，还你青鸾一族真正的自由——到时候瑶池秘门，记得替我们留条缝！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "凌霜华",
+                "portrait": "npc_ling",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "……方天涯，你和当年苏星澜一样，蠢得令人心折。一言为定，瑶池再见！"
+              }
+            ]
+          },
+          {
+            "id": "c7_seal",
+            "text": "绝不轻信敌方高管，当场封印她的仙力",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "lingshuanghua_alive",
+                "boolValue": false
+              },
+              {
+                "op": "ADD_STAT",
+                "key": "celestial_order",
+                "delta": 8
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "抱歉，立场不同不能冒险。虚日鼠，先用安全沙箱封住她的仙力，一切等打完西王母再说。"
+              },
+              {
+                "op": "SAY",
+                "speaker": "凌霜华",
+                "portrait": "npc_ling",
+                "emotion": "sad",
+                "side": "RIGHT",
+                "text": "……也在情理之中。祝你们好运吧。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "走，乘专用电梯直下归墟地下灵能反应堆深处的「星隙镜廊」，彻底销毁《天道之书》现世镜像！"
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M11",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M12",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_022_COW_REVOLUTION",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M11"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "M12_MIRROR_DEBATE",
+    "chapter": "M12",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M12_EMPEROR",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_04_mystery"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第十二章 · 星隙镜廊与天道之谜",
+        "bannerSubtitle": "原来你我皆是未定义变量"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "地下反应堆深处并非冰冷机器，而是一座倒映着万千平行星空的镜廊。正中央悬浮着一页流光溢彩的巨型玉简——《天道之书》现世镜像页。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "六人刚欲出手斩断镜像，镜廊穹顶骤然分出大日金光与太阴清辉！一道巍峨却透着十万年孤寂的身影自星海中缓缓步出——正是<term id=\"GL_XIANDI\">仙帝</term>本尊的道念投影！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "住手吧，方天涯。十万年来，你是继苏星澜之后，第二个走到这面镜子前的凡人。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "仙帝！你们派西王母搞什么《天书OS》，把活生生的人类改造成没有痛苦也没有热爱的木偶，今天这镜像我劈定了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "……你以为朕贪图区区凡间香火吗？睁开眼，看看真正的仙界吧。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "镜面骤然变换，映出令人窒息的苍凉景象：金碧辉煌的仙宫深处，星河正在干涸，天星岩正在风化，无数长生不老的仙人像石雕一样呆坐云端，早已丧失一切创造与渴望。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "三界乃闭环之池，久则死水热寂。唯独你们所在的「无天道自由域」，靠着短暂、脆弱、愚蠢却充满意外的凡人一生，源源不断诞生着鲜活的新变量。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "朕当年召苏星澜飞升、如今默许西王母同化现世，只为把你们的星火有序收纳入天道池中，延缓三界彻底归寂。方天涯，你若毁了天书镜像，三界亿万生灵何去何从？"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "镜廊陷入死寂。这并非俗套的反派叫嚣，而是沉甸甸压在三界之上的终极悖论。方天涯沉默三秒，望了一眼身旁的伙伴，忽然噗嗤笑出了声。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "陛下，说了这么多宏大叙事——您这不就是典型的「拿开源社区的免费代码打包成闭源收费软件，结果把生态玩死了，现在还想把开源社区整个收购关停」吗？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "说人话就是：你把活人抓进笼子当电池，电池迟早会枯竭！想让三界活过来，不是把现世变成死水仙界，而是把仙界的高墙拆了，废除长生垄断、让三界自由流通啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "没错！你们仙界枯竭，是因为你们不敢接受意外、不敢承受失去。没有眼泪和犯错，哪来的新生？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "陛下，父亲当年留诗「人人都说长生好，谁知神仙多寂寥」，他早就看穿了您的困局。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "狂妄！！凡人短视百年，安知十万年之重？！既言道统，便先接朕一战——看看尔等所谓人道星火，有几分分量！"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_boss_xingxiu"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B12",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "镜廊轰鸣，日月投影散作星屑，一面被封在镜廊角落的哥特风小绵羊星宿趁机破封跃出！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "鬼金羊",
+        "portrait": "xx_xx25",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "呜哇……终于放我出来了！我是南方朱雀宿<term id=\"GL_SOUTH_ZHUQUE\">鬼金羊</term>，奉命看守亡灵档案三千年……方少侠，苏星澜与轩明子的残魂就在幽冥界鄷都，我带你们去救他们！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "……好一套锐利剑法。在最终开战前，朕最后给你们一个机会——这是一份《天书OS》现世安稳豁免协议。只要签字，你与叶婉青、胡惜雨、陆知远皆可保留记忆，在现世享尽安稳顺遂，永无灾厄。代价仅仅是：停止干涉天道同化。"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX25"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX25"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【抉择点 8】仙帝抛出《天书OS》现世安稳豁免协议：",
+        "options": [
+          {
+            "id": "c8_reject",
+            "text": "撕毁协议！人类宁要带Bug的自由也不要完美囚笼！",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "accepted_tianshu_m12",
+                "boolValue": false
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "angry",
+                "side": "LEFT",
+                "text": "撕了！！我的早八会迟到、泡面会洒、糖葫芦会粘牙——但那才是我方天涯活生生的人生！你的完美囚笼，留着自己住吧！"
+              }
+            ]
+          },
+          {
+            "id": "c8_accept",
+            "text": "签下安稳协议（触发早退坏结局 1）",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "accepted_tianshu_m12",
+                "boolValue": true
+              }
+            ],
+            "steps": [
+              {
+                "op": "CALL_SCRIPT",
+                "targetScriptId": "EPILOGUE_E1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "IF",
+        "condition": "!flags.accepted_tianshu_m12",
+        "thenSteps": [
+          {
+            "op": "SAY",
+            "speaker": "仙帝",
+            "portrait": "npc_emperor",
+            "emotion": "normal",
+            "side": "RIGHT",
+            "text": "既已撕毁豁免协议，便请回答朕最后一问：面对三界灵枯死局，你方天涯立下的道统誓言究竟为何？"
+          },
+          {
+            "op": "CHOICE",
+            "prompt": "【抉择点 9】面对三界灵枯危机，你的最终道统誓言是：",
+            "options": [
+              {
+                "id": "c9_covenant",
+                "text": "重写《天道之书》，建立现世与仙界平等共生的开源新约",
+                "effects": [
+                  {
+                    "op": "SET_FLAG",
+                    "key": "balance_covenant",
+                    "boolValue": true
+                  },
+                  {
+                    "op": "ADD_STAT",
+                    "key": "humanity_spark",
+                    "delta": 10
+                  }
+                ],
+                "steps": [
+                  {
+                    "op": "SAY",
+                    "speaker": "方天涯",
+                    "portrait": "hero_fang",
+                    "emotion": "smug",
+                    "side": "LEFT",
+                    "text": "我不是来当毁灭者的！我要重写《天道之书》——废除高高在上的压榨与飞升恶法，让现世的烟火与仙界的星海平等互通、共写开源新约！"
+                  },
+                  {
+                    "op": "SAY",
+                    "speaker": "仙帝",
+                    "portrait": "npc_emperor",
+                    "emotion": "shock",
+                    "side": "RIGHT",
+                    "text": "……平等共生？有趣。三日后天星岩，朕等你集齐二十八星宿前来印证！"
+                  }
+                ]
+              },
+              {
+                "id": "c9_smash",
+                "text": "彻底粉碎《天道之书》，还三界完全自由",
+                "effects": [
+                  {
+                    "op": "SET_FLAG",
+                    "key": "balance_covenant",
+                    "boolValue": false
+                  },
+                  {
+                    "op": "ADD_STAT",
+                    "key": "humanity_spark",
+                    "delta": 15
+                  }
+                ],
+                "steps": [
+                  {
+                    "op": "SAY",
+                    "speaker": "方天涯",
+                    "portrait": "hero_fang",
+                    "emotion": "angry",
+                    "side": "LEFT",
+                    "text": "不需要任何天书替生灵规划未来！哪怕前路混乱未知，也要彻底粉碎天道枷锁，把自由百分之百还给众生！"
+                  },
+                  {
+                    "op": "SAY",
+                    "speaker": "仙帝",
+                    "portrait": "npc_emperor",
+                    "emotion": "normal",
+                    "side": "RIGHT",
+                    "text": "一往无前的人道锋芒……三日后天星岩见分晓！"
+                  }
+                ]
+              },
+              {
+                "id": "c9_order",
+                "text": "接过星君至高权柄，由我坐镇星宫维系秩序",
+                "effects": [
+                  {
+                    "op": "SET_FLAG",
+                    "key": "balance_covenant",
+                    "boolValue": false
+                  },
+                  {
+                    "op": "ADD_STAT",
+                    "key": "celestial_order",
+                    "delta": 15
+                  }
+                ],
+                "steps": [
+                  {
+                    "op": "SAY",
+                    "speaker": "方天涯",
+                    "portrait": "hero_fang",
+                    "emotion": "normal",
+                    "side": "LEFT",
+                    "text": "如果三界注定需要一位守门人背负秩序，那就由我接过星君权柄，用更温和的方式坐镇星宫护住两界。"
+                  },
+                  {
+                    "op": "SAY",
+                    "speaker": "叶婉青",
+                    "portrait": "hero_wanqing",
+                    "emotion": "sad",
+                    "side": "RIGHT",
+                    "text": "天涯……你可别学轩明子把所有担子都往自己肩上扛啊……"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "SAY",
+            "speaker": "仙帝",
+            "portrait": "npc_emperor",
+            "emotion": "normal",
+            "side": "RIGHT",
+            "text": "三日后，西王母将于瑶池处决九尾狐王，朕将于天星岩重铸屏障。来吧，凡人。"
+          },
+          {
+            "op": "SAY",
+            "speaker": "鬼金羊",
+            "portrait": "xx_xx25",
+            "emotion": "normal",
+            "side": "RIGHT",
+            "text": "镜廊尽头已连通幽冥界<term id=\"GL_FENGDU\">鄷都</term>！快去救出轩明子与苏星澜前辈，拿到打破天星岩绝对防御的「<term id=\"GL_ZERO_KEY\">人道零号密钥</term>」！"
+          },
+          {
+            "op": "ADVANCE_QUEST",
+            "questId": "M12",
+            "toStage": 3
+          },
+          {
+            "op": "ADVANCE_QUEST",
+            "questId": "M13",
+            "toStage": 1
+          },
+          {
+            "op": "TRIGGER_PHONE_CHAT",
+            "chatId": "CHAT_023_MIRROR_DEBATE",
+            "mode": "NOTIFY_BADGE"
+          },
+          {
+            "op": "CALL_SCRIPT",
+            "targetScriptId": "DEBRIEF_M12"
+          }
+        ],
+        "elseSteps": []
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  }
+]

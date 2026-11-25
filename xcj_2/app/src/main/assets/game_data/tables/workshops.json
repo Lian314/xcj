@@ -1,0 +1,216 @@
+{
+  "recipes": [
+    {
+      "id": "REC_BIG_HP",
+      "outputItemId": "ITEM_BIG_HP_PILL",
+      "outputQty": 2,
+      "reqWorkshopLevel": 1,
+      "goldCost": 120,
+      "starStoneCost": 0,
+      "ingredients": [
+        {
+          "itemId": "MAT_WOOD_1",
+          "qty": 2
+        },
+        {
+          "itemId": "MAT_WATER_1",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "REC_BIG_MP",
+      "outputItemId": "ITEM_BIG_MP_PILL",
+      "outputQty": 2,
+      "reqWorkshopLevel": 1,
+      "goldCost": 140,
+      "starStoneCost": 0,
+      "ingredients": [
+        {
+          "itemId": "MAT_WATER_1",
+          "qty": 2
+        },
+        {
+          "itemId": "MAT_GOLD_1",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "REC_BREAK_TAL",
+      "outputItemId": "ITEM_BREAK_TALISMAN",
+      "outputQty": 2,
+      "reqWorkshopLevel": 2,
+      "goldCost": 240,
+      "starStoneCost": 0,
+      "ingredients": [
+        {
+          "itemId": "MAT_FIRE_1",
+          "qty": 2
+        },
+        {
+          "itemId": "MAT_EARTH_1",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "REC_REVIVE_ALL",
+      "outputItemId": "ITEM_REVIVE_ALL",
+      "outputQty": 1,
+      "reqWorkshopLevel": 3,
+      "goldCost": 500,
+      "starStoneCost": 1,
+      "ingredients": [
+        {
+          "itemId": "MAT_WOOD_2",
+          "qty": 2
+        },
+        {
+          "itemId": "MAT_FIRE_2",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "REC_STAR_PILL_2",
+      "outputItemId": "ITEM_STAR_PILL_2",
+      "outputQty": 1,
+      "reqWorkshopLevel": 4,
+      "goldCost": 600,
+      "starStoneCost": 2,
+      "ingredients": [
+        {
+          "itemId": "MAT_CHIP_QUARTZ",
+          "qty": 2
+        },
+        {
+          "itemId": "MAT_GOLD_2",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "REC_STAR_PILL_3",
+      "outputItemId": "ITEM_STAR_PILL_3",
+      "outputQty": 1,
+      "reqWorkshopLevel": 6,
+      "goldCost": 1200,
+      "starStoneCost": 4,
+      "ingredients": [
+        {
+          "itemId": "MAT_GUIXU_CORE",
+          "qty": 2
+        },
+        {
+          "itemId": "MAT_RARE_DRAGON",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "REC_PERM_ALL",
+      "outputItemId": "ITEM_PERM_ALL",
+      "outputQty": 1,
+      "reqWorkshopLevel": 7,
+      "goldCost": 2000,
+      "starStoneCost": 5,
+      "ingredients": [
+        {
+          "itemId": "MAT_FENGDU_SAND",
+          "qty": 2
+        },
+        {
+          "itemId": "MAT_QINGLUAN_FEATHER",
+          "qty": 2
+        }
+      ]
+    }
+  ],
+  "shops": [
+    {
+      "id": "SHOP_CAMPUS",
+      "name": "银杏路24小时便利店",
+      "roomId": "S01:R02",
+      "shopkeeper": "便利店店长",
+      "stockItemIds": [
+        "ITEM_SMALL_HP_PILL",
+        "ITEM_SMALL_MP_PILL",
+        "ITEM_ICED_AMERICANO",
+        "ITEM_CARROT_DRINK",
+        "ITEM_GRILLED_NOODLE",
+        "ITEM_COLA",
+        "ITEM_CLEANSE_PILL"
+      ]
+    },
+    {
+      "id": "SHOP_NIGHTMARKET",
+      "name": "王若离·绝情谷草药奶茶铺",
+      "roomId": "S03:R01",
+      "shopkeeper": "王若离",
+      "stockItemIds": [
+        "ITEM_TARO_MILKTEA",
+        "ITEM_HERB_TEA",
+        "ITEM_ROAST_PORK",
+        "ITEM_TANGHULU_BOX",
+        "ITEM_BIG_HP_PILL",
+        "ITEM_REVIVE_ONE",
+        "ITEM_STAR_PILL_1"
+      ]
+    },
+    {
+      "id": "SHOP_OLDTECH",
+      "name": "吴前贵·华强北装机与法器铺",
+      "roomId": "S04:R01",
+      "shopkeeper": "吴前贵",
+      "stockItemIds": [
+        "MAT_GOLD_1",
+        "MAT_GOLD_2",
+        "MAT_CHIP_QUARTZ",
+        "ITEM_BREAK_TALISMAN",
+        "ITEM_DISPEL_PILL"
+      ]
+    },
+    {
+      "id": "SHOP_STARRUIN",
+      "name": "绝情谷旧庭药炉",
+      "roomId": "S09:R05",
+      "shopkeeper": "仇月岚",
+      "stockItemIds": [
+        "ITEM_BIG_HP_PILL",
+        "ITEM_BIG_MP_PILL",
+        "ITEM_REVIVE_ALL",
+        "ITEM_STAR_PILL_2",
+        "MAT_RARE_DRAGON",
+        "MAT_RARE_PHOENIX"
+      ]
+    },
+    {
+      "id": "SHOP_FENGDU",
+      "name": "奈何桥·孟婆生椰奶茶铺",
+      "roomId": "S11:R03",
+      "shopkeeper": "孟婆",
+      "stockItemIds": [
+        "ITEM_FULL_HP_PILL",
+        "ITEM_FULL_MP_PILL",
+        "ITEM_REVIVE_ALL",
+        "MAT_FENGDU_SAND",
+        "ITEM_STAR_PILL_3"
+      ]
+    },
+    {
+      "id": "SHOP_HEAVEN",
+      "name": "南天门星检补给站",
+      "roomId": "S13:R01",
+      "shopkeeper": "补给仙官",
+      "stockItemIds": [
+        "ITEM_FULL_HP_PILL",
+        "ITEM_FULL_MP_PILL",
+        "ITEM_EARTH_BREAK",
+        "ITEM_REVIVE_ALL",
+        "MAT_QINGLUAN_FEATHER",
+        "MAT_STARFIRE_SHARD"
+      ]
+    }
+  ]
+}

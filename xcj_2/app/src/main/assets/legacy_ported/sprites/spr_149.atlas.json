@@ -1,0 +1,133 @@
+{
+    "legacySprId": 149,
+    "actionCount": 3,
+    "frameCount": 9,
+    "frames": [
+        {
+            "frameIndex": 0,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f0.png"
+        },
+        {
+            "frameIndex": 1,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f1.png"
+        },
+        {
+            "frameIndex": 2,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f2.png"
+        },
+        {
+            "frameIndex": 3,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f3.png"
+        },
+        {
+            "frameIndex": 4,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f4.png"
+        },
+        {
+            "frameIndex": 5,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f5.png"
+        },
+        {
+            "frameIndex": 6,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f6.png"
+        },
+        {
+            "frameIndex": 7,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f7.png"
+        },
+        {
+            "frameIndex": 8,
+            "width": 328,
+            "height": 416,
+            "anchorX": 416,
+            "anchorY": 416,
+            "fileName": "spr_149_f8.png"
+        }
+    ],
+    "actions": [
+        [
+            20,
+            0,
+            1,
+            2,
+            1,
+            1,
+            5,
+            0,
+            1,
+            2,
+            1,
+            1
+        ],
+        [
+            15,
+            5,
+            1,
+            4,
+            2,
+            3,
+            1,
+            4,
+            1,
+            5,
+            1,
+            4,
+            2,
+            3,
+            1,
+            4
+        ],
+        [
+            20,
+            6,
+            1,
+            7,
+            1,
+            8,
+            5,
+            6,
+            1,
+            7,
+            1,
+            8
+        ]
+    ],
+    "viewRect": [
+        -208,
+        -208,
+        164,
+        208
+    ]
+}

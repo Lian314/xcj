@@ -1,0 +1,7269 @@
+[
+  {
+    "roomId": "S00:R01",
+    "sceneId": "S00",
+    "sceneName": "江海大学",
+    "roomName": "男寝404室",
+    "width": 16,
+    "height": 14,
+    "tilesetSource": "campus_modern",
+    "bgmId": "bgm_campus_morning",
+    "isSafeZone": true,
+    "encounterMinLv": 1,
+    "encounterMaxLv": 1,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S00_R01_TO_S00_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S00:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S00_R01_01",
+        "roomId": "S00:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R01_02",
+        "roomId": "S00:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_LU_DORM",
+        "name": "陆知远(电脑桌)",
+        "x": 9,
+        "y": 6,
+        "spriteId": "hero_lu",
+        "scriptId": "S00_M00_PROLOGUE_START"
+      },
+      {
+        "npcId": "NPC_DQ06_FANGRITU",
+        "name": "房日兔(日常:寻宝雷达)",
+        "x": 10,
+        "y": 7,
+        "spriteId": "xx_00",
+        "scriptId": "DQ06_TREASURE_DAILY",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S00:R02",
+    "sceneId": "S00",
+    "sceneName": "江海大学",
+    "roomName": "第三教学楼与售货机廊",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "campus_modern",
+    "bgmId": "bgm_campus_morning",
+    "isSafeZone": false,
+    "encounterMinLv": 1,
+    "encounterMaxLv": 3,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S00_R02_TO_S00_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S00:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S00_R02_TO_S00_R03",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S00:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S00_R02_01",
+        "roomId": "S00:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R02_02",
+        "roomId": "S00:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R02_03",
+        "roomId": "S00:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_PROF_XU",
+        "name": "徐教授(讲台)",
+        "x": 8,
+        "y": 6,
+        "spriteId": "npc_xu",
+        "scriptId": "S00_M00_CLASSROOM"
+      },
+      {
+        "npcId": "PROP_VENDING_MACHINE",
+        "name": "自动售货机(异变!)",
+        "x": 16,
+        "y": 8,
+        "spriteId": "prop_vending",
+        "scriptId": "S00_M00_VENDING_MACHINE"
+      }
+    ]
+  },
+  {
+    "roomId": "S00:R03",
+    "sceneId": "S00",
+    "sceneName": "江海大学",
+    "roomName": "校内银杏林荫道",
+    "width": 28,
+    "height": 20,
+    "tilesetSource": "campus_modern",
+    "bgmId": "bgm_campus_morning",
+    "isSafeZone": false,
+    "encounterMinLv": 3,
+    "encounterMaxLv": 6,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S00_R03_TO_S00_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S00:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S00_R03_TO_S00_R04",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S00:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S00_R03_TO_S00_R05",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S00:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S00_R03_TO_S00_R06",
+        "x": 11,
+        "y": 17,
+        "targetRoomId": "S00:R06",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S00_R03_TO_S01_R01",
+        "x": 14,
+        "y": 2,
+        "targetRoomId": "S01:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S00_R03_01",
+        "roomId": "S00:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R03_02",
+        "roomId": "S00:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R03_03",
+        "roomId": "S00:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_BIYUEWU",
+        "name": "校园外卖架(毕月乌)",
+        "x": 14,
+        "y": 10,
+        "spriteId": "xx_02",
+        "scriptId": "SQ03_BIYUEWU"
+      }
+    ]
+  },
+  {
+    "roomId": "S00:R04",
+    "sceneId": "S00",
+    "sceneName": "江海大学",
+    "roomName": "人文学院花园",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "campus_modern",
+    "bgmId": "bgm_campus_morning",
+    "isSafeZone": false,
+    "encounterMinLv": 4,
+    "encounterMaxLv": 6,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S00_R04_TO_S00_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S00:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S00_R04_TO_S00_R06",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S00:R06",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S00_R04_01",
+        "roomId": "S00:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R04_02",
+        "roomId": "S00:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R04_03",
+        "roomId": "S00:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R04_04",
+        "roomId": "S00:R04",
+        "x": 3,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_WANQING_GARDEN",
+        "name": "叶婉青(糖葫芦摊)",
+        "x": 11,
+        "y": 9,
+        "spriteId": "hero_wanqing",
+        "scriptId": "S00_M01_GARDEN_CLUE"
+      },
+      {
+        "npcId": "NPC_SQ13_WANQING",
+        "name": "叶婉青(重游糖葫芦约)",
+        "x": 12,
+        "y": 9,
+        "spriteId": "hero_wanqing",
+        "scriptId": "SQ13_WANQING_TANGHULU",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S00:R05",
+    "sceneId": "S00",
+    "sceneName": "江海大学",
+    "roomName": "图书馆古籍室与顶楼",
+    "width": 24,
+    "height": 20,
+    "tilesetSource": "campus_modern",
+    "bgmId": "bgm_campus_morning",
+    "isSafeZone": false,
+    "encounterMinLv": 33,
+    "encounterMaxLv": 35,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S00_R05_TO_S00_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S00:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S00_R05_01",
+        "roomId": "S00:R05",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R05_02",
+        "roomId": "S00:R05",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R05_03",
+        "roomId": "S00:R05",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_DOUMUXIE",
+        "name": "天庭法务·斗木獬",
+        "x": 12,
+        "y": 8,
+        "spriteId": "xx_18",
+        "scriptId": "M06_DOUMUXIE_EVENT"
+      }
+    ]
+  },
+  {
+    "roomId": "S00:R06",
+    "sceneId": "S00",
+    "sceneName": "江海大学",
+    "roomName": "校史馆后巷与操场夜市",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "campus_modern",
+    "bgmId": "bgm_campus_morning",
+    "isSafeZone": false,
+    "encounterMinLv": 5,
+    "encounterMaxLv": 7,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S00_R06_TO_S00_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S00:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S00_R06_TO_S00_R04",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S00:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S00_R06_TO_S07_R01",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S07:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S00_R06_01",
+        "roomId": "S00:R06",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S00_R06_02",
+        "roomId": "S00:R06",
+        "x": 11,
+        "y": 9,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ23_PROF_XU",
+        "name": "徐教授(遗失讲义线索)",
+        "x": 12,
+        "y": 9,
+        "spriteId": "npc_xu",
+        "scriptId": "SQ23_PROF_XU_PAPER",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S01:R01",
+    "sceneId": "S01",
+    "sceneName": "银杏路商业街与猫巷",
+    "roomName": "银杏路主商业街",
+    "width": 30,
+    "height": 20,
+    "tilesetSource": "city_modern",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": true,
+    "encounterMinLv": 5,
+    "encounterMaxLv": 8,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S01_R01_TO_S00_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S00:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S01_R01_TO_S01_R02",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S01:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S01_R01_TO_S01_R03",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S01:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S01_R01_TO_S01_R04",
+        "x": 11,
+        "y": 17,
+        "targetRoomId": "S01:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S01_R01_TO_S01_R05",
+        "x": 14,
+        "y": 2,
+        "targetRoomId": "S01:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S01_R01_TO_S02_R01",
+        "x": 17,
+        "y": 17,
+        "targetRoomId": "S02:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S01_R01_TO_S03_R01",
+        "x": 20,
+        "y": 2,
+        "targetRoomId": "S03:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S01_R01_TO_S06_R01",
+        "x": 23,
+        "y": 17,
+        "targetRoomId": "S06:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S01_R01_01",
+        "roomId": "S01:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R01_02",
+        "roomId": "S01:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R01_03",
+        "roomId": "S01:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_JISHUIBAO",
+        "name": "暴雨外卖员(箕水豹)",
+        "x": 14,
+        "y": 9,
+        "spriteId": "xx_03",
+        "scriptId": "SQ01_JISHUIBAO"
+      },
+      {
+        "npcId": "NPC_SQ14_XIYU",
+        "name": "胡惜雨(奶茶与音游约)",
+        "x": 16,
+        "y": 9,
+        "spriteId": "hero_xiyu",
+        "scriptId": "SQ14_XIYU_MILKTEA",
+        "showCondition": null
+      },
+      {
+        "npcId": "NPC_DQ03_SHIHUOZHU",
+        "name": "室火猪(日常:投喂快递)",
+        "x": 21,
+        "y": 10,
+        "spriteId": "xx_16",
+        "scriptId": "DQ03_SNACK_DAILY",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S01:R02",
+    "sceneId": "S01",
+    "sceneName": "银杏路商业街与猫巷",
+    "roomName": "24小时便利店",
+    "width": 18,
+    "height": 14,
+    "tilesetSource": "city_modern",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": false,
+    "encounterMinLv": 7,
+    "encounterMaxLv": 8,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S01_R02_TO_S01_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S01:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S01_R02_01",
+        "roomId": "S01:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R02_02",
+        "roomId": "S01:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_STORE_WANQING",
+        "name": "叶婉青(便利店异变!)",
+        "x": 10,
+        "y": 7,
+        "spriteId": "hero_wanqing",
+        "scriptId": "S01_M01_CONVENIENCE_STORE"
+      },
+      {
+        "npcId": "NPC_STORE_CLERK",
+        "name": "便利店长(商店)",
+        "x": 6,
+        "y": 5,
+        "spriteId": "npc_clerk",
+        "scriptId": "SHOP_OPEN_CAMPUS"
+      }
+    ]
+  },
+  {
+    "roomId": "S01:R03",
+    "sceneId": "S01",
+    "sceneName": "银杏路商业街与猫巷",
+    "roomName": "天桥下流浪猫巷",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "city_modern",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": false,
+    "encounterMinLv": 12,
+    "encounterMaxLv": 16,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S01_R03_TO_S01_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S01:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S01_R03_01",
+        "roomId": "S01:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R03_02",
+        "roomId": "S01:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R03_03",
+        "roomId": "S01:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R03_04",
+        "roomId": "S01:R03",
+        "x": 3,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ25_CAT_COUNCIL",
+        "name": "流浪猫长老会议",
+        "x": 11,
+        "y": 9,
+        "spriteId": "npc_xingnian",
+        "scriptId": "SQ25_CAT_COUNCIL",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S01:R04",
+    "sceneId": "S01",
+    "sceneName": "银杏路商业街与猫巷",
+    "roomName": "旧街机厅与星辰密室",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "city_modern",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": false,
+    "encounterMinLv": 32,
+    "encounterMaxLv": 36,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S01_R04_TO_S01_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S01:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S01_R04_01",
+        "roomId": "S01:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R04_02",
+        "roomId": "S01:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R04_03",
+        "roomId": "S01:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R04_04",
+        "roomId": "S01:R04",
+        "x": 3,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_ZUIHUOHOU",
+        "name": "密室老板·觜火猴",
+        "x": 11,
+        "y": 8,
+        "spriteId": "xx_09",
+        "scriptId": "SQ05_ZUIHUOHOU"
+      }
+    ]
+  },
+  {
+    "roomId": "S01:R05",
+    "sceneId": "S01",
+    "sceneName": "银杏路商业街与猫巷",
+    "roomName": "商业街健身房与信号塔",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "city_modern",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": false,
+    "encounterMinLv": 34,
+    "encounterMaxLv": 40,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S01_R05_TO_S01_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S01:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S01_R05_01",
+        "roomId": "S01:R05",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R05_02",
+        "roomId": "S01:R05",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S01_R05_03",
+        "roomId": "S01:R05",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_KUIMULANG",
+        "name": "深蹲教练·奎木狼",
+        "x": 11,
+        "y": 8,
+        "spriteId": "xx_11",
+        "scriptId": "SQ06_KUIMULANG"
+      }
+    ]
+  },
+  {
+    "roomId": "S02:R01",
+    "sceneId": "S02",
+    "sceneName": "江海地铁七号线",
+    "roomName": "未完工延长线站台",
+    "width": 26,
+    "height": 16,
+    "tilesetSource": "subway_rift",
+    "bgmId": "bgm_subway_rift",
+    "isSafeZone": false,
+    "encounterMinLv": 9,
+    "encounterMaxLv": 11,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S02_R01_TO_S01_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S01:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S02_R01_TO_S02_R02",
+        "x": 5,
+        "y": 13,
+        "targetRoomId": "S02:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S02_R01_01",
+        "roomId": "S02:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S02_R01_02",
+        "roomId": "S02:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S02_R01_03",
+        "roomId": "S02:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_DQ02_WEIYUEYAN",
+        "name": "危月燕(日常:夜班清障)",
+        "x": 12,
+        "y": 8,
+        "spriteId": "xx_14",
+        "scriptId": "DQ02_SUBWAY_DAILY",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S02:R02",
+    "sceneId": "S02",
+    "sceneName": "江海地铁七号线",
+    "roomName": "午夜星轨专列车厢",
+    "width": 30,
+    "height": 12,
+    "tilesetSource": "subway_rift",
+    "bgmId": "bgm_subway_rift",
+    "isSafeZone": false,
+    "encounterMinLv": 10,
+    "encounterMaxLv": 13,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S02_R02_TO_S02_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S02:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S02_R02_TO_S02_R03",
+        "x": 5,
+        "y": 9,
+        "targetRoomId": "S02:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S02_R02_01",
+        "roomId": "S02:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S02_R02_02",
+        "roomId": "S02:R02",
+        "x": 11,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_WEIYUEYAN",
+        "name": "危月燕(星轨车厢)",
+        "x": 15,
+        "y": 6,
+        "spriteId": "xx_14",
+        "scriptId": "S02_M02_MIDNIGHT_TRAIN"
+      }
+    ]
+  },
+  {
+    "roomId": "S02:R03",
+    "sceneId": "S02",
+    "sceneName": "江海地铁七号线",
+    "roomName": "星隙隧道裂隙",
+    "width": 26,
+    "height": 18,
+    "tilesetSource": "subway_rift",
+    "bgmId": "bgm_subway_rift",
+    "isSafeZone": false,
+    "encounterMinLv": 11,
+    "encounterMaxLv": 13,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S02_R03_TO_S02_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S02:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S02_R03_TO_S02_R04",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S02:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S02_R03_01",
+        "roomId": "S02:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S02_R03_02",
+        "roomId": "S02:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S02_R03_03",
+        "roomId": "S02:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S02_R03_04",
+        "roomId": "S02:R03",
+        "x": 19,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S02:R04",
+    "sceneId": "S02",
+    "sceneName": "江海地铁七号线",
+    "roomName": "地下调度中心",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "subway_rift",
+    "bgmId": "bgm_subway_rift",
+    "isSafeZone": false,
+    "encounterMinLv": 12,
+    "encounterMaxLv": 14,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S02_R04_TO_S02_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S02:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S02_R04_TO_S05_R01",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S05:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S02_R04_01",
+        "roomId": "S02:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S02_R04_02",
+        "roomId": "S02:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S02_R04_03",
+        "roomId": "S02:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_JINGMUAN",
+        "name": "执纪·井木犴",
+        "x": 11,
+        "y": 9,
+        "spriteId": "xx_15",
+        "scriptId": "S02_M02_BOSS_JINGMUAN"
+      }
+    ]
+  },
+  {
+    "roomId": "S03:R01",
+    "sceneId": "S03",
+    "sceneName": "老城夜市与民俗古玩巷",
+    "roomName": "老城夜市排档与奶茶店",
+    "width": 30,
+    "height": 20,
+    "tilesetSource": "night_market",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": true,
+    "encounterMinLv": 20,
+    "encounterMaxLv": 22,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S03_R01_TO_S01_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S01:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S03_R01_TO_S03_R02",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S03:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S03_R01_TO_S03_R03",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S03:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S03_R01_TO_S03_R04",
+        "x": 11,
+        "y": 17,
+        "targetRoomId": "S03:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S03_R01_TO_S03_R05",
+        "x": 14,
+        "y": 2,
+        "targetRoomId": "S03:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S03_R01_TO_S04_R01",
+        "x": 17,
+        "y": 17,
+        "targetRoomId": "S04:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S03_R01_TO_S08_R01",
+        "x": 20,
+        "y": 2,
+        "targetRoomId": "S08:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S03_R01_01",
+        "roomId": "S03:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R01_02",
+        "roomId": "S03:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R01_03",
+        "roomId": "S03:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_MUYUNFENG",
+        "name": "慕云峰(红绿灯路口)",
+        "x": 14,
+        "y": 9,
+        "spriteId": "hero_muyunfeng",
+        "scriptId": "M04_MUYUNFENG_ARRIVE"
+      },
+      {
+        "npcId": "NPC_WANGRUOLI",
+        "name": "王若离(绝情奶茶铺)",
+        "x": 8,
+        "y": 7,
+        "spriteId": "npc_wangruoli",
+        "scriptId": "SHOP_OPEN_NIGHTMARKET"
+      },
+      {
+        "npcId": "NPC_SQ16_MUYUNFENG",
+        "name": "慕云峰(秘密情书求助)",
+        "x": 17,
+        "y": 10,
+        "spriteId": "hero_muyunfeng",
+        "scriptId": "SQ16_MU_LOVE_LETTER",
+        "showCondition": null
+      },
+      {
+        "npcId": "NPC_DQ01_WANGRUOLI",
+        "name": "王若离(日常:试喝委托)",
+        "x": 21,
+        "y": 9,
+        "spriteId": "npc_wangruoli",
+        "scriptId": "DQ01_MILKTEA_DAILY",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S03:R02",
+    "sceneId": "S03",
+    "sceneName": "老城夜市与民俗古玩巷",
+    "roomName": "古玩盲盒巷",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "night_market",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": false,
+    "encounterMinLv": 20,
+    "encounterMaxLv": 24,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S03_R02_TO_S03_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S03:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S03_R02_01",
+        "roomId": "S03:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R02_02",
+        "roomId": "S03:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R02_03",
+        "roomId": "S03:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R02_04",
+        "roomId": "S03:R02",
+        "x": 19,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_DITUHE",
+        "name": "墨镜盲盒摊·氐土貉",
+        "x": 12,
+        "y": 8,
+        "spriteId": "xx_05",
+        "scriptId": "SQ04_DITUHE"
+      }
+    ]
+  },
+  {
+    "roomId": "S03:R03",
+    "sceneId": "S03",
+    "sceneName": "老城夜市与民俗古玩巷",
+    "roomName": "民俗奇谭编辑部与天台",
+    "width": 20,
+    "height": 16,
+    "tilesetSource": "night_market",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": true,
+    "encounterMinLv": 20,
+    "encounterMaxLv": 20,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S03_R03_TO_S03_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S03:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S03_R03_01",
+        "roomId": "S03:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R03_02",
+        "roomId": "S03:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_WORKSHOP_CORE",
+        "name": "天机工坊实体核心",
+        "x": 9,
+        "y": 7,
+        "spriteId": "prop_workshop",
+        "scriptId": "OPEN_WORKSHOP_SCRIPT"
+      },
+      {
+        "npcId": "NPC_SQ18_DUAL_ROOFTOP",
+        "name": "双姝天台夜话席",
+        "x": 11,
+        "y": 7,
+        "spriteId": "hero_wanqing",
+        "scriptId": "SQ18_DUAL_ROOFTOP",
+        "showCondition": null
+      },
+      {
+        "npcId": "NPC_SQ26_XINGNIAN",
+        "name": "暖玉铃铛·小狐星念",
+        "x": 6,
+        "y": 8,
+        "spriteId": "npc_xingnian",
+        "scriptId": "SQ26_XINGNIAN_DIARY",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S03:R04",
+    "sceneId": "S03",
+    "sceneName": "老城夜市与民俗古玩巷",
+    "roomName": "路人甲剧本杀店",
+    "width": 20,
+    "height": 16,
+    "tilesetSource": "night_market",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": false,
+    "encounterMinLv": 21,
+    "encounterMaxLv": 24,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S03_R04_TO_S03_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S03:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S03_R04_01",
+        "roomId": "S03:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R04_02",
+        "roomId": "S03:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ24_LURENJIA",
+        "name": "剧本杀店长·陆仁嘉",
+        "x": 10,
+        "y": 8,
+        "spriteId": "npc_clerk",
+        "scriptId": "SQ24_LURENJIA_SHOP",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S03:R05",
+    "sceneId": "S03",
+    "sceneName": "老城夜市与民俗古玩巷",
+    "roomName": "城隍古井与后院烧烤炉",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "night_market",
+    "bgmId": "bgm_night_market",
+    "isSafeZone": false,
+    "encounterMinLv": 22,
+    "encounterMaxLv": 25,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S03_R05_TO_S03_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S03:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S03_R05_01",
+        "roomId": "S03:R05",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R05_02",
+        "roomId": "S03:R05",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R05_03",
+        "roomId": "S03:R05",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S03_R05_04",
+        "roomId": "S03:R05",
+        "x": 3,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_WEIHUOHU",
+        "name": "烧烤炉·尾火虎",
+        "x": 14,
+        "y": 10,
+        "spriteId": "xx_04",
+        "scriptId": "SQ02_WEIHUOHU"
+      }
+    ]
+  },
+  {
+    "roomId": "S04:R01",
+    "sceneId": "S04",
+    "sceneName": "灵动软件园旧址",
+    "roomName": "旧园大门与老陆装机铺",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "retro_park",
+    "bgmId": "bgm_subway_rift",
+    "isSafeZone": false,
+    "encounterMinLv": 25,
+    "encounterMaxLv": 27,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S04_R01_TO_S03_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S03:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S04_R01_TO_S04_R02",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S04:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S04_R01_01",
+        "roomId": "S04:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S04_R01_02",
+        "roomId": "S04:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S04_R01_03",
+        "roomId": "S04:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ15_LAOLU",
+        "name": "神秘怪叔叔·老陆",
+        "x": 11,
+        "y": 8,
+        "spriteId": "npc_laolu",
+        "scriptId": "SQ15_LU_2012_GAME",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S04:R02",
+    "sceneId": "S04",
+    "sceneName": "灵动软件园旧址",
+    "roomName": "废弃网吧大厅",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "retro_park",
+    "bgmId": "bgm_subway_rift",
+    "isSafeZone": false,
+    "encounterMinLv": 26,
+    "encounterMaxLv": 28,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S04_R02_TO_S04_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S04:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S04_R02_TO_S04_R03",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S04:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S04_R02_01",
+        "roomId": "S04:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S04_R02_02",
+        "roomId": "S04:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S04_R02_03",
+        "roomId": "S04:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S04_R02_04",
+        "roomId": "S04:R02",
+        "x": 19,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_WEITUZHI",
+        "name": "液冷装机·胃土雉",
+        "x": 12,
+        "y": 9,
+        "spriteId": "xx_12",
+        "scriptId": "SQ07_WEITUZHI"
+      }
+    ]
+  },
+  {
+    "roomId": "S04:R03",
+    "sceneId": "S04",
+    "sceneName": "灵动软件园旧址",
+    "roomName": "1998纸质档案室",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "retro_park",
+    "bgmId": "bgm_subway_rift",
+    "isSafeZone": false,
+    "encounterMinLv": 28,
+    "encounterMaxLv": 30,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S04_R03_TO_S04_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S04:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S04_R03_TO_S04_R04",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S04:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S04_R03_01",
+        "roomId": "S04:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S04_R03_02",
+        "roomId": "S04:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ17_SU",
+        "name": "苏见微(1998未寄家书)",
+        "x": 10,
+        "y": 9,
+        "spriteId": "hero_su",
+        "scriptId": "SQ17_SU_1998_LETTER",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S04:R04",
+    "sceneId": "S04",
+    "sceneName": "灵动软件园旧址",
+    "roomName": "复古初代服务器机房",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "retro_park",
+    "bgmId": "bgm_subway_rift",
+    "isSafeZone": false,
+    "encounterMinLv": 29,
+    "encounterMaxLv": 31,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S04_R04_TO_S04_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S04:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S04_R04_01",
+        "roomId": "S04:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S04_R04_02",
+        "roomId": "S04:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S04_R04_03",
+        "roomId": "S04:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M05_SERVER",
+        "name": "初代《星辰劫》服务器",
+        "x": 11,
+        "y": 8,
+        "spriteId": "hero_su",
+        "scriptId": "M05_SERVER_TRUTH"
+      }
+    ]
+  },
+  {
+    "roomId": "S05:R01",
+    "sceneId": "S05",
+    "sceneName": "江海云海超算数据中心",
+    "roomName": "高架外廊入口",
+    "width": 24,
+    "height": 16,
+    "tilesetSource": "cyber_dc",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 54,
+    "encounterMaxLv": 56,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S05_R01_TO_S02_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S02:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S05_R01_TO_S05_R02",
+        "x": 5,
+        "y": 13,
+        "targetRoomId": "S05:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S05_R01_TO_S06_R01",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S06:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S05_R01_01",
+        "roomId": "S05:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R01_02",
+        "roomId": "S05:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R01_03",
+        "roomId": "S05:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S05:R02",
+    "sceneId": "S05",
+    "sceneName": "江海云海超算数据中心",
+    "roomName": "冷却水塔区",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "cyber_dc",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 55,
+    "encounterMaxLv": 57,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S05_R02_TO_S05_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S05:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S05_R02_TO_S05_R03",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S05:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S05_R02_01",
+        "roomId": "S05:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R02_02",
+        "roomId": "S05:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R02_03",
+        "roomId": "S05:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R02_04",
+        "roomId": "S05:R02",
+        "x": 19,
+        "y": 15,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S05:R03",
+    "sceneId": "S05",
+    "sceneName": "江海云海超算数据中心",
+    "roomName": "虚日鼠光纤迷宫",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "cyber_dc",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 56,
+    "encounterMaxLv": 58,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S05_R03_TO_S05_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S05:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S05_R03_TO_S05_R04",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S05:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S05_R03_01",
+        "roomId": "S05:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R03_02",
+        "roomId": "S05:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R03_03",
+        "roomId": "S05:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_DQ04_XURISHU",
+        "name": "虚日鼠(日常:机房反制)",
+        "x": 13,
+        "y": 10,
+        "spriteId": "xx_21",
+        "scriptId": "DQ04_MINING_DAILY",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S05:R04",
+    "sceneId": "S05",
+    "sceneName": "江海云海超算数据中心",
+    "roomName": "边缘算力大厅",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "cyber_dc",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 57,
+    "encounterMaxLv": 59,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S05_R04_TO_S05_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S05:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S05_R04_TO_S05_R05",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S05:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S05_R04_01",
+        "roomId": "S05:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R04_02",
+        "roomId": "S05:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R04_03",
+        "roomId": "S05:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S05:R05",
+    "sceneId": "S05",
+    "sceneName": "江海云海超算数据中心",
+    "roomName": "太白防火墙核心室",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "cyber_dc",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 58,
+    "encounterMaxLv": 60,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S05_R05_TO_S05_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S05:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S05_R05_01",
+        "roomId": "S05:R05",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S05_R05_02",
+        "roomId": "S05:R05",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M10_CORE",
+        "name": "虚日鼠 & 壁水貐核心",
+        "x": 11,
+        "y": 9,
+        "spriteId": "xx_21",
+        "scriptId": "M10_DATACENTER_CLIMAX"
+      }
+    ]
+  },
+  {
+    "roomId": "S06:R01",
+    "sceneId": "S06",
+    "sceneName": "归墟科技总部大厦",
+    "roomName": "一楼大堂与天书体验馆",
+    "width": 28,
+    "height": 20,
+    "tilesetSource": "guixu_hq",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 15,
+    "encounterMaxLv": 18,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S06_R01_TO_S01_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S01:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S06_R01_TO_S05_R01",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S05:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S06_R01_TO_S06_R02",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S06:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S06_R01_01",
+        "roomId": "S06:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R01_02",
+        "roomId": "S06:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R01_03",
+        "roomId": "S06:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M03_HALL",
+        "name": "凌霜华发布会主舞台",
+        "x": 14,
+        "y": 8,
+        "spriteId": "npc_ling",
+        "scriptId": "S06_M03_EXPERIENCE_HALL"
+      }
+    ]
+  },
+  {
+    "roomId": "S06:R02",
+    "sceneId": "S06",
+    "sceneName": "归墟科技总部大厦",
+    "roomName": "42层KPI渡劫室",
+    "width": 26,
+    "height": 18,
+    "tilesetSource": "guixu_hq",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 60,
+    "encounterMaxLv": 63,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S06_R02_TO_S06_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S06:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S06_R02_TO_S06_R03",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S06:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S06_R02_01",
+        "roomId": "S06:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R02_02",
+        "roomId": "S06:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R02_03",
+        "roomId": "S06:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R02_04",
+        "roomId": "S06:R02",
+        "x": 19,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_NIUJINNIU",
+        "name": "暴走老黄牛·牛金牛",
+        "x": 12,
+        "y": 8,
+        "spriteId": "xx_24",
+        "scriptId": "SQ11_NIUJINNIU"
+      }
+    ]
+  },
+  {
+    "roomId": "S06:R03",
+    "sceneId": "S06",
+    "sceneName": "归墟科技总部大厦",
+    "roomName": "66层生态花园中庭",
+    "width": 26,
+    "height": 18,
+    "tilesetSource": "guixu_hq",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 62,
+    "encounterMaxLv": 64,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S06_R03_TO_S06_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S06:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S06_R03_TO_S06_R04",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S06:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S06_R03_01",
+        "roomId": "S06:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R03_02",
+        "roomId": "S06:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R03_03",
+        "roomId": "S06:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R03_04",
+        "roomId": "S06:R03",
+        "x": 19,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_LIUTUZHANG",
+        "name": "园丁·柳土獐",
+        "x": 12,
+        "y": 8,
+        "spriteId": "xx_23",
+        "scriptId": "SQ10_LIUTUZHANG"
+      }
+    ]
+  },
+  {
+    "roomId": "S06:R04",
+    "sceneId": "S06",
+    "sceneName": "归墟科技总部大厦",
+    "roomName": "88层凌霜华总裁办公室",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "guixu_hq",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 64,
+    "encounterMaxLv": 66,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S06_R04_TO_S06_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S06:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S06_R04_TO_S06_R05",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S06:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S06_R04_01",
+        "roomId": "S06:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R04_02",
+        "roomId": "S06:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M11_LING",
+        "name": "凌霜华(青鸾神使)",
+        "x": 11,
+        "y": 8,
+        "spriteId": "npc_ling",
+        "scriptId": "M11_GUIXU_HQ_CLIMAX"
+      }
+    ]
+  },
+  {
+    "roomId": "S06:R05",
+    "sceneId": "S06",
+    "sceneName": "归墟科技总部大厦",
+    "roomName": "地下灵能反应堆",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "guixu_hq",
+    "bgmId": "bgm_guixu_corp",
+    "isSafeZone": false,
+    "encounterMinLv": 66,
+    "encounterMaxLv": 68,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S06_R05_TO_S06_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S06:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S06_R05_TO_S06_R06",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S06:R06",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S06_R05_01",
+        "roomId": "S06:R05",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R05_02",
+        "roomId": "S06:R05",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R05_03",
+        "roomId": "S06:R05",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S06:R06",
+    "sceneId": "S06",
+    "sceneName": "归墟科技总部大厦",
+    "roomName": "天书镜像空间·星隙镜廊",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "star_rift",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 68,
+    "encounterMaxLv": 70,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S06_R06_TO_S06_R05",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S06:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S06_R06_TO_S11_R01",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S11:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S06_R06_01",
+        "roomId": "S06:R06",
+        "x": 7,
+        "y": 6,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S06_R06_02",
+        "roomId": "S06:R06",
+        "x": 11,
+        "y": 9,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M12_EMPEROR",
+        "name": "仙帝道念投影",
+        "x": 13,
+        "y": 9,
+        "spriteId": "npc_emperor",
+        "scriptId": "M12_MIRROR_DEBATE"
+      }
+    ]
+  },
+  {
+    "roomId": "S07:R01",
+    "sceneId": "S07",
+    "sceneName": "无崖山·现世星隙投影",
+    "roomName": "残影无崖山门",
+    "width": 20,
+    "height": 20,
+    "tilesetSource": "legacy_map_14",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 37,
+    "encounterMaxLv": 39,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S07_R01_TO_S00_R06",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S00:R06",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S07_R01_TO_S07_R02",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S07:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S07_R01_01",
+        "roomId": "S07:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S07_R01_02",
+        "roomId": "S07:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S07_R01_03",
+        "roomId": "S07:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S07:R02",
+    "sceneId": "S07",
+    "sceneName": "无崖山·现世星隙投影",
+    "roomName": "残影无崖大殿",
+    "width": 16,
+    "height": 20,
+    "tilesetSource": "legacy_map_8",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 38,
+    "encounterMaxLv": 40,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S07_R02_TO_S07_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S07:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S07_R02_TO_S07_R03",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S07:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S07_R02_01",
+        "roomId": "S07:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S07_R02_02",
+        "roomId": "S07:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S07_R02_03",
+        "roomId": "S07:R02",
+        "x": 5,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S07:R03",
+    "sceneId": "S07",
+    "sceneName": "无崖山·现世星隙投影",
+    "roomName": "糖葫芦回廊与后山密径",
+    "width": 24,
+    "height": 24,
+    "tilesetSource": "legacy_map_15",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 39,
+    "encounterMaxLv": 41,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S07_R03_TO_S07_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S07:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S07_R03_TO_S07_R04",
+        "x": 5,
+        "y": 21,
+        "targetRoomId": "S07:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S07_R03_01",
+        "roomId": "S07:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S07_R03_02",
+        "roomId": "S07:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S07_R03_03",
+        "roomId": "S07:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S07:R04",
+    "sceneId": "S07",
+    "sceneName": "无崖山·现世星隙投影",
+    "roomName": "无崖断崖旧誓台",
+    "width": 24,
+    "height": 24,
+    "tilesetSource": "legacy_map_17",
+    "bgmId": "bgm_awakening_wanqing",
+    "isSafeZone": false,
+    "encounterMinLv": 40,
+    "encounterMaxLv": 42,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S07_R04_TO_S07_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S07:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S07_R04_TO_S12_R01",
+        "x": 5,
+        "y": 21,
+        "targetRoomId": "S12:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S07_R04_01",
+        "roomId": "S07:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S07_R04_02",
+        "roomId": "S07:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S07_R04_03",
+        "roomId": "S07:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M07_AWAKEN",
+        "name": "伪血魔心魔结界",
+        "x": 12,
+        "y": 10,
+        "spriteId": "hero_wanqing",
+        "scriptId": "M07_WANQING_AWAKENING"
+      }
+    ]
+  },
+  {
+    "roomId": "S08:R01",
+    "sceneId": "S08",
+    "sceneName": "滨海古天文台与东海灯塔",
+    "roomName": "观星海风坡道",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "coastal_obs",
+    "bgmId": "bgm_xiyu_descent",
+    "isSafeZone": false,
+    "encounterMinLv": 43,
+    "encounterMaxLv": 45,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S08_R01_TO_S03_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S03:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S08_R01_TO_S08_R02",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S08:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S08_R01_TO_S08_R03",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S08:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S08_R01_01",
+        "roomId": "S08:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R01_02",
+        "roomId": "S08:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R01_03",
+        "roomId": "S08:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S08:R02",
+    "sceneId": "S08",
+    "sceneName": "滨海古天文台与东海灯塔",
+    "roomName": "百年赤道仪穹顶",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "coastal_obs",
+    "bgmId": "bgm_xiyu_descent",
+    "isSafeZone": false,
+    "encounterMinLv": 44,
+    "encounterMaxLv": 46,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S08_R02_TO_S08_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S08:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S08_R02_TO_S08_R04",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S08:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S08_R02_01",
+        "roomId": "S08:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R02_02",
+        "roomId": "S08:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R02_03",
+        "roomId": "S08:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R02_04",
+        "roomId": "S08:R02",
+        "x": 3,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S08:R03",
+    "sceneId": "S08",
+    "sceneName": "滨海古天文台与东海灯塔",
+    "roomName": "东海灯塔与玄冥礁洞",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "coastal_obs",
+    "bgmId": "bgm_xiyu_descent",
+    "isSafeZone": false,
+    "encounterMinLv": 45,
+    "encounterMaxLv": 68,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S08_R03_TO_S08_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S08:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S08_R03_TO_S08_R04",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S08:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S08_R03_01",
+        "roomId": "S08:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R03_02",
+        "roomId": "S08:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R03_03",
+        "roomId": "S08:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R03_04",
+        "roomId": "S08:R03",
+        "x": 19,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ21_XUANWU_SEA",
+        "name": "玄武执明镇海古钟",
+        "x": 12,
+        "y": 9,
+        "spriteId": "xx_22",
+        "scriptId": "SQ21_XUANWU_SEA",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S08:R04",
+    "sceneId": "S08",
+    "sceneName": "滨海古天文台与东海灯塔",
+    "roomName": "跨界星门祭坛滩",
+    "width": 24,
+    "height": 20,
+    "tilesetSource": "coastal_obs",
+    "bgmId": "bgm_xiyu_descent",
+    "isSafeZone": false,
+    "encounterMinLv": 46,
+    "encounterMaxLv": 48,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S08_R04_TO_S08_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S08:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S08_R04_TO_S08_R03",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S08:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S08_R04_TO_S09_R01",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S09:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S08_R04_01",
+        "roomId": "S08:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S08_R04_02",
+        "roomId": "S08:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M08_PORTAL",
+        "name": "暴雨跨界星门(胡惜雨降临)",
+        "x": 12,
+        "y": 9,
+        "spriteId": "hero_xiyu",
+        "scriptId": "M08_XIYU_DESCENT"
+      }
+    ]
+  },
+  {
+    "roomId": "S09:R01",
+    "sceneId": "S09",
+    "sceneName": "星辰界残墟·道德宗与绝情谷",
+    "roomName": "东华前山星墟",
+    "width": 28,
+    "height": 24,
+    "tilesetSource": "legacy_map_21",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 49,
+    "encounterMaxLv": 51,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S09_R01_TO_S08_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S08:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S09_R01_TO_S09_R02",
+        "x": 5,
+        "y": 21,
+        "targetRoomId": "S09:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S09_R01_TO_S09_R04",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S09:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S09_R01_01",
+        "roomId": "S09:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R01_02",
+        "roomId": "S09:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R01_03",
+        "roomId": "S09:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S09:R02",
+    "sceneId": "S09",
+    "sceneName": "星辰界残墟·道德宗与绝情谷",
+    "roomName": "道德宗演武场",
+    "width": 28,
+    "height": 14,
+    "tilesetSource": "legacy_map_11",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 50,
+    "encounterMaxLv": 52,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S09_R02_TO_S09_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S09:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S09_R02_TO_S09_R03",
+        "x": 5,
+        "y": 11,
+        "targetRoomId": "S09:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S09_R02_01",
+        "roomId": "S09:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R02_02",
+        "roomId": "S09:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R02_03",
+        "roomId": "S09:R02",
+        "x": 15,
+        "y": 4,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R02_04",
+        "roomId": "S09:R02",
+        "x": 19,
+        "y": 7,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_JIAOMUJIAO",
+        "name": "角木蛟(演武场)",
+        "x": 14,
+        "y": 7,
+        "spriteId": "xx_13",
+        "scriptId": "SQ09_JIAOMUJIAO"
+      }
+    ]
+  },
+  {
+    "roomId": "S09:R03",
+    "sceneId": "S09",
+    "sceneName": "星辰界残墟·道德宗与绝情谷",
+    "roomName": "道德宗密室遗迹",
+    "width": 16,
+    "height": 12,
+    "tilesetSource": "legacy_map_12",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": true,
+    "encounterMinLv": 50,
+    "encounterMaxLv": 52,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S09_R03_TO_S09_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S09:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S09_R03_01",
+        "roomId": "S09:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R03_02",
+        "roomId": "S09:R03",
+        "x": 11,
+        "y": 3,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R03_03",
+        "roomId": "S09:R03",
+        "x": 5,
+        "y": 6,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R03_04",
+        "roomId": "S09:R03",
+        "x": 9,
+        "y": 3,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ19_QINGLONG_BOX",
+        "name": "青龙孟章密室遗匣",
+        "x": 8,
+        "y": 6,
+        "spriteId": "xx_13",
+        "scriptId": "SQ19_QINGLONG_RELIC",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S09:R04",
+    "sceneId": "S09",
+    "sceneName": "星辰界残墟·道德宗与绝情谷",
+    "roomName": "绝情谷外长道",
+    "width": 24,
+    "height": 20,
+    "tilesetSource": "legacy_map_18",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 50,
+    "encounterMaxLv": 52,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S09_R04_TO_S09_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S09:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S09_R04_TO_S09_R05",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S09:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S09_R04_TO_S10_R01",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S10:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S09_R04_01",
+        "roomId": "S09:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R04_02",
+        "roomId": "S09:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R04_03",
+        "roomId": "S09:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S09:R05",
+    "sceneId": "S09",
+    "sceneName": "星辰界残墟·道德宗与绝情谷",
+    "roomName": "绝情谷旧庭",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "legacy_map_29",
+    "bgmId": "bgm_legacy_05_peace",
+    "isSafeZone": true,
+    "encounterMinLv": 50,
+    "encounterMaxLv": 50,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S09_R05_TO_S09_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S09:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S09_R05_01",
+        "roomId": "S09:R05",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R05_02",
+        "roomId": "S09:R05",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S09_R05_03",
+        "roomId": "S09:R05",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ20_BAIHU_TRIAL",
+        "name": "白虎监兵跨界来信碑",
+        "x": 12,
+        "y": 9,
+        "spriteId": "xx_11",
+        "scriptId": "SQ20_BAIHU_TRIAL",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S10:R01",
+    "sceneId": "S10",
+    "sceneName": "星辰界残墟·玄阴雪峰与狐祠",
+    "roomName": "玄阴古雪道",
+    "width": 30,
+    "height": 20,
+    "tilesetSource": "legacy_map_1",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 51,
+    "encounterMaxLv": 53,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S10_R01_TO_S09_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S09:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S10_R01_TO_S10_R02",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S10:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S10_R01_01",
+        "roomId": "S10:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S10_R01_02",
+        "roomId": "S10:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S10_R01_03",
+        "roomId": "S10:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S10:R02",
+    "sceneId": "S10",
+    "sceneName": "星辰界残墟·玄阴雪峰与狐祠",
+    "roomName": "红衣旧亭与记忆廊",
+    "width": 28,
+    "height": 20,
+    "tilesetSource": "legacy_map_3",
+    "bgmId": "bgm_legacy_03_remembrance",
+    "isSafeZone": false,
+    "encounterMinLv": 51,
+    "encounterMaxLv": 53,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S10_R02_TO_S10_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S10:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S10_R02_TO_S10_R03",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S10:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S10_R02_01",
+        "roomId": "S10:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S10_R02_02",
+        "roomId": "S10:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S10_R02_03",
+        "roomId": "S10:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S10_R02_04",
+        "roomId": "S10:R02",
+        "x": 19,
+        "y": 15,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_XINYUEHU",
+        "name": "心月狐(红衣旧亭)",
+        "x": 14,
+        "y": 9,
+        "spriteId": "xx_08",
+        "scriptId": "SQ08_XINYUEHU"
+      }
+    ]
+  },
+  {
+    "roomId": "S10:R03",
+    "sceneId": "S10",
+    "sceneName": "星辰界残墟·玄阴雪峰与狐祠",
+    "roomName": "玄阴山顶望月台",
+    "width": 24,
+    "height": 16,
+    "tilesetSource": "legacy_map_2",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 52,
+    "encounterMaxLv": 54,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S10_R03_TO_S10_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S10:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S10_R03_TO_S10_R04",
+        "x": 5,
+        "y": 13,
+        "targetRoomId": "S10:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S10_R03_TO_S11_R02",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S11:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S10_R03_01",
+        "roomId": "S10:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S10_R03_02",
+        "roomId": "S10:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M09_HUQINGNING",
+        "name": "胡清凝 & 亢金龙",
+        "x": 12,
+        "y": 8,
+        "spriteId": "npc_qingning",
+        "scriptId": "M09_STAR_REALM_ALLIANCE"
+      }
+    ]
+  },
+  {
+    "roomId": "S10:R04",
+    "sceneId": "S10",
+    "sceneName": "星辰界残墟·玄阴雪峰与狐祠",
+    "roomName": "九尾狐祠雪洞",
+    "width": 22,
+    "height": 20,
+    "tilesetSource": "legacy_map_36",
+    "bgmId": "bgm_legacy_03_remembrance",
+    "isSafeZone": false,
+    "encounterMinLv": 53,
+    "encounterMaxLv": 55,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S10_R04_TO_S10_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S10:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S10_R04_01",
+        "roomId": "S10:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S10_R04_02",
+        "roomId": "S10:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S10_R04_03",
+        "roomId": "S10:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S11:R01",
+    "sceneId": "S11",
+    "sceneName": "幽冥界·信息化鄷都",
+    "roomName": "阴司自助检票大厅",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "fengdu_cyber",
+    "bgmId": "bgm_underworld_fengdu",
+    "isSafeZone": true,
+    "encounterMinLv": 71,
+    "encounterMaxLv": 72,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S11_R01_TO_S06_R06",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S06:R06",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S11_R01_TO_S11_R02",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S11:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S11_R01_01",
+        "roomId": "S11:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R01_02",
+        "roomId": "S11:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R01_03",
+        "roomId": "S11:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_DQ05_FENGDU_CLERK",
+        "name": "鄷都值班小鬼(日常:错单)",
+        "x": 12,
+        "y": 9,
+        "spriteId": "npc_clerk",
+        "scriptId": "DQ05_FENGDU_DAILY",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S11:R02",
+    "sceneId": "S11",
+    "sceneName": "幽冥界·信息化鄷都",
+    "roomName": "忘川渡船码头",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "fengdu_cyber",
+    "bgmId": "bgm_underworld_fengdu",
+    "isSafeZone": false,
+    "encounterMinLv": 72,
+    "encounterMaxLv": 75,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S11_R02_TO_S11_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S11:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S11_R02_TO_S11_R03",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S11:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S11_R02_TO_S10_R03",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S10:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S11_R02_01",
+        "roomId": "S11:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R02_02",
+        "roomId": "S11:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R02_03",
+        "roomId": "S11:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R02_04",
+        "roomId": "S11:R02",
+        "x": 19,
+        "y": 15,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M13_FERRY",
+        "name": "女土蝠(忘川渡口)",
+        "x": 13,
+        "y": 9,
+        "spriteId": "xx_26",
+        "scriptId": "M13_FENGDU_FERRY"
+      }
+    ]
+  },
+  {
+    "roomId": "S11:R03",
+    "sceneId": "S11",
+    "sceneName": "幽冥界·信息化鄷都",
+    "roomName": "奈何桥与孟婆奶茶铺",
+    "width": 26,
+    "height": 16,
+    "tilesetSource": "fengdu_cyber",
+    "bgmId": "bgm_underworld_fengdu",
+    "isSafeZone": false,
+    "encounterMinLv": 74,
+    "encounterMaxLv": 76,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S11_R03_TO_S11_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S11:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S11_R03_TO_S11_R04",
+        "x": 5,
+        "y": 13,
+        "targetRoomId": "S11:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S11_R03_TO_S11_R05",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S11:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S11_R03_01",
+        "roomId": "S11:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R03_02",
+        "roomId": "S11:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R03_03",
+        "roomId": "S11:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S11:R04",
+    "sceneId": "S11",
+    "sceneName": "幽冥界·信息化鄷都",
+    "roomName": "轮回SQL档案库",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "fengdu_cyber",
+    "bgmId": "bgm_underworld_fengdu",
+    "isSafeZone": false,
+    "encounterMinLv": 76,
+    "encounterMaxLv": 79,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S11_R04_TO_S11_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S11:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S11_R04_TO_S11_R06",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S11:R06",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S11_R04_01",
+        "roomId": "S11:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R04_02",
+        "roomId": "S11:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R04_03",
+        "roomId": "S11:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_ZHENSHUIYIN",
+        "name": "书虫·轸水蚓",
+        "x": 13,
+        "y": 9,
+        "spriteId": "xx_27",
+        "scriptId": "SQ12_ZHENSHUIYIN"
+      }
+    ]
+  },
+  {
+    "roomId": "S11:R05",
+    "sceneId": "S11",
+    "sceneName": "幽冥界·信息化鄷都",
+    "roomName": "阎罗议事殿",
+    "width": 22,
+    "height": 18,
+    "tilesetSource": "fengdu_cyber",
+    "bgmId": "bgm_underworld_fengdu",
+    "isSafeZone": true,
+    "encounterMinLv": 77,
+    "encounterMaxLv": 77,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S11_R05_TO_S11_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S11:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S11_R05_TO_S11_R06",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S11:R06",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S11_R05_01",
+        "roomId": "S11:R05",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R05_02",
+        "roomId": "S11:R05",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S11:R06",
+    "sceneId": "S11",
+    "sceneName": "幽冥界·信息化鄷都",
+    "roomName": "幽冥死档封印室",
+    "width": 24,
+    "height": 20,
+    "tilesetSource": "fengdu_cyber",
+    "bgmId": "bgm_legacy_03_remembrance",
+    "isSafeZone": false,
+    "encounterMinLv": 79,
+    "encounterMaxLv": 82,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S11_R06_TO_S11_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S11:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S11_R06_TO_S11_R05",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S11:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S11_R06_01",
+        "roomId": "S11:R06",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R06_02",
+        "roomId": "S11:R06",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S11_R06_03",
+        "roomId": "S11:R06",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M14_SEAL",
+        "name": "轩明子 & 苏星澜残魂",
+        "x": 12,
+        "y": 9,
+        "spriteId": "npc_suxinglan",
+        "scriptId": "M14_PEACH_BLOSSOM_VOW"
+      }
+    ]
+  },
+  {
+    "roomId": "S12:R01",
+    "sceneId": "S12",
+    "sceneName": "逆行通天阁与试炼塔",
+    "roomName": "一层·天机电梯大厅",
+    "width": 22,
+    "height": 22,
+    "tilesetSource": "legacy_map_9",
+    "bgmId": "bgm_legacy_04_mystery",
+    "isSafeZone": false,
+    "encounterMinLv": 82,
+    "encounterMaxLv": 84,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S12_R01_TO_S07_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S07:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S12_R01_TO_S12_R02",
+        "x": 5,
+        "y": 19,
+        "targetRoomId": "S12:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S12_R01_01",
+        "roomId": "S12:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R01_02",
+        "roomId": "S12:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R01_03",
+        "roomId": "S12:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S12:R02",
+    "sceneId": "S12",
+    "sceneName": "逆行通天阁与试炼塔",
+    "roomName": "二层·朱雀炎廊",
+    "width": 22,
+    "height": 22,
+    "tilesetSource": "legacy_map_10",
+    "bgmId": "bgm_boss_xingxiu",
+    "isSafeZone": false,
+    "encounterMinLv": 83,
+    "encounterMaxLv": 85,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S12_R02_TO_S12_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S12:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S12_R02_TO_S12_R03",
+        "x": 5,
+        "y": 19,
+        "targetRoomId": "S12:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S12_R02_01",
+        "roomId": "S12:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R02_02",
+        "roomId": "S12:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R02_03",
+        "roomId": "S12:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R02_04",
+        "roomId": "S12:R02",
+        "x": 3,
+        "y": 15,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ22_ZHUQUE_FLAME",
+        "name": "朱雀陵光浴火祭坛",
+        "x": 11,
+        "y": 10,
+        "spriteId": "xx_19",
+        "scriptId": "SQ22_ZHUQUE_FLAME",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S12:R03",
+    "sceneId": "S12",
+    "sceneName": "逆行通天阁与试炼塔",
+    "roomName": "三层·玄武冰阶",
+    "width": 22,
+    "height": 22,
+    "tilesetSource": "legacy_map_9",
+    "bgmId": "bgm_boss_xingxiu",
+    "isSafeZone": false,
+    "encounterMinLv": 84,
+    "encounterMaxLv": 86,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S12_R03_TO_S12_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S12:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S12_R03_TO_S12_R04",
+        "x": 5,
+        "y": 19,
+        "targetRoomId": "S12:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S12_R03_01",
+        "roomId": "S12:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R03_02",
+        "roomId": "S12:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R03_03",
+        "roomId": "S12:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R03_04",
+        "roomId": "S12:R03",
+        "x": 3,
+        "y": 15,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S12:R04",
+    "sceneId": "S12",
+    "sceneName": "逆行通天阁与试炼塔",
+    "roomName": "四层·初代镜廊",
+    "width": 22,
+    "height": 22,
+    "tilesetSource": "legacy_map_10",
+    "bgmId": "bgm_legacy_01_battle",
+    "isSafeZone": false,
+    "encounterMinLv": 85,
+    "encounterMaxLv": 87,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S12_R04_TO_S12_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S12:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S12_R04_TO_S12_R05",
+        "x": 5,
+        "y": 19,
+        "targetRoomId": "S12:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S12_R04_01",
+        "roomId": "S12:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R04_02",
+        "roomId": "S12:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R04_03",
+        "roomId": "S12:R04",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S12:R05",
+    "sceneId": "S12",
+    "sceneName": "逆行通天阁与试炼塔",
+    "roomName": "五层·穹顶星梯",
+    "width": 22,
+    "height": 22,
+    "tilesetSource": "legacy_map_9",
+    "bgmId": "bgm_boss_xingxiu",
+    "isSafeZone": false,
+    "encounterMinLv": 87,
+    "encounterMaxLv": 88,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S12_R05_TO_S12_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S12:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S12_R05_TO_S12_R06",
+        "x": 5,
+        "y": 19,
+        "targetRoomId": "S12:R06",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S12_R05_TO_S13_R01",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S13:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S12_R05_01",
+        "roomId": "S12:R05",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R05_02",
+        "roomId": "S12:R05",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S12_R05_03",
+        "roomId": "S12:R05",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M15_TOWER",
+        "name": "通天阁穹顶守卫",
+        "x": 11,
+        "y": 10,
+        "spriteId": "boss_b16",
+        "scriptId": "M15_TONGTIAN_CLIMAX"
+      }
+    ]
+  },
+  {
+    "roomId": "S12:R06",
+    "sceneId": "S12",
+    "sceneName": "逆行通天阁与试炼塔",
+    "roomName": "顶层隐秘·无尽星宿试炼塔",
+    "width": 24,
+    "height": 24,
+    "tilesetSource": "heaven_celestial",
+    "bgmId": "bgm_boss_xingxiu",
+    "isSafeZone": false,
+    "encounterMinLv": 95,
+    "encounterMaxLv": 120,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S12_R06_TO_S12_R05",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S12:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S12_R06_01",
+        "roomId": "S12:R06",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ28_ENDLESS_TRIAL",
+        "name": "终局试炼·老陆虚影",
+        "x": 12,
+        "y": 11,
+        "spriteId": "npc_laolu",
+        "scriptId": "SQ28_ENDLESS_TRIAL",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S13:R01",
+    "sceneId": "S13",
+    "sceneName": "南天门与瑶池外苑",
+    "roomName": "南天星检门",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "heaven_celestial",
+    "bgmId": "bgm_yaochi_war",
+    "isSafeZone": false,
+    "encounterMinLv": 89,
+    "encounterMaxLv": 91,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S13_R01_TO_S12_R05",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S12:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S13_R01_TO_S13_R02",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S13:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S13_R01_TO_S13_R03",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S13:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S13_R01_01",
+        "roomId": "S13:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S13_R01_02",
+        "roomId": "S13:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S13_R01_03",
+        "roomId": "S13:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S13:R02",
+    "sceneId": "S13",
+    "sceneName": "南天门与瑶池外苑",
+    "roomName": "蟠桃冷链大棚园",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "heaven_celestial",
+    "bgmId": "bgm_yaochi_war",
+    "isSafeZone": false,
+    "encounterMinLv": 90,
+    "encounterMaxLv": 92,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S13_R02_TO_S13_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S13:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S13_R02_TO_S13_R04",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S13:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S13_R02_01",
+        "roomId": "S13:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S13_R02_02",
+        "roomId": "S13:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S13_R02_03",
+        "roomId": "S13:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S13_R02_04",
+        "roomId": "S13:R02",
+        "x": 19,
+        "y": 15,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S13:R03",
+    "sceneId": "S13",
+    "sceneName": "南天门与瑶池外苑",
+    "roomName": "巡天审计署办公廊",
+    "width": 24,
+    "height": 20,
+    "tilesetSource": "heaven_celestial",
+    "bgmId": "bgm_yaochi_war",
+    "isSafeZone": false,
+    "encounterMinLv": 91,
+    "encounterMaxLv": 93,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S13_R03_TO_S13_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S13:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S13_R03_TO_S13_R04",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S13:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S13_R03_01",
+        "roomId": "S13:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S13_R03_02",
+        "roomId": "S13:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S13_R03_03",
+        "roomId": "S13:R03",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S13:R04",
+    "sceneId": "S13",
+    "sceneName": "南天门与瑶池外苑",
+    "roomName": "西玄山百年残宴台",
+    "width": 24,
+    "height": 20,
+    "tilesetSource": "heaven_celestial",
+    "bgmId": "bgm_yaochi_war",
+    "isSafeZone": false,
+    "encounterMinLv": 92,
+    "encounterMaxLv": 94,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S13_R04_TO_S13_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S13:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S13_R04_TO_S13_R03",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S13:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S13_R04_TO_S14_R01",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S14:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S13_R04_TO_S14_R02",
+        "x": 11,
+        "y": 17,
+        "targetRoomId": "S14:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S13_R04_01",
+        "roomId": "S13:R04",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S13_R04_02",
+        "roomId": "S13:R04",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_SQ27_LING_WINGS",
+        "name": "凌霜华(青鸾秘约)",
+        "x": 12,
+        "y": 9,
+        "spriteId": "npc_ling",
+        "scriptId": "SQ27_QINGLUAN_WINGS",
+        "showCondition": null
+      }
+    ]
+  },
+  {
+    "roomId": "S14:R01",
+    "sceneId": "S14",
+    "sceneName": "瑶池禁殿与青鸾秘道",
+    "roomName": "青鸾秘道侧廊",
+    "width": 22,
+    "height": 16,
+    "tilesetSource": "heaven_celestial",
+    "bgmId": "bgm_yaochi_war",
+    "isSafeZone": true,
+    "encounterMinLv": 93,
+    "encounterMaxLv": 93,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S14_R01_TO_S13_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S13:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S14_R01_TO_S14_R03",
+        "x": 5,
+        "y": 13,
+        "targetRoomId": "S14:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S14_R01_01",
+        "roomId": "S14:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S14_R01_02",
+        "roomId": "S14:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S14_R01_03",
+        "roomId": "S14:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S14:R02",
+    "sceneId": "S14",
+    "sceneName": "瑶池禁殿与青鸾秘道",
+    "roomName": "瑶池玉座前殿",
+    "width": 26,
+    "height": 20,
+    "tilesetSource": "heaven_celestial",
+    "bgmId": "bgm_yaochi_war",
+    "isSafeZone": false,
+    "encounterMinLv": 93,
+    "encounterMaxLv": 95,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S14_R02_TO_S13_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S13:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S14_R02_TO_S14_R03",
+        "x": 5,
+        "y": 17,
+        "targetRoomId": "S14:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S14_R02_01",
+        "roomId": "S14:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S14_R02_02",
+        "roomId": "S14:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S14_R02_03",
+        "roomId": "S14:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S14_R02_04",
+        "roomId": "S14:R02",
+        "x": 19,
+        "y": 15,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S14:R03",
+    "sceneId": "S14",
+    "sceneName": "瑶池禁殿与青鸾秘道",
+    "roomName": "星辰牢笼禁殿",
+    "width": 24,
+    "height": 22,
+    "tilesetSource": "heaven_celestial",
+    "bgmId": "bgm_yaochi_war",
+    "isSafeZone": false,
+    "encounterMinLv": 95,
+    "encounterMaxLv": 96,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S14_R03_TO_S14_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S14:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S14_R03_TO_S14_R02",
+        "x": 5,
+        "y": 19,
+        "targetRoomId": "S14:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S14_R03_TO_S15_R01",
+        "x": 8,
+        "y": 2,
+        "targetRoomId": "S15:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S14_R03_01",
+        "roomId": "S14:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S14_R03_02",
+        "roomId": "S14:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "NPC_M16_QUEEN",
+        "name": "昆仑之主·西王母",
+        "x": 12,
+        "y": 9,
+        "spriteId": "npc_queen",
+        "scriptId": "M16_YAOCHI_CLIMAX"
+      }
+    ]
+  },
+  {
+    "roomId": "S15:R01",
+    "sceneId": "S15",
+    "sceneName": "天星岩·《天道之书》中枢",
+    "roomName": "星河古渡口",
+    "width": 24,
+    "height": 18,
+    "tilesetSource": "tianxingyan_final",
+    "bgmId": "bgm_tianxingyan_final",
+    "isSafeZone": true,
+    "encounterMinLv": 97,
+    "encounterMaxLv": 99,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": true,
+    "doors": [
+      {
+        "id": "DOOR_S15_R01_TO_S14_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S14:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S15_R01_TO_S15_R02",
+        "x": 5,
+        "y": 15,
+        "targetRoomId": "S15:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S15_R01_01",
+        "roomId": "S15:R01",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S15_R01_02",
+        "roomId": "S15:R01",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S15_R01_03",
+        "roomId": "S15:R01",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S15:R02",
+    "sceneId": "S15",
+    "sceneName": "天星岩·《天道之书》中枢",
+    "roomName": "星宿宫废殿",
+    "width": 28,
+    "height": 24,
+    "tilesetSource": "legacy_map_22",
+    "bgmId": "bgm_tianxingyan_final",
+    "isSafeZone": false,
+    "encounterMinLv": 98,
+    "encounterMaxLv": 100,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S15_R02_TO_S15_R01",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S15:R01",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S15_R02_TO_S15_R03",
+        "x": 5,
+        "y": 21,
+        "targetRoomId": "S15:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S15_R02_01",
+        "roomId": "S15:R02",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S15_R02_02",
+        "roomId": "S15:R02",
+        "x": 11,
+        "y": 9,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S15_R02_03",
+        "roomId": "S15:R02",
+        "x": 15,
+        "y": 12,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S15_R02_04",
+        "roomId": "S15:R02",
+        "x": 19,
+        "y": 15,
+        "tier": "RIFT",
+        "gold": 650,
+        "starStone": 3,
+        "items": [
+          {
+            "itemId": "ITEM_TANGHULU_BOX",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S15:R03",
+    "sceneId": "S15",
+    "sceneName": "天星岩·《天道之书》中枢",
+    "roomName": "天星岩星海栈道",
+    "width": 30,
+    "height": 16,
+    "tilesetSource": "tianxingyan_final",
+    "bgmId": "bgm_tianxingyan_final",
+    "isSafeZone": true,
+    "encounterMinLv": 100,
+    "encounterMaxLv": 100,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S15_R03_TO_S15_R02",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S15:R02",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S15_R03_TO_S15_R04",
+        "x": 5,
+        "y": 13,
+        "targetRoomId": "S15:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [
+      {
+        "chestId": "CH_S15_R03_01",
+        "roomId": "S15:R03",
+        "x": 7,
+        "y": 6,
+        "tier": "NORMAL",
+        "gold": 120,
+        "starStone": 0,
+        "items": [
+          {
+            "itemId": "ITEM_SMALL_HP_PILL",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "chestId": "CH_S15_R03_02",
+        "roomId": "S15:R03",
+        "x": 11,
+        "y": 9,
+        "tier": "RARE",
+        "gold": 450,
+        "starStone": 2,
+        "items": [
+          {
+            "itemId": "ITEM_STAR_PILL_1",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "npcs": []
+  },
+  {
+    "roomId": "S15:R04",
+    "sceneId": "S15",
+    "sceneName": "天星岩·《天道之书》中枢",
+    "roomName": "无极天书核心台",
+    "width": 26,
+    "height": 24,
+    "tilesetSource": "tianxingyan_final",
+    "bgmId": "bgm_tianxingyan_final",
+    "isSafeZone": false,
+    "encounterMinLv": 100,
+    "encounterMaxLv": 115,
+    "encounterEnemyIds": [
+      "E00",
+      "E01"
+    ],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S15_R04_TO_S15_R03",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S15:R03",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      },
+      {
+        "id": "DOOR_S15_R04_TO_S15_R05",
+        "x": 5,
+        "y": 21,
+        "targetRoomId": "S15:R05",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [],
+    "npcs": [
+      {
+        "npcId": "NPC_M17_FINAL",
+        "name": "仙帝·《天道之书》中枢",
+        "x": 13,
+        "y": 10,
+        "spriteId": "npc_emperor",
+        "scriptId": "M17_FINAL_SHOWDOWN"
+      }
+    ]
+  },
+  {
+    "roomId": "S15:R05",
+    "sceneId": "S15",
+    "sceneName": "天星岩·《天道之书》中枢",
+    "roomName": "现世归途光廊（后日谈）",
+    "width": 28,
+    "height": 18,
+    "tilesetSource": "tianxingyan_final",
+    "bgmId": "bgm_ending_peachblossom",
+    "isSafeZone": true,
+    "encounterMinLv": 100,
+    "encounterMaxLv": 100,
+    "encounterEnemyIds": [],
+    "hasFastTravelAnchor": false,
+    "doors": [
+      {
+        "id": "DOOR_S15_R05_TO_S15_R04",
+        "x": 2,
+        "y": 2,
+        "targetRoomId": "S15:R04",
+        "targetX": 4,
+        "targetY": 4,
+        "requireRift": false,
+        "unlockCondition": null
+      }
+    ],
+    "chests": [],
+    "npcs": []
+  }
+]

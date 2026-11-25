@@ -1,0 +1,696 @@
+[
+  {
+    "scriptId": "S13_AUTO_ARRIVE_GATE",
+    "chapter": "M16",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S13:R01",
+      "condition": "!flags.s13_gate_seen",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_yaochi_war"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "踏入南天门，眼前的仙界却毫无烟火生机——琉璃宫墙上贴满「服从天道调度，严禁情绪波动」的金色标语，连蟠桃园都改成了冰冷的恒温灵能冷链大棚。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "岂有此理！！巡天审计署居然还把蟠桃园的修剪费虚报了三百倍！等打完这仗本座必须查封他们的账本！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡清凝",
+        "portrait": "npc_qingning",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "我与王若离在侧翼牵制天兵。你们直扑瑶池禁殿，救出我父王！"
+      },
+      {
+        "op": "IF",
+        "condition": "flags.lingshuanghua_alive",
+        "thenSteps": [
+          {
+            "op": "SAY",
+            "speaker": "凌霜华",
+            "portrait": "npc_ling",
+            "emotion": "smug",
+            "side": "RIGHT",
+            "text": "各位，别走正门硬闯。青鸾秘道的暗门我已经替你们解开了——记住我们的约定，掀翻西王母，还青鸾一族自由！"
+          },
+          {
+            "op": "SAY",
+            "speaker": "方天涯",
+            "portrait": "hero_fang",
+            "emotion": "happy",
+            "side": "LEFT",
+            "text": "谢了凌总！这波内应稳如老狗，直扑禁殿！"
+          }
+        ],
+        "elseSteps": [
+          {
+            "op": "SAY",
+            "speaker": "苏见微",
+            "portrait": "hero_su",
+            "emotion": "normal",
+            "side": "LEFT",
+            "text": "正门守卫森严，大家做好硬仗准备，强攻瑶池禁殿！"
+          }
+        ]
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "s13_gate_seen",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "M16_YAOCHI_CLIMAX",
+    "chapter": "M16",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M16_QUEEN",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_yaochi_war"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第十六章 · 大闹瑶池",
+        "bannerSubtitle": "西王母的蟠桃宴，今天由大学生买单"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "瑶池禁殿金光刺目。白发苍苍却不失王者威严的九尾狐王胡翌晨被九重星锁悬于半空，昆仑玉座之上，端坐着冷艳傲慢的<term id=\"GL_XIWANGMU\">西王母</term>！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "外祖父！！西王母，快放了外祖父！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "九尾狐王·胡翌晨",
+        "portrait": "npc_laolu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "惜雨、清凝……咳咳，你们不该来涉险的……可看到外孙女身旁有这么多鲜活重义的同伴，外祖父这把老骨头倒也值了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "西王母",
+        "portrait": "npc_queen",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "呵，当年苏星澜坏我天道大计，今日他女儿与这个现世毛头小子竟敢把二十八星宿全拐去凡尘？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "西王母",
+        "portrait": "npc_queen",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "正好一网打尽！以九尾狐王与新星君之血重铸瑶池禁制，从此现世再无一丝杂音！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "闭嘴吧老妖婆！把鲜活的人生当成冷链大棚里的蟠桃统一贴标签，今天咱们大学生团队亲自掀了你的玉座！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "全员出击！救下狐王，清算两代恩怨！！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B17",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "随着最后一记星轨合击轰碎瑶池华盖，昆仑玉座应声崩塌！西王母仙力反噬跌落玉阶，华美金冠滚落尘埃，却无人再上前补刀。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡清凝",
+        "portrait": "npc_qingning",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "十八年前你拿我父命逼我母女分离；今日我不杀你，只让你睁大眼睛看看——你用权谋和高压守了一辈子的旧天道，是如何在一群普通人手里彻底坍塌的。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "九尾狐王·胡翌晨",
+        "portrait": "npc_laolu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好啊……好啊！九尾一族忍辱多年，今日终于扬眉吐气！方天涯，星辰界与现世的未来，就托付给你们年轻人了！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "大殿外，通往<term id=\"GL_TIANXINGYAN\">天星岩</term>的星河渡口已然敞开。微风拂过瑶池栏杆，大战前的片刻宁静显得格外珍贵。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "天涯，跨过这道门就是天星岩最终决战了。趁现在……告诉我们，这场漫长的星辰劫结束后，你心里最想奔赴的未来是什么？"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【抉择点 11】踏入天星岩前的终极誓约：",
+        "options": [
+          {
+            "id": "c11_dual",
+            "text": "与叶婉青、胡惜雨立下双姝共约，永不分离！",
+            "effects": [
+              {
+                "op": "ADD_STAT",
+                "key": "dual_harmony",
+                "delta": 25
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 8
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 8
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "这一战打完，废除强封恶法，咱们三个人一起回江海市！看银杏、吃糖葫芦、喝三分糖奶茶、迎接小星念出生——谁也不许缺席！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "说好了，拉钩盖章，反悔的话我跟惜雨联手拿扇子和琴拍你！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "胡惜雨",
+                "portrait": "hero_xiyu",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "嗯。此生与天哥、青儿长相守，便是最好的结局。"
+              }
+            ]
+          },
+          {
+            "id": "c11_wq",
+            "text": "专一誓约：叶婉青",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 18
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "青儿，等打完这一仗，我们一起回江海大学毕业，银杏路上的每个晴天我都陪你走。"
+              },
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "blush",
+                "side": "RIGHT",
+                "text": "一言为定，笨蛋天涯。"
+              }
+            ]
+          },
+          {
+            "id": "c11_xy",
+            "text": "专一誓约：胡惜雨",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 18
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "惜雨，无论天上地下、星辰界还是现世，只要有你在的地方，就是我的归处。"
+              },
+              {
+                "op": "SAY",
+                "speaker": "胡惜雨",
+                "portrait": "hero_xiyu",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "天哥……惜雨此生无憾。"
+              }
+            ]
+          },
+          {
+            "id": "c11_startup",
+            "text": "恋爱哪有搞事业香！战后全员合伙创业上市！",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "startup_pact",
+                "boolValue": true
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "team",
+                "delta": 20
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "smug",
+                "side": "LEFT",
+                "text": "各位！打完仙帝咱们手里握着跨界科技加28星宿超级生产力——谈啥恋爱啊，直接合伙注册「星宿科技有限公司」敲钟上市！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "陆知远",
+                "portrait": "hero_lu",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "卧槽格局打开了！！我当CTO！慕哥管安保和食堂！苏姐管风控！咱们把归墟科技全资收购！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "慕云峰",
+                "portrait": "hero_muyunfeng",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "虽不知「敲钟上市」为何意，但与诸位挚友共创伟业，慕某义不容辞！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "还有最后一个关键决定。我大伯苏星澜留下的「<term id=\"GL_ZERO_KEY\">人道零号密钥</term>」正在索星石里剧烈共鸣——一旦在天星岩激活它，不仅会粉碎《天道之书》外壳，还会唤醒潜伏在三界灵枯背后真正的终极灾厄！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "系统检测提示：只有集齐全部28位星宿并激活零号密钥，才能彻底斩断热寂真凶！天涯，你决定启不启用？"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【抉择点 12】是否启用苏星澜留下的「人道零号密钥」直面最终热寂真凶？",
+        "options": [
+          {
+            "id": "c12_use_key",
+            "text": "激活人道零号密钥！（需28宿全齐迎战隐藏真BOSS B20）",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "activated_zero_key",
+                "boolValue": true
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "smug",
+                "side": "LEFT",
+                "text": "激活！！既然要解决问题，就要把祸根连底拔干净！二十八星宿同耀，直面最终真凶！"
+              }
+            ]
+          },
+          {
+            "id": "c12_no_key",
+            "text": "不激活密钥，直接正面粉碎《天道之书》",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "activated_zero_key",
+                "boolValue": false
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "不必多生枝节，正面击碎《天道之书》的束缚，把命运立刻还给三界生灵！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【终章开启】踏上星河渡口，前往天星岩无极天书核心台，迎接三千年最终清算！"
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M16",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M17",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_028_FINAL_EVE",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M16"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "M17_FINAL_SHOWDOWN",
+    "chapter": "M17",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M17_FINAL",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_tianxingyan_final"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "终章 · 天星岩辩道 · 星落凡尘",
+        "bannerSubtitle": "二十八星宿同耀星空！三千年的总清算"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "星海浩瀚无垠，万古因果化作银河在脚下奔流。巨大的《天道之书》石碑巍然矗立于天星岩之巅，<term id=\"GL_XIANDI\">仙帝</term>负手立于日月交辉之中。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "你们果然走到了这里。西王母已败，瑶池已破——方天涯，向朕证明吧：没有天道兜底的三界，凭什么不会在混乱与热寂中消亡？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "因为我们从来不是一个人！！房日兔、娄金狗、星日马、虚日鼠——东方青龙、西方白虎、南方朱雀、北方玄武！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "今天不是索星石奴役你们，而是老朋友并肩而战——<em c=\"gold\">群星归位，同耀凡尘！！</em>"
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_4"
+      },
+      {
+        "op": "SHADER_PULSE",
+        "effect": "TWENTY_EIGHT_STARS",
+        "durationMs": 600
+      },
+      {
+        "op": "CAM_SHAKE",
+        "intensity": 10,
+        "durationMs": 400
+      },
+      {
+        "op": "NARRATOR",
+        "text": "璀璨星光冲破九重云海！一道道熟悉而自由的星宿身影响彻天穹，将炽烈鲜活的人间烟火气带上了沉寂十万年的天星岩！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "兔大姐参上！！仙帝老头，准备好吃我一记胡萝卜能量霞光破瘴吧！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "天庭法务部代表二十八宿正式宣读终审裁决：废除无偿007天道霸王条款！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "……二十八宿竟不是被迫受召，而是自愿追随凡人而来？！好！那便让朕亲自试一试，日月双曜能否挡住你们的人道星火！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B18",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "日月双曜溃散，仙帝长叹一声，身形化作浩瀚星辉融入背后巍峨的《天道之书》！无极天书轰然苏醒，整个星海开始向原点坍缩！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "天道化身·无极天书",
+        "portrait": "npc_emperor",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "因果抹除——无极天书，重定混沌！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "撑住！！大家的手别松开——你看下面星门里传上来的光！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "透过云端裂隙，现世江海市无数普通人微弱却滚烫的欢笑、焦虑、热爱与期盼化作亿万点星火逆流而上，汇成一道不可摧毁的人道光盾！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "那是现世众生的星火！天哥、青儿、阿远、慕兄、见微——发动全员星轨连携，击碎无极天书！！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B19",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "IF",
+        "condition": "xingxiu.count == 28 && flags.activated_zero_key",
+        "thenSteps": [
+          {
+            "op": "NARRATOR",
+            "text": "随着无极天书石碑轰然炸裂，二十八星宿的光芒与苏星澜留下的「人道零号密钥」同时共鸣！"
+          },
+          {
+            "op": "NARRATOR",
+            "text": "石碑最深处，一团吞噬一切色彩、声音与温度的漆黑虚空骤然睁眼——那才是导致仙界灵枯十万年的真正幕后天灾：【概念热寂 · 归寂之源】！"
+          },
+          {
+            "op": "SAY",
+            "speaker": "仙帝",
+            "portrait": "npc_emperor",
+            "emotion": "shock",
+            "side": "RIGHT",
+            "text": "……什么？！这股冰冷死寂一直藏在《天道之书》核心里吸食三界灵气？！原来朕守了十万年，竟一直在替死寂守门……"
+          },
+          {
+            "op": "SAY",
+            "speaker": "仙帝",
+            "portrait": "npc_emperor",
+            "emotion": "happy",
+            "side": "RIGHT",
+            "text": "哈哈哈哈……可笑，真可笑！方天涯，朕的残余日月之力尽数借你——接住日月，斩碎这万古死寂，去写你们的新天书吧！！"
+          },
+          {
+            "op": "SAY",
+            "speaker": "方天涯",
+            "portrait": "hero_fang",
+            "emotion": "angry",
+            "side": "LEFT",
+            "text": "接住了！！二十八星宿全员满编——用最不讲道理、最鲜活滚烫的人间奇迹，把这团死寂彻底烧干！！"
+          },
+          {
+            "op": "START_BATTLE",
+            "battleId": "B20",
+            "allowFlee": false,
+            "canLose": false
+          },
+          {
+            "op": "SET_FLAG",
+            "key": "beat_B20",
+            "boolValue": true
+          },
+          {
+            "op": "NARRATOR",
+            "text": "二十八道星辰与六位凡尘少年的终极星火轰然贯通天地！概念热寂发出一声无声哀鸣，在沸腾的新生星海中彻底烟消云散！"
+          }
+        ],
+        "elseSteps": []
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M17",
+        "toStage": 3
+      },
+      {
+        "op": "SWITCH",
+        "switchExpr": "ending",
+        "cases": {
+          "E1_OPTIMAL_CAGE": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E1"
+            }
+          ],
+          "E2_LONE_STAR_LORD": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E2"
+            }
+          ],
+          "E3_GINKGO_SUNSHINE": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E3"
+            }
+          ],
+          "E4_WUYA_FIREWORKS": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E4"
+            }
+          ],
+          "E5_GODLESS_ERA": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E5"
+            }
+          ],
+          "E6_XINGXIU_TECH_INC": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E6"
+            }
+          ],
+          "E7_PEACH_BLOSSOM_REUNION": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E7"
+            }
+          ],
+          "E8_UNSCRIPTED_ERA": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E8"
+            }
+          ],
+          "DEFAULT": [
+            {
+              "op": "CALL_SCRIPT",
+              "targetScriptId": "EPILOGUE_E7"
+            }
+          ]
+        }
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  }
+]

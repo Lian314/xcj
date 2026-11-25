@@ -1,0 +1,4090 @@
+[
+  {
+    "scriptId": "SKIT_XX00",
+    "chapter": "M00",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 东方苍龙 · 房日兔】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "咳咳！正式自我介绍一下——本座乃<term id=\"GL_EAST_QINGLONG\">东方苍龙七宿</term>之房日兔，现任「星宿互助群」终身荣誉群主兼颜值担当！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "兔大姐，你刚才从自动售货机滚出来的时候耳朵上还挂着半片冰红茶标签呢，颜值担当是不是有点水分？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "闭嘴眼镜仔！那叫现世潮流赛博配饰懂不懂！方天涯，你这室友嘴怎么比第一部里的轩明子还毒？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈习惯就好！对了兔大姐，星宿合体和真言系统在这一部有什么新变化？顺便给没玩过第一部的新朋友科普一下呗！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "问到点子上了！第一，每位出战主角能装1位出战星宿，外加全队共享的4格<term id=\"GL_MANTRA\">星宿真言</term>！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "第二，咱们在战斗里攒满SP就能手动召唤放奥义，平时每隔两场还会自动援护救场！而且第一部那种「星宿编号大于3补AP就闪退」的陈年老Bug彻底灰飞烟灭啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "连前作底层数组越界Bug都亲自玩梗吐槽……兔大姐你懂的比我还多啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "那必须的！第三，平时记得去便利店买点胡萝卜汁、烤冷面、芋泥波波投喂咱们，既能低成本回满AP，还能听本大姐讲星界八卦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "听懂了！简单来说，给兔大姐供足胡萝卜汁，就能带着全队起飞！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "觉悟极高！还有最重要的一条——记住我的绝招「霞光破瘴」这回货真价实是【阳属性】伤害，再也不会像前作那样阴阳写反啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "太靠谱了！有兔大姐当导航，咱们收齐二十八宿稳了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "那是！快出发吧，去把那群在江海市瞎打工的星宿兄弟姐妹全拐回家！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "走起，群主大人带路！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "房日兔得意地推了推复古墨镜，顺手把方天涯书包里最后半块曲奇饼干顺进了自己口袋。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "喂！！那是我的午饭点心啊！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "群主收点群费怎么了！略略略！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "……方大侠，你的38元预算正在以光速蒸发。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX01",
+    "chapter": "M01",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 西方白虎 · 娄金狗】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "汪！刚啃完两根黑椒脆皮烤肠，本座<term id=\"GL_WEST_BAIHU\">西方白虎</term>·娄金狗感觉神清气爽、金系灵力全满！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "……你刚才一嘴金剑把便利店玻璃门和关东煮机戳成筛子的时候，怎么没想到自己其实只是饿了？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "咳！都怪归墟那帮孙子给本座套了个发黑光的破项圈！而且现世路灯杆全是镀锌铁皮加塑料漆，本座啃了一口硌掉半颗牙，能不生气吗！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "懂了，归根结底是因为现世工业降本增效，把上古金属神兽气到原地破防！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "不过娄金狗你的真言可太香了——「根性」在气血高于15%时能硬抗一次致命秒杀，前期打高难BOSS简直是救命神技！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "那是自然！还有本座的金属性全体绝技「金剑纵横」，顺带附加裂伤让敌方受物理伤害暴涨，方天涯你这种物理连击手最需要我啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "听起来不错呀，而且变小之后毛茸茸的，蹲在便利店暖气口旁边还挺像招财大金毛的。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "谁是招财大金毛！本座乃威震西方的金系神兽！……咳，不过暖气口确实挺暖和的，明天还能再去蹭烤肠吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "只要帮咱们打赢归墟，天天给你加烤肠和烤冷面！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "对了，现在咱已经有东方青龙房日兔和西方白虎娄金狗两位星宿了——再收一位不同宫的，就能在队伍里凑齐三宫混搭的<term id=\"GL_FOUR_PALACES\">周天星斗阵</term>啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "汪！到时候全队全属性+10%、连携槽充能还暴涨30%，打谁都是降维打击！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哼哼，看在这么实用的份上，便利店玻璃门的赔款我就先记在方天涯账上，不找大金毛你讨啦。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "为什么受伤的永远是我啊？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "汪汪！谁让方小子你是队长呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "没错没错，队长负责背锅和买零食，咱们星宿负责帅气出场秒怪！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "完美分工，这队伍前途无量！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "大金毛满足地摇着尾巴打了个饱嗝，金灿灿的星芒在便利店灯光下格外温暖。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX02",
+    "chapter": "SQ03",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 西方白虎 · 毕月乌】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "嘎……我发誓我以后再也不偷江海大学男寝楼下的烤冷面了！真的，那份十倍折耳根配香菜把我鸟魂都快熏飞了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "你还有脸说！连续三天把我的烤肠烤冷面顺走、只留一塑料袋香菜给我，害我以为外卖老板暗恋我又羞于表达！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "噗哈哈哈哈阿远你这脑洞也太大了！谁会用一袋子香菜表白啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "行了行了，三千块赔偿金我也掏了，从今往后本座「妙手空空·改」专门用来偷归墟BOSS兜里的稀有星石和强化丹药，绝不碰同学外卖！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "这还差不多！而且听说你的「妙手空空·改」在这一部还附带强制100%破盾效果？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "可不是嘛！以前只能偷偷东西，现在顺手一抓就能把强敌的星隙护盾抓碎三层，简直是探宝打BOSS双料VIP！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "加上你的「悟性1」加经验和「摄灵」伤害回蓝真言，简直是刷级党梦寐以求的宝藏星宿！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "嘿嘿，顺便告诉你们个校园秘密——银杏道树冠高处切星瞳能看见好几个藏着稀有丹药的星隙宝箱，平时没翅膀根本发现不了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "太棒了，回头开启御剑疾行飞上去全搜刮一遍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "对了毕月乌，以后馋烤冷面了直接跟我们说，别自己偷摸去抓娃娃机里偷硬币买。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "卧槽你怎么连我顺走抓娃娃机代币的事都知道？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "抓娃娃机老板昨天在校园墙贴了张监控截图，一只戴墨镜的黑乌鸦用爪子精准投币十连抓全中！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈不愧是妙手空空星宿，连现世娃娃机黑箱概率都被你一爪抓穿了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "没办法，天生手气好，以后帮你们抽隐藏掉落保证次次出货！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "欢迎入群，外卖侠盗毕月乌！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "毕月乌昂首挺胸地抖了抖乌黑发亮的羽毛，眼神却仍忍不住偷偷瞄向路边刚出炉的铁板烤冷面摊。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "喂！眼睛看哪儿呢！！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX03",
+    "chapter": "SQ01",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 东方苍龙 · 箕水豹】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呼——暴雨天奔跑的感觉真是痛快！现世那些外卖小哥太不容易了，雨大路滑还怕超时扣钱，本座顺手帮他们跑三十单，居然还收获了满屏五星好评！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈，箕水豹你这「暴雨涉水骑士」的名号已经在江海大学表白墙传疯了，大家都以为学校请了闪电侠来兼职送奶茶！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "更让老玩家热泪盈眶的是——箕水豹的Lv.2真言「神速」，在这一部终于真正实装了大地图移动速度+30%，和御剑疾行还能叠加！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "废话！本座乃东方苍龙第一飞毛腿，跑图不快怎么行！装上我的神速真言，逛76张地图搜225个宝箱简直像装了涡轮增压！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "而且你的主动技「水漫金山」能打全体水伤加冰冻，克制火系强敌和夜市暴走怪特别好用！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "对了，刚才听房日兔说咱们还要对付归墟科技和西王母？哼，西王母当年在天庭连我跑步超速都要开罚单，这次我一定帮你们跑穿南天门！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "连天庭都限速啊？那西王母确实太不懂速度与激情了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "以后跑图赶早八全靠箕水豹大佬加持，妈妈再也不用担心我被徐教授抓迟到了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "小意思！不过跑完步记得赏本座一杯冰美式加冰可乐，越冰越带劲！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "喝那么多冰的别拉肚子哦，神兽肠胃也要注意保养。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "本座水系神兽，零下十度照样炫冰沙！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "行，便利店冰美式管够！走吧，继续全速推进江海冒险！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "喂！箕水豹，进了群记得先把群昵称改了，别顶着「外送骑手003」到处发接单广告！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "遵命群主！这就改成「江海第一水影闪电」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "……怎么感觉中二浓度又超标了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈，咱们这群星宿一个比一个活宝，真热闹！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "一缕清凉水汽环绕在主角团脚畔，连迈步的节奏都变得轻盈如风。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX04",
+    "chapter": "SQ02",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 东方苍龙 · 尾火虎】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哼，本座东方苍龙<term id=\"GL_EAST_QINGLONG\">尾火虎</term>，向来孤高傲气——不过看在你们方才切磋火候精准、外加这盘孜然烤五花肉实在香得离谱的份上，便勉为其难归你麾下吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "老玩家狂喜！第一部要是一不小心错过对话就永久收不到尾火虎，这回不仅零错过，还附赠全游最强物理爆发真言「压制」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "「压制」真言：只要角色本回合速度全场最高，普通攻击直接打两次！！给高速度的方天涯或苏见微装上，伤害直接翻倍啊！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈识货！再加上本座的「天火燎原」全体灼烧，正好跟苏见微的异常引爆打成完美连招！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "前辈火法精纯，方才见前辈给烧烤摊掌火，竟能令炭温分毫不差，实乃入微之境。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "咳……雕虫小技罢了！主要是王若离那丫头调的秘制刷肉酱太绝，不把火候控到极致简直暴殄天物！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈高傲猛虎秒变夜市美食家！那以后咱们打完大BOSS庆功宴，烧烤主厨就非您莫属啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "一言为定！谁要是敢把肉烤糊，本座一爪子给他拍成炭！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "尾火虎大哥！以后咱俩搭档——你管火候我管试吃，天下无敌！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "滚蛋胖猪！你试吃一口能吞掉半头羊，别靠近本座的烤炉！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈这俩火系神兽一见面就相爱相杀！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "不过把尾火虎和房日兔、箕水豹凑成东方苍龙三青龙阵眼，全队速度+15%加木风雷破盾+1，推图简直不要太丝滑！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哼，跟着你们这群有趣的小子丫头，比在天上守着冷冰冰的星宫痛快多了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "欢迎入队，夜市炭火之王！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "走啦，再待下去口水都要滴在石板上了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "记住，烤五花肉要肥瘦相间、微辣多孜然！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "赤红星火化作一抹温暖余晖融入索星石，空气中似乎还留着一缕诱人的炭烤香气。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX05",
+    "chapter": "SQ04",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 东方苍龙 · 氐土貉】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哎呀方老板，不打不相识嘛！当年在星辰界小神也是落难资金周转不开，才找您借了一万三千两……现世叫「早期天使轮」嘛！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "哪有天使轮融完资连个BP都不发、只留下一地假古董跑路的？！还好这一部我学聪明了，没上你的盲盒大当！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哈哈哈哈老板慧眼如炬！不过说正经的，小神虽然爱搞点副业，但战斗力可一点不含糊——「山崩地裂」全体土伤加泥泞降速，外加「掌星」真言让星宿SP怒气暴涨30%！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "「掌星」真言配合「土生金」全体化，简直是星宿召唤流和金系法师的绝配！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "氐土貉，进队之后记清楚三条规矩：第一不许在群里群发V我50钓鱼链接，第二不许私自倒卖天机工坊素材，第三所有副业必须依法纳税。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "呜哇……这位戴眼镜的姐姐气场怎么比天庭法务总监还可怕？！小的遵命！一定做遵纪守法的良心星宿商人！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈一物降一物！有苏姐和斗木獬看着，氐土貉以后绝对不敢乱坑人啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "其实小神在古玩巷混了半个月，消息可灵通了——江海市哪家店铺打折、哪条巷子藏着稀有宝箱，问小神准没错！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "那太好了，以后你就是咱们反叛小队的首席财务情报官兼后勤砍价大师！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "得令！保证帮方老板把每一枚星石都花出十倍性价比！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "昔日闻商贾重利轻义，今日见氐前辈愿弃暗投明助我等救世，亦属难得。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "慕大侠过奖了！其实我只是看西王母那套垄断经济太恶心——连夜市摆摊都要收90%天道抽成，谁能忍啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈反垄断义士氐土貉！理由非常充分且接地气！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "必须的！自由市场万岁！等推翻西王母，小神第一个在南天门外盘下黄金铺面卖纪念品！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "……江山易改本性难移啊这位爷。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "走吧，带着咱们的理财星宿继续前进！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "氐土貉推了推反光墨镜，算盘珠子噼啪一响，顺手帮全队把行囊里的铜钱理得整整齐齐。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX06",
+    "chapter": "M05",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 西方白虎 · 参水猿】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "参水猿",
+        "portrait": "xx_xx06",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呵呵呵，真没想到老夫这把老骨头来到现世，先是在公园象棋摊连赢二十位老大爷，又在废弃机房里看懂了苏星澜当年写的C++注释！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "参水猿前辈，您那句把「//别动这段代码」理解成无上禁咒的悟性，直接可以免试保送咱们江海大学计算机系研究生！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "前辈，谢谢您一直替大伯守着1998年的旧服务器与手稿。若不是您留住那段玉玦残音，我恐怕至今还在误会大伯。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "参水猿",
+        "portrait": "xx_xx06",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "苏星澜是个极重情义的读书人。当年他将玉玦托付给老夫时便说：「世间万法皆可迭代，唯独人心之暖不可重写。」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "「人心之暖不可重写」……苏前辈真的看透了天道的本质啊。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "参水猿",
+        "portrait": "xx_xx06",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好了不说沉重话！老夫归队之后，全队可就有福啦——「沉水润心」不仅给全队挂法伤+50%的聚神，还立刻回复15%真元！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太实用了！还有前辈的Lv.4真言「物免」和「财运3」，一边刷钱一边免疫常规物理攻击，简直是法师和续航队的顶级护身符！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "参前辈德高望重，有前辈坐镇星盘，实乃全军定海神针。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "参水猿",
+        "portrait": "xx_xx06",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哈哈哈哈慕小友太客气！对了，老夫在现世唯一想不明白的事就是——公园大爷下象棋输了为什么总爱悔棋？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "因为那叫「现世人类独有的SL大法（存档读档）」，前辈您也学会随时在菜单里存个档就懂啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "参水猿",
+        "portrait": "xx_xx06",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "妙哉妙哉！凡人的智慧果然无穷无尽！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "回头打完归墟，我给您装个象棋AI引擎，保证您称霸江海市全部人民公园！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "参水猿",
+        "portrait": "xx_xx06",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "一言为定！但说好了不许帮老夫作弊，赢棋要靠真本事！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "前辈风骨依旧，令人敬佩。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "有前辈帮咱们回蓝加财运，这趟反攻归墟底气更足啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "多谢参水猿前辈相助，我们继续前进！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "老猿轻摇蒲扇，温润水光化作清泉流过众人经脉，令疲惫一扫而空。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX07",
+    "chapter": "M07",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 西方白虎 · 昴日鸡】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "昴日鸡",
+        "portrait": "xx_xx07",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "咯咯哒！趁现在全员都在，本座再做最后一次全队语文摸底抽查——我叫什么名字？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "昴（mǎo）日鸡！！上声三声！跟卯时、玛瑙的声调一样！绝对不是昂日鸡！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "昴日鸡",
+        "portrait": "xx_xx07",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "很好！！算你们江海大学语文教育没彻底荒废！第一部多少玩家管本座叫「昂日鸡」，气得本座羽毛都要炸成蒲公英了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈，昴前辈您别生气，其实大家是因为喜欢您才天天念叨您名字的——而且您的技能在这一部史诗级加强了呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "没错！以前「移形换影」打普通怪能逃跑，一打BOSS就没用；现在改成打BOSS时赋予全队隐身闪避下一次致命攻击，神技啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "昴日鸡",
+        "portrait": "xx_xx07",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "那是当然！外加本座的「阳伤3」和「吸血」真言，专门克制那些藏在阴影里装神弄鬼的阴系心魔与鬼怪！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "方才无崖断崖一战，多亏昴前辈破晓雄啼驱散残余阴瘴，令婉青姑娘彻底觉醒。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "昴日鸡",
+        "portrait": "xx_xx07",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "青儿丫头自己骨气硬，撕剧本那段看得本座热血沸腾！顺便宣布一项福利：今后每天早上七点二十，本座亲自准时给方天涯打鸣叫早，保你再也不迟到徐教授早八！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "七点二十？！救命啊周末能不能申请免打扰模式啊昴大哥！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "昴日鸡",
+        "portrait": "xx_xx07",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "不行！！一日之计在于晨！再睡懒觉小心我啄你被窝！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太好了！以后终于不用我每天早上帮方天涯打掩护遮菜叶了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "自律作息有助于提升团队战斗效率，我投赞成票。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈惨了天涯，全票通过！早八闹钟已永久绑定！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "……我招的是星宿还是教导主任啊喂！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "昴日鸡",
+        "portrait": "xx_xx07",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈走吧小子，去滨海接胡惜雨！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "雄鸡振翅发出一声清亮激昂的晨鸣，耀眼朝阳金光驱散了无崖残影最后一丝寒雪。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "群里又多一位靠谱大佬，离二十八宿齐聚更近一步啦！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX08",
+    "chapter": "SQ08",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 东方苍龙 · 心月狐】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "月色真美啊……没想到离开星辰界之后，还能在现世开一间小小的国风汉服馆，看着姑娘们穿着广袖罗裙在银杏树下拍照微笑。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "心月狐姐姐的手艺一直是最巧的。方才娘亲还托我转告姐姐，等救回外祖父，定要去现世的汉服馆挑两身新衣裳。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "清凝夫人肯赏光，是我最大的荣幸。其实当年看着夫人与苏星君顶着满天星辰相守，我便明白——这世间最强大的力量，从来不是无情的天道法典，而是甘愿为所爱之人逆天而行的温柔。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "听心月狐姐姐说话好温柔啊……顺便姐姐你的汉服馆给队友打折吗？我也想拉着惜雨去拍一套双姝古风写真！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "给婉青小姐和惜雨小姐拍写真怎么能收钱？免费定制全套，再配齐钗环团扇！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "太棒了！那我负责当免费摄影师加拎包小弟！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "顺便一提，心月狐姐姐的「还真」真言战后自动回20%蓝，加上「阴伤3」和「暗月噬灵」全体失神，简直是长线迷宫续航天花板！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "搭配我的阴镜爆发与异常清算，阴系输出直接拉满。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "只要能护住惜雨、护住诸位平安归来，我愿倾尽全部月华之力。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "多谢心月狐姑娘鼎力相助！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "对了方公子，你可得好好珍惜身边这两位世间少有的好姑娘，千万别让她们受半点委屈哦。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "放心吧姐姐，哪怕天塌下来我也顶在前面！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哼，这句话我录下来存群里当证据了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呵呵，有青儿监督，天哥定不会食言。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "……单身狗阿远默默戴上了防闪光墨镜。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈，阿远小哥别急，缘分总会不期而至的。我们出发吧！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "清冷柔和的月辉漫过红衣旧亭，心月狐化作一缕银红流光融入星盘。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX09",
+    "chapter": "SQ05",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 西方白虎 · 觜火猴】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈笑死本猴了！方天涯，你刚才回答「最后一杯芋泥波波给婉青还是给惜雨」时那副求生欲拉满的端水表情，简直可以入选现世人类非物质文化遗产！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "喂！那还不是被你这只爱吃瓜的破猴子逼出来的？！谁家星宿开密室逃脱不考机关考情感修罗场啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "我觉得挺好的呀，顺便帮我检验了一下某些人的真实觉悟，勉强及格！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "嘿嘿，本座<term id=\"GL_WEST_BAIHU\">觜火猴</term>最懂心理学和MBTI！对了，进队之后记得把我Lv.4的「炼丹+1」和「急火攻心」全队热血+暴击用起来！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "全队物攻+50%还加20%暴击率，而且工坊炼丹每次额外白嫖+1颗丹药——猴哥你简直是团队生产力倍增器！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "那是！对了，等咱们把西王母拉下马，我的星辰密室逃脱打算推出全新主题《大闹瑶池：谁动了西王母的蟠桃冷链》，你们六个人必须来给我当形象代言人！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "……代言费按小时结算，且不接受抵用券。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "密室之中虽多诙谐谜题，然觜前辈火劲刚烈迅猛，诚为强援。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "慕大侠实诚人！回头我专门给你设计个「如何正确使用智能手机」新手教学密室，包教包会！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "……多谢前辈美意，慕某一定虚心求教！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈，感觉进群之后手机每天99+未读消息已经拦不住了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "放心，有本猴在，绝不让拯救世界的旅途变得无聊沉闷！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "走吧，带着咱们的灵魂拷问官继续闯关！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "冰可乐管够，猴哥记得多给我们出暴击！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "包在我身上！暴击刀刀烈火！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "觜火猴潇洒地抛起一罐可乐稳稳接住，化作一团跃动火花跃入星盘。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "好，继续收服下一位星宿！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX10",
+    "chapter": "M09",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 东方苍龙 · 亢金龙】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "喘死本龙了！方天涯，咱们把话说清楚——从第一部到第二部，每次需要跨界开门、穿梭星海、对抗机甲，全指着本龙<term id=\"GL_EAST_QINGLONG\">亢金龙</term>一个人累死累活当免费传送门！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "今天斗木獬律师已经在群里帮我算清楚了：按现世劳动法，你们必须给本龙补交五险一金，外加周末双休与法定节假日三倍星石补贴！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈龙哥别生气！这一部我们升级了现世「星轨传送锚点」全自动网络，以后普通跑图全靠锚点自助传送，绝不轻易大半夜喊你加班开门！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "真的？！那本龙这口气总算顺过来了！作为回报，本龙最压箱底的两大神技全亮给你们——"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "我知道！「御剑于心」全队普攻变群攻且破盾+1，还有Lv.4终极法核真言「沉着」——本回合速度最慢时，所有攻击法术连发两次！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "「沉着」正与我的末速古琴炮台相得益彰！一回合双发九霄琴鸣，即便是仙帝也难以招架。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哈哈哈哈识货！当年胡惜雨在星宿宫就最爱搭本龙的沉着真言，如今重逢并肩，定要把天星岩炸个天翻地覆！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "亢金龙大哥帅呆了！回头请你喝全江海市最贵的冰萃草药茶！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "成交！不加糖，多加冰，喝完本龙精神百倍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "龙吟震九霄，有亢前辈归位，东方苍龙七宿气势大盛！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "社保方案我已经拟好了，等收购归墟之后第一个给亢大哥办顶级VIP医保。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "苏姑娘靠谱！就冲这份诚意，本龙拼了老命也要护送你们杀进瑶池！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "太稳了！全队最强传送大忙龙正式归队！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "沉着双法连发启动，准备体验毁天灭地的法术核爆吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "多谢亢前辈。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "亢金龙",
+        "portrait": "xx_xx10",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈小事一桩，起飞咯！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "金色龙影绕雪峰盘旋一周，洒下漫天璀璨星雨。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX11",
+    "chapter": "SQ06",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 西方白虎 · 奎木狼】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "痛快！！方天涯，你这几年没偷懒嘛，体能和反应都比在四方镇那会儿扎实多了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "多亏天天踩点冲刺赶早八练出来的爆发力！奎木狼大哥，你这八块腹肌在现世健身房绝对是头牌私教啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哼！当年被你们击败后，本座深感实战不仅要靠灵力，更要靠千锤百炼的铁打筋骨！到了江海市一看，现代健身房里杠铃哑铃应有尽有，简直是武修圣地！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "狼哥，您自己举铁就行，能不能把我从您的「每日两百深蹲打卡名单」里移出去？我只是个脆弱的后端程序员啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "不行！！久坐写代码腰椎间盘最容易突出！从明天起每天练二十分钟核心，本座亲自监督，这是为你好！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈我举双手赞成！阿远你确实该多锻炼了，昨天爬三教五楼喘得跟拉风箱似的！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "奎前辈所言极是！锻体如锻剑，唯有筋骨强健方能承接高阶剑意。明日卯时，慕某愿与前辈一同晨练！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好！！还是慕兄弟懂行！顺便介绍下本座的看家本领：「木人石心」全队必中专注加一键净化负面，还有Lv.4「反击」真言，配给慕兄弟的重剑坦克流简直天作之合！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "前排嘲讽加必定反击，BOSS打慕哥一下反被劈成重伤，太爽了吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "而且全队必中专注能完美克制高闪避的幽冥鬼怪和青鸾分身，战略价值极高。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "蛋白质补足，护腕戴稳——西王母那群整天坐在云端不运动的脆皮仙官，看本座一拳一个！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈物理超度脆皮仙官，听着就带劲！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "……为了不掉队，行吧，我每天做五十个深蹲起步……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好小子！明天加到六十个！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "加油阿远，我看好你练出腹肌的那天！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "全队体能拉满，出发！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "雄浑刚劲的白虎星芒令众人浑身筋骨一暖，精神抖擞。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX12",
+    "chapter": "SQ07",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 西方白虎 · 胃土雉】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哇哈哈哈哈！液冷循环稳如泰山，温度压在58度，灵力转化率提升40%！吴前贵那小子诚不欺我，现世的华强北果然是三界第一炼器圣地！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "胃前辈太强了！！您把古代炼器阵法蚀刻在PCB主板上、再灌上液氮星露散热，这技术发Nature论文都能直接拿诺贝尔跨界奖！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "老玩家看到胃土雉前辈都倍感亲切——第一部找您打沧水剑，第二部找您魔改天机工坊和液冷神器，手艺越来越逆天了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "那是必须的！顺便给你们吃颗定心丸：本座Lv.4真言「凝炼」（技能蓝耗-40%）这一部特意焊死了80%叠加硬封顶，再也不会像旧版本那样叠爆100%直接除零报错崩溃啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "连除零防御性编程都自带硬件熔断保护，前辈您才是真正的高级架构师！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "还有我的主动绝招「磐石护心」，全队直接加甲胄物理减伤外加20%最大气血护盾，遇到爱放全屏大招的BOSS开一个，稳得一批！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "前辈您这配置简直是既省蓝又抗揍，打持久战全靠您保驾护航！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "另外工坊升级到Lv.6以上后，结合前辈带来的液冷锻造图纸，高阶神兵进阶成功率100%且零现实等待，彻底告别焦灼。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "没错！让玩家傻等几个小时锻造那是落后产能，本宗师讲究的是「按下按钮、火花一闪、神兵直出」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "前辈匠心独运，慕某那柄太素重剑的强化养护，今后便拜托前辈了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "包在老夫身上！回头顺手给你剑柄装个静音散热风扇，夏天挥剑手心绝不出汗！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈带USB风扇的太素重剑，画面太美不敢看！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "前辈记得顺便给我的符端装个跑马灯！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "安排！全员RGB拉满，亮瞎西王母的眼！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "走咯，带着咱们华强北炼器宗师回工坊大干一场！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "清脆的金属叮当声与轻柔水冷声交织，星盘之中亮起一枚沉稳厚重的土金星印。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "西方白虎七宿战力再攀高峰！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX13",
+    "chapter": "SQ09",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 东方苍龙 · 角木蛟】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "角木蛟",
+        "portrait": "xx_xx13",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "舒坦啊……盘踞心头十余年的戾气，终于被慕云峰这小子清澈通明的太素剑意彻底涤荡干净了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "昔日是慕某执念过深，连累角前辈随我一同陷入迷障。今日重逢，当敬前辈三杯清茶。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "角木蛟",
+        "portrait": "xx_xx13",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈旧事休提！不打不相识，更何况我落地江海市后在植物园当古树守护灵，每天刷刷园艺修剪和木工解压短视频，早就被治愈得明明白白啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈连东方苍龙之首角木蛟都在现世迷上刷解压短视频了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "重点来啦！！角木蛟的Lv.3真言「定力」——免疫一切负面控制状态，而且彻底修复了第一部「连友方加血加攻Buff一起误拦截」的史诗级坑爹Bug！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "角木蛟",
+        "portrait": "xx_xx13",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "那可不！本座现在分得清谁是敌人谁是自己人，敌方眩晕封印丹禁全挡在门外，友方治疗护盾照单全收！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太棒了！打后期爱放丹禁、封印、违约罚单的BOSS时，全员装上「定力」直接站着当战神！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "角木蛟乃东方苍龙七宿之首，归位之后，东方七宿星芒便圆满呼应了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "角木蛟",
+        "portrait": "xx_xx13",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "嗯，我的「荆棘密布」全体木伤附带荆棘反噬，面对爱用物理群攻的仙界重甲卫更是奇效。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "能看到慕云峰与昔日星宿冰释前嫌并肩作战，真是令人安心。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "今后剑锋所向，还请角前辈继续指教！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "角木蛟",
+        "portrait": "xx_xx13",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好说！打完天星岩记得陪我去江海植物园逛逛，那儿新种了三亩古梅树，可气派了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "一言为定！全队一起去植物园春游野餐！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "我要带王师姐特调桂花奶茶和糖葫芦去野餐！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "我也带古琴助兴。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "角木蛟",
+        "portrait": "xx_xx13",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈痛快！出发吧少年们！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "苍翠生机漫过道德宗残墟，枯萎百年的古柏竟在星光中悄然抽出一簇嫩绿新芽。"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX14",
+    "chapter": "M02",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 北方玄武 · 危月燕】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "呼——迎着江海市摩天楼顶的夜风俯冲，可比在天庭那片死气沉沉的白云堆里巡逻带劲一万倍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "危月燕大姐你是咱们遇上的第一位全新实装的<term id=\"GL_NORTH_XUANWU\">北方玄武七宿</term>！快说说天庭那十四个星宿掉到现世后都在干嘛？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈精彩着呢！我们以前都在天庭拿铁饭碗，结果胡惜雨星君一声令下把大阵掀了，十四个老古董瞬间迎来「跨界再就业浪潮」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "我呢，觉得现世夜间无人机物流超酷，干脆当起了午夜黑衣女快递员——专门帮急诊病人和加班打工人送救命包裹，从不晚点！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "又飒又温柔！难怪你刚才在地铁七号线拼死也要护住怀里那只急救快递箱！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "而且危月燕姐的真言配置简直是高速连击手的梦中情宿：「闪避1」「破盾追击普攻」还有「凌空」免疫泥泞和定身！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "没错！我的主动技「燕掠寒空」打完全体阴伤还能给全队加30%闪避，专克那些爱放重击的莽夫BOSS！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "欢迎加入星宿互助群！以后高空侦察和同城闪送就拜托飞燕大姐头啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "包在我身上！对了，刚才咱们在地铁里救下的井木犴那家伙虽然爱板着脸，其实心眼特别实诚，大家多担待他点哈！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "放心，咱们最擅长跟嘴硬心软的伙伴打交道了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "……方天涯你刚才眼睛是不是往我这边瞟了一下？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "绝对没有！！我是说井木犴大哥！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈危月燕姐一进队就吃到了第一手队内大瓜！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈这支队伍比天庭有趣多了！走吧，高空视野已锁定归墟动向！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "出发！去看看归墟体验馆到底在搞什么名堂！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "黑风衣衣角掠过地铁夜风，一抹银蓝燕影轻盈落入星盘。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "有需要高空快递随时在群里@我！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX15",
+    "chapter": "M02",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 南方朱雀 · 井木犴】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "咳哼！本座<term id=\"GL_SOUTH_ZHUQUE\">南方朱雀</term>首宿井木犴，郑重声明三点：第一，刚才在地铁站穿反光背心喊出示健康码系受归墟电子项圈蛊惑，绝非本座真实审美！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "第二，本座平生最讲规矩原则，排队插队、随地吐痰、压榨员工皆为大忌！归墟科技竟敢行洗脑之事，本座必讨伐之！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "井大哥别紧张，其实我觉得你讲原则的样子超帅——刚才看你一警棍把插队捣乱的小混混震飞三米，全车厢都想给你鼓掌！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "……哼，维护公共秩序乃朱雀首宿分内之事。对了，既然如今归附方少侠，本座的「天井镇狱」定身破盾与「破盾1」「援护护盾」真言皆任你调遣！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哇，开场自动给全队套10%护盾外加破盾效率+15%，井大哥你简直是开荒保命兼破盾核心！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "而且现在咱们凑齐了青龙、白虎、朱雀、玄武四大宫的星宿，四象阵眼共鸣随时可以自由组合切换啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "不错！若三位出战主角同装南方朱雀星宿，可激活「南方陵光阵」——全队法攻+20%、异常引爆伤害暴涨35%！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "老井一讲起正经兵法阵型还是挺威风的嘛！只要别再提地铁健康码就行哈哈哈哈！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "危月燕！不许在群里发我穿反光背心的抓拍照！！立刻撤回！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "晚啦！兔大姐已经存成群表情包并设为置顶精华了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈救命，这群聊氛围也太欢乐了吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "井大哥放心，等打完西王母我帮你把照片全网404！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "……算你眼镜小子讲义气！走吧，去拆归墟那群破坏规矩的宵小！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "走起，有朱雀首宿坐镇，信心爆棚！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "青木星芒化作庄严的镇狱古印闪过，井木犴昂首阔步护在队伍侧翼。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "多谢井大哥！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "分内之事，严守阵型，出发！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX16",
+    "chapter": "M04",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 北方玄武 · 室火猪】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嗝——太香了！！王若离姑娘烤的蜜汁五花肉配绝情草药冰奶茶，简直把本座三千年在天庭受的苦全治愈了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈室火猪大哥，你可是北方玄武里胃口最豪爽的一位！刚入队就把老城夜市三条街的烧烤菜单背得滚瓜烂熟！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "民以食为天嘛！西王母在瑶池整天逼我们辟谷啃那干巴巴的标准化冷链蟠桃，哪像现世夜市有烤腰子、小龙虾、煎饼果子和麻辣烫！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "吃货改变世界！而且室火猪哥的技能也跟干饭完美挂钩：「饕餮盛宴」超高单体火爆发还吸40%血，外加「贪吃」真言让丹药和零食效果暴涨40%！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "还有Lv.4真言「饱食霸体」——满血时物攻法攻直接+25%！简直鼓励咱们在战外把血补满再开战！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "室前辈豪爽大气，方才听若离说，有前辈在摊前当试吃员，夜市生意足足翻了两番！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嘿嘿，顺手开个吃播直播帮若离丫头带带货嘛！观众刷火箭我都换成星石给咱们天机工坊升级武器用啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "没想到北方玄武星宿还自带流量变现能力，比归墟那群只会画大饼的市场部强多了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "就是！谁敢破坏江海市的夜市摊和美食街，本座第一个冲上去用饕餮盛宴咬碎他的护盾！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "为了守护全人类的夜宵自由，拼了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "喂胖猪，下次开吃播记得把本群主的胡萝卜能量饮料也顺带打个广告！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "没问题群主！买烤串送胡萝卜汁，老城夜市最强联名套餐！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "说着说着我都饿了，走之前先打包两份烤冷面路上吃！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "带我一份，少辣多醋！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "包在老猪身上！吃饱喝足，干翻归墟！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "炽热豪迈的火光与诱人炭香在老城夜风里荡漾开来，全员干劲十足。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "出发！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX17",
+    "chapter": "M05",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 南方朱雀 · 翼火蛇】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "翼火蛇",
+        "portrait": "xx_xx17",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "轰隆隆——听听这台重型机车的引擎声浪！比驾驭仙界那破云彩拉风一万倍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "翼火蛇小姐，很高兴你看了归墟的内部邮件后当机立断弃暗投明。放心，跟我们干，每周双休绝不食言。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "翼火蛇",
+        "portrait": "xx_xx17",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "哼！西王母那老太婆真不是东西——让我替她干脏活烧1998年档案，背地里居然在邮件里写「任务完成后将翼火蛇格式化回收」！老娘最恨画大饼还过河拆桥的黑心老板！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "干得漂亮！跳槽到咱们星辰反叛小队绝对是明智之选——这里没有PUA，只有管饱的烤串和并肩作战的铁哥们！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "而且翼火蛇姐的技能组和苏见微姐姐简直是绝世神仙配合：「赤翼焚城」全体火伤加2层灼烧并瞬间引爆所有灼烧，外加「迅捷」「异常增伤+25%」真言！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "灼烧叠加配我的「毒火催账」和「坏账清算」，单回合核爆伤害能直接融化BOSS血条。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "翼火蛇",
+        "portrait": "xx_xx17",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "嘿嘿，苏见微，我挺欣赏你这股冷酷又讲道理的劲儿！以后咱们俩组个「双刃飙车拆迁组」，谁欠薪咱们就去拆谁大门！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太酷了！机车红发大姐头配冷艳审计御姐，这组合帅到没朋友！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "只是翼前辈夜间骑乘铁马疾驰时，还望留意路口红色火阵……咳，红绿灯交规，以免像慕某一般被交警训诫。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "翼火蛇",
+        "portrait": "xx_xx17",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈放心慕大侠，我走星隙高架专用道，交警雷达拍不着，而且绝对礼让行人！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "遵纪守法的酷飒飙车星宿，满分！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "翼火蛇",
+        "portrait": "xx_xx17",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "戴上头盔——下一站，把归墟的校园信号塔和总部大楼挨个点着！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "冲鸭！火系异常引爆流正式成型！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "赤红蛇影伴随炫酷尾焰环绕星盘一圈，燃烧出耀眼火光。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "合作愉快，翼火蛇。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "翼火蛇",
+        "portrait": "xx_xx17",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "合作愉快，苏姐！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "全员出发！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX18",
+    "chapter": "M06",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 北方玄武 · 斗木獬】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "岂有此理！实在是岂有此理！！本座通宵审计了西王母近三千年的星宫账目，发现她不仅违规挪用公款、篡改天书审批流，竟然连星宿高温补贴和年假折算全都贪墨了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "斗总监，这是我整理好的归墟科技非法采集市民隐私与强迫996的补充证据链，全部做过哈希防篡改存证。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "妙极！！苏审计师真是本座平生所见最严谨的法治奇才！有这套铁证在手，咱们杀上南天门不仅武力占优，在法理上更是把西王母钉死在耻辱柱上！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈别人推翻反派全靠热血呐喊，咱们队推翻反派靠「物理破盾 + 800页三界起诉状 + 劳动仲裁申请书」，降维打击啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "更强的是斗木獬大哥的技能「法理裁决」——无视防御全体真实伤害、直接驱散敌方所有增益并禁止敌方再上增益两回合！专治各种叠满盾和反伤的赖皮BOSS！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "法律面前众生平等，岂容BOSS靠花里胡哨的免伤增益破坏公平？外加本座的「破甲」「抗辩」与「天平」复制敌方增益真言，保证教他们重新做神！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太靠谱了斗总监！顺便问下，您能顺手帮方天涯看看他当年被氐土貉骗走一万三千两那笔陈年旧账还能追讨回来吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "哦？涉案金额巨大且属于跨界诈骗，不受普通诉讼时效限制——方少侠放心，回头本座亲自督促氐土貉打工分期偿还！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "（群聊远程哀嚎）救命啊！！斗法务放过小神吧，小神已经改邪归正帮大家管财务啦！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈天庭法务总监往群里一坐，全群治安瞬间提升十个档次！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "法理昭昭，正气凛然。有斗前辈同行，实乃苍生之幸。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "诸位过奖！律师函已备妥，让我们即刻启程，依法掀翻旧天道！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "依法掀翻旧天道——这口号绝了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "合规且热血，出发吧。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "鎏金天平虚影在星盘中央稳稳平衡，清冽公正的星力流遍全队。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "全员出击！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "奉法而行，无往不胜！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX19",
+    "chapter": "M08",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 南方朱雀 · 星日马】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "星君大人，方少侠——滨海一战，属下曾受西王母伪诏蒙蔽险些铸成大错，蒙星君宽宏大量不计前嫌，星日马感激涕零！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "星日马不必自责。你性情刚烈赤诚，见西王母意图加害于我便立刻调转枪头，这份忠义我一直记在心里。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "誓死追随星君大人！！对了，落地现世这段时间，属下闲来无事参加了三场江海市国际马拉松——虽然为了不吓到凡人只用了百分之一的速度，但拿回来三块完赛奖牌亮闪闪的怪好看的！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈江海马拉松的神秘银发幽灵跑者原来就是你啊！难怪新闻说有人穿着古风银甲半小时跑完全马还顺手帮路边中暑大爷扇风！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "关键是星日马大哥的战斗强度堪称全游速度天花板！「踏星奔雷」全体阳伤加全队行动条提前50%，还有Lv.4「神速·极」首回合必定先手！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "先手抢攻、全队拉条、外加「破盾3」——只要星日马一出手，对面BOSS连动都还没动就已经被咱们破势打晕啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哼！天下武功，唯快不破！有我南方朱雀先锋开路，任凭瑶池天兵千军万马，也挡不住我踏星铁蹄！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "星日马，你冲锋的时候记得别跑太快甩丢了治疗范围呀，每次我都得在后面追着你撒月华星愈呢。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "咳……张月鹿你给我留点面子！在星君大人和方少侠面前呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呵呵，你们二人一攻一守，配合得依旧如昔年般天衣无缝。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "星前辈枪出如龙、疾如雷电，改日定当向您讨教冲阵之法！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好说！慕大侠重剑沉雄，你守阵脚我突前锋，咱们横扫仙界！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "有了星日马和张月鹿双将归位，咱们的战力直接跨入满编巅峰！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "全队拉条启动，速度碾压局开打！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "耀眼金红骏影踏碎海雾长嘶一声，炽烈阳星之力充盈于星盘之中。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "星君所指，铁蹄必至！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "出发！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX20",
+    "chapter": "M08",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 南方朱雀 · 张月鹿】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "海风停了呢……刚才在天文台听到现世电台里放的那首轻柔钢琴Lo-Fi音乐，心里一下就静下来了。原来人间夜晚也有这么温柔的声音。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "张月鹿，这些年你在星宿宫替我照料受伤星宿辛苦了。现世安宁自在，你也可以多听些喜欢的乐曲。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "只要能在星君大人、婉青小姐和方少侠身旁守护大家，我就很开心啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "重点科普！！张月鹿姐姐的「月华星愈」绝对是全游第一救命神技——我方全体回血65% + 清除全部负面状态 + 全队护盾！彻底修复了前作星宿治疗目标Bug！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太安心了吧！！打后期高难多阶段BOSS时，只要张月鹿在星盘里待命，哪怕全队残血吃满异常也能一口奶回健康线！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "还有我的「疗愈1」「回春」战后自动回血蓝，以及「生生不息」每回合微回血真言，能让大家在漫长迷宫探索里少吃好多苦头。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "有张月鹿姐姐在，连咱们的药钱都省了一大半！回头请你去人文学院音乐厅听现场交响乐！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "真的吗？那我要拉着星日马一起去——顺便治治他一听慢歌就想打瞌睡的毛病。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "喂！我那叫闭目养神涵养战意，不是打瞌睡！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈，这支队伍的氛围越来越像一个温暖的大家庭了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "得良医随军，三军气壮。多谢张姑娘！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嗯！无论前路有多少风浪与伤痛，月华结界都会温柔托住每一位伙伴。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "有你相伴，此战无忧。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "咱们全队最强奶妈正式上线，冲向星辰界和归墟吧！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "皎洁温润的银鹿光影轻步踏过星盘，留下一地沁人心脾的月华清辉。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "谢谢你，张月鹿！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "张月鹿",
+        "portrait": "xx_xx20",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "随时呼唤我哦！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX21",
+    "chapter": "M10",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 北方玄武 · 虚日鼠】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哇咔咔咔！刚才把太白稽核官那老古董的服务器干到蓝屏重启，爽得本鼠多炫了两根光纤辣条！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "虚日鼠哥！咱们俩刚才结对编程写Chaos.exe的默契度简直百分之两百！你说仙界天书底层居然没做并发事务隔离，笑死我了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "那可不！仙帝那套《天道之书》写了十万年，从头到尾都是单核串行大单体架构，重构都不敢重构，生怕一动全三界崩溃！咱们只要往里头注入点高并发人类自由变量，它立马拉闸！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "听你们俩聊黑话我虽不明但觉厉——总之虚日鼠大哥的「零日漏洞」强制暴露敌方弱点并破盾3层，加上Lv.4「超频」每3回合额外白嫖1次行动，简直强到离谱！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "还有「幸运」掉宝率+50%和「穿透」无视20%双防，无论是日常刷素材还是终章攻坚都是必带王牌。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嘿嘿，低调低调！顺便我已经顺着网线摸进了天庭内网员工福利群，发现西王母偷偷藏了好多绝版星耀丹和八卦图，回头顺手全转给咱们小队！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "咳哼！虚日鼠！拿走西王母的赃款充公可以，记得走我天庭法务部的正规罚没入账手续，严禁私自建小金库买游戏皮肤！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "哎呀呀斗老头怎么也在群里！！行行行，全入公账，全买成工坊强化材料行了吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈一秒破功！不过有阿远和虚日鼠这对赛博双子星，归墟大厦的安防系统估计形同虚设了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "想不到昔日沉静守夜的虚日鼠，来到现世竟成了这般活力四射的奇才。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "时代变了星君大人！以前守夜只能数星星，现在守夜能写代码、挖星石、打联机游戏，现世太好玩啦，绝不能让西王母把这里格式化成无聊仙界！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "说得太对了！为了保卫游戏、辣条、网络和自由人生，杀上归墟88层！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "冲鸭！！零日漏洞已上膛！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "闪烁着青蓝数据流的悬浮八卦板嗡鸣旋转，虚日鼠比了个帅气的胜利手势跃入星盘。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "随时呼唤鼠哥，帮你一键破盾！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "谢啦黑客鼠哥！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "最强拍档，出发！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX22",
+    "chapter": "M10",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 北方玄武 · 壁水貐】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "……那个，各位好……我是北方玄武的壁水貐……平时不太会说话，在人多的地方容易紧张发抖，请多包涵……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "别紧张呀壁水貐！你刚才在机房为了不误伤我们一直收着力气，人超级温柔的！而且偷偷听摇滚乐的反差萌也太可爱了吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "真、真的吗……其实耳机一戴上，世界就安静下来了，心里就不慌了……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "壁兄不必拘谨！方才观壁兄之水盾壁垒，稳如泰山、坚不可摧，实乃慕某平生所见最可靠的守御大家！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "数据说话：壁水貐的「玄水绝壁」全队套45% MaxHP巨额护盾加40%伤害减免，外加Lv.4真言「不动明王」——持有护盾时免疫一切控制负面状态！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "45%护盾加40%减伤加护盾期间免控？！这简直是全游第一铁壁核盾啊！！打仙帝和归寂之源的必杀大招全靠壁水貐大哥保命了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "只要能护住大家不被欺负，我站在最前面挨打完全没关系……只要打完架让我回角落安安静静听两首吉他曲就行……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "放心吧壁水貐。等战事结束，我用凤鸣古琴也为你弹几首舒缓的现世曲调，定不吵闹。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "谢谢星君大人！！谢谢大家……我觉得跟着你们，好像也没那么怕见生人了……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "记住，以后谁要是逼你去参加无意义的社交酒局，直接找我和慕云峰挡回去。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嗯嗯！！这个小队太暖心了！以后全队的绝对防御，交给我壁水貐吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "虚日鼠",
+        "portrait": "xx_xx21",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "老壁加油！等会儿我把我私藏的无损摇滚歌单全蓝牙传给你！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "谢谢鼠哥！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "最强社恐铁壁正式入列！有你在，全队安全感直接拉满！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "清澈湛蓝的水幕如温柔怀抱般掠过众人，化作坚不可摧的星辰玄壁。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "一起加油吧，壁水貐！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嗯！我准备好了！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX23",
+    "chapter": "SQ10",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 南方朱雀 · 柳土獐】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呼——深呼吸一口江海大学植物园的新鲜自由空气！！不用再对着归墟会议室里那三百盆假笑绿萝007加班催花了，我觉得我头顶的灵毛都重新长出来两根！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈，看来脱离996魔爪是最好的生发灵药。柳土獐，谢谢你没有因为被压榨而怨恨凡人。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "哪能怨普通人呀，大厦里那些熬夜写PPT的年轻上班族跟我一样可怜，经常偷偷给我递半盒没喝完的牛奶呢。真正可恨的是逼大家互相内卷的归墟高层和西王母！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "说得太戳心了！柳土獐大哥心地这么善良，技能更是堪称控制神技——「垂柳缚龙」全体土伤外加延迟敌全体行动条40%，硬生生把BOSS的回合往后踹！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "加上Lv.4真言「厚土生生」受致命伤自动转化为护盾，还有受击叠盾的「聚盾」，站场韧性无敌！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "以后遇到爱抢先手、狂放连招的强敌，直接请柳大哥甩出垂柳缚龙减速推条，打得对面还不了手！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好嘞！谁敢催咱们加班赶进度，我就把他的时间条推迟到下个礼拜！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "柳土獐素来温厚坚韧，如今重获自由，南方朱雀的生机便更盛一分。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "待推翻瑶池之后，老城夜市与无崖山皆有广袤沃土，前辈尽可悠然栽花种树，再无人敢催逼。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太棒啦！到时候我给王姑娘种一片最香的桂花和薄荷，煮出来的草药奶茶肯定香飘十里！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈连绝情奶茶铺的供应链都被咱们升级成神兽有机直供了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "当然，每天工作绝不超过四小时，周末坚决双休！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "完全支持！反内卷从咱小队做起！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "温润厚重的琥珀土光缓缓融入星盘，带来草木新生的恬淡芬芳。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "欢迎入队，自由园丁柳土獐！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "冲鸭，打倒所有黑心资本家和旧神官！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "出发！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX24",
+    "chapter": "SQ11",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 北方玄武 · 牛金牛】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "哞哈哈哈！！刚才一斧子把归墟42层那排人脸识别打卡机劈成两半的感觉，简直比在天庭修炼一千年还要痛快！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "牛哥你是全场最佳精神偶像！！我刚看江海市打工人论坛，已经有人把你劈打卡机的模糊剪影设为护身符壁纸了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "老牛平生最老实肯干，可老实不代表活该被当成免费永动电池压榨！西王母和归墟以为给我画个「百年后转正仙籍」的大饼就能让我007干到死？做梦！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "觉醒老黄牛，一斧破苍穹！而且牛哥的战斗数据实在太暴力了——「金牛破岳」全体300%物理伤害必定暴击外加破盾3层！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "更有Lv.4真言「蛮力」暴击伤害+45%、以及「刚猛」物理攻击必中与濒死回血「铁骨」！简直是物理爆发流梦寐以求的终极战神！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "给方天涯或慕云峰装上牛金牛的真言，一记破势暴击下去，BOSS血条直接蒸发一大截。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嘿嘿，老牛没啥花里胡哨的弯弯绕，认准谁是真朋友，就拿最硬的骨头和最重的斧子替你们开路！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "牛哥霸气！不过打完架记得好好休息，在咱们队里绝不搞末位淘汰，也不设KPI！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好！！那老牛就彻底放开手脚干了！等杀上瑶池，我第一个拿斧子替大家砸开西王母的大门！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "北方玄武有斗木獬、虚日鼠、壁水貐与牛金牛齐聚，阵容之强盛，三千年未有。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "那是，因为咱们凝聚的不是高压命令，而是反抗不公的共同热血！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "说得好！！为了双休，为了尊严，为了星落凡尘——哞！！出发！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "感觉全身充满了掀翻老板桌的力量！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "灿金青铜斧芒在星盘上刻下沉雄星印，战意如雷贯耳。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "欢迎觉醒战神牛金牛入队！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "冲锋交给我老牛！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "走起！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX25",
+    "chapter": "M12",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 南方朱雀 · 鬼金羊】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "鬼金羊",
+        "portrait": "xx_xx25",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "……唔，星隙镜廊里关了我整整三百年，光线这么亮我都快不适应了……不过，你们刚才和仙帝辩论的那番话，真的让我听得热泪盈眶。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈鬼金羊你虽然穿着一身哥特暗紫披风、名字里带个鬼字，其实心里比谁都柔软善良嘛！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "鬼金羊",
+        "portrait": "xx_xx25",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "才、才没有很柔软！本羊乃南方朱雀镇守亡灵档案的暗影守灵人，很凶很可怕的！……好吧，其实我只是实在看不下去轩明子前辈和苏星澜前辈被锁在鄷都死档库受苦。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "谢谢你愿意替我们带路前往幽冥鄷都。大伯的事，承你这份大情了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "鬼金羊素来心怀慈悲，能听见逝者未竟的善念残响。有你同行，鄷都之行必能少走许多弯路。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "而且鬼金羊的实战能力超级逆天：「幽冥唤灵」全体280%阴伤的同时，还能立刻复活1名阵亡队友并回50%血！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "一边打超高全体核爆一边顺手拉起阵亡队友？！还有「暴伤+30%」「击杀回25%MP」和「阴阳逆转」真言，这也太强了吧！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "鬼金羊",
+        "portrait": "xx_xx25",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嘿嘿，既然管着生死残响，把快倒下的朋友从鬼门关拽回来顺便给对面来一记狠的，只是基本操作啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "如此神通，堪称绝境翻盘之利器。有劳鬼前辈引路前往鄷都！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "鬼金羊",
+        "portrait": "xx_xx25",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "没问题！不过提前提醒大家一句——现在的鄷都已经彻底信息化改革了，进去别被大屏幕叫号机和生椰拿铁味孟婆汤吓到哦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "生椰拿铁味孟婆汤？！地府居然比江海市奶茶店还卷新品啊？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "鬼金羊",
+        "portrait": "xx_xx25",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈到了你们就知道啦！只要管住嘴别乱扫码喝汤，咱们直奔死档库救人！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "太期待见识数字化地府了！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "一缕柔和紫银星火轻轻缠绕众人心口，仿佛在幽暗长夜中点亮一盏温暖引魂灯。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "走，向信息化鄷都出发！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "鬼金羊",
+        "portrait": "xx_xx25",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "跟紧我，别在奈何桥早高峰堵丢了哦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "出发！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX26",
+    "chapter": "M13",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 北方玄武 · 女土蝠】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "女土蝠",
+        "portrait": "xx_xx26",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哎呀呀，刚才那张「工伤调休申请单」钉钉秒批通过啦！阎罗王大人还顺手点了个赞，这波摸鱼操作我给自己打100分！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "女土蝠姐姐你真是我见过最洒脱的夜班守渡官！打一架不仅把内部门禁刷开了，还顺便带薪入队跟咱们去拆西王母老窝！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "女土蝠",
+        "portrait": "xx_xx26",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "那必须的！本座在鄷都值了三千年夜班，早就看透职场真理：与其替上面那群越权瞎指挥的老神仙内耗，不如跟着你们这群有意思的年轻人干票大的，干完彻底放长假！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "关键是女土蝠姐的技能组简直是永动机神仙配置：「玄冥夜幕」全体270%阴伤外加全队获得20%伤害吸血吸蓝持续3回合！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "更有Lv.4终极神技真言「玄武真身」——全属性伤害直接减免25%！再搭配「吸血2」「摄灵2」，全队越打血越满、蓝越打越多！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太逆天了吧！！打通天阁车轮战和终章多阶段BOSS，装上玄武真身外加吸血吸蓝，续航直接拉爆！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "女土蝠",
+        "portrait": "xx_xx26",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "低调低调～摸鱼的最高境界，就是用最低能耗打出最稳续航嘛！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "北方玄武七宿自此全部归位圆满！危月燕、室火猪、斗木獬、虚日鼠、壁水貐、牛金牛、女土蝠——七宿同耀！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "女土蝠",
+        "portrait": "xx_xx26",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "前面就是轮回档案库和死档封印室了。对了，档案库里还有我那位强迫症好朋友轸水蚓正被乱码SQL折磨呢，顺路一定帮帮它呀！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "包在我身上！修SQL慢查询我可是专业对口！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "北方玄武圆满，距离二十八星宿全齐仅剩最后一步！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "大家一鼓作气，救出苏星澜前辈、轩明子前辈和最后一位朱雀宿轸水蚓！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "女土蝠",
+        "portrait": "xx_xx26",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "走咯！打完这仗我要飞去三亚海滩倒挂在椰子树上睡足三个月！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈好独特的度假方式！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "幽紫暗影翅膀轻扇，一层清凉稳固的玄武庇护瞬间覆盖全队六人。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "多谢女土蝠姐，继续前进！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "女土蝠",
+        "portrait": "xx_xx26",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "冲鸭，早打完早下班！"
+      }
+    ]
+  },
+  {
+    "scriptId": "SKIT_XX27",
+    "chapter": "SQ12",
+    "trigger": {
+      "type": "MANUAL",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "【星宿茶话会 · 南方朱雀 · 轸水蚓（二十八宿终极压轴！）】"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轸水蚓",
+        "portrait": "xx_xx27",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呼——全部主键索引重建完成！死锁清零！查询响应稳定在2毫秒以内！太爽了，我三千年的数据库强迫症终于被彻底治愈了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "轸大哥太专业了！顺便夸一句，你把生死簿做成三地五中心异地多活架构，连西王母都改不动轩明子前辈的来生桃花记录！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轸水蚓",
+        "portrait": "xx_xx27",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "那是自然！作为最后一位登场的<term id=\"GL_SOUTH_ZHUQUE\">南方朱雀宿</term>、也是二十八宿编号最终压轴的轸水蚓，本座手里握着破除天道绝对减伤的终极王牌！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "「水载万川」——全体300%水系核爆外加削弱敌全体双防40%持续三回合！还有Lv.4真言「朱雀真炎」令火阳法术全体化且暴击率飙升！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "再加上「洞悉」无视20%法防与「连携充能+25%」——这是专门给终章仙帝与隐藏真BOSS准备的核武级破防辅助啊！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "而且收服了轸水蚓之后——只要其他支线星宿也集齐，咱们就能达成第一部十余年来所有玩家的终极梦想：二十八星宿100%全员齐聚！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呜呜呜本群主感动得胡萝卜汁都要掉地上了！当年第一部只实装了14位，咱们兄弟姐妹缺了一半整整十几年，今天终于一个不少全团圆啦！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轸水蚓",
+        "portrait": "xx_xx27",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "二十八星宿全齐之时，还能激活终极全员合击技「CB12 · 二十八宿·人道星火」——全体800%无视70%防御必暴击破盾6层！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "800%必暴破盾……仙帝若见此阵势，怕也要动容！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "连大伯苏星澜1998年的28节点矩阵构想，也在今天真正实现了闭环。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轸水蚓",
+        "portrait": "xx_xx27",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "方少侠，胡星君，诸位现世挚友——二十八道星芒已尽数交付你们掌心。去逆登通天阁，大闹瑶池，在天星岩写下属于凡尘的全新协议吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "绝不辜负各位星宿伙伴！二十八星宿，同耀星空！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "多谢轸水蚓，多谢所有并肩至此的星辰伙伴。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "出发！！把第一部留下的所有遗憾，在这一部全部清零！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "满编28宿！终局真结局，我们来了！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "二十八枚星印在虚空中短暂交织成完整周天星图，璀璨光芒照彻幽冥长夜。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轸水蚓",
+        "portrait": "xx_xx27",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "数据已持久化，永恒不丢失——冲锋！"
+      }
+    ]
+  }
+]

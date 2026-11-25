@@ -1,0 +1,85 @@
+{
+    "legacySprId": 98,
+    "actionCount": 5,
+    "frameCount": 8,
+    "frames": [
+        {
+            "frameIndex": 0,
+            "width": 148,
+            "height": 138,
+            "anchorX": 64,
+            "anchorY": 132,
+            "fileName": "spr_98_f0.png"
+        },
+        {
+            "frameIndex": 1,
+            "width": 148,
+            "height": 138,
+            "anchorX": 76,
+            "anchorY": 132,
+            "fileName": "spr_98_f1.png"
+        },
+        {
+            "frameIndex": 2,
+            "width": 148,
+            "height": 138,
+            "anchorX": 66,
+            "anchorY": 132,
+            "fileName": "spr_98_f2.png"
+        },
+        {
+            "frameIndex": 3,
+            "width": 148,
+            "height": 138,
+            "anchorX": 50,
+            "anchorY": 132,
+            "fileName": "spr_98_f3.png"
+        }
+    ],
+    "actions": [
+        [
+            2,
+            0,
+            2,
+            4
+        ],
+        [
+            2,
+            0,
+            3,
+            3,
+            1,
+            2
+        ],
+        [
+            1,
+            5,
+            1,
+            1,
+            1,
+            6,
+            1,
+            5,
+            1,
+            6,
+            10,
+            0
+        ],
+        [
+            1,
+            7
+        ],
+        [
+            1,
+            0,
+            1,
+            4
+        ]
+    ],
+    "viewRect": [
+        1,
+        618,
+        0,
+        0
+    ]
+}

@@ -1,0 +1,2092 @@
+[
+  {
+    "id": "M00",
+    "category": "MAIN",
+    "title": "梦醒十点",
+    "chapterUnlock": "M00",
+    "isMissable": false,
+    "fallbackRedirectScene": "S00:R01",
+    "summary": "躲避徐教授早八点名，调查教学楼售货机异变并击败试用傀儡。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「江海大学·男寝404室」 触发【梦醒十点】",
+        "tracker": {
+          "mapId": "S00:R01",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【梦醒十点】核心挑战",
+        "tracker": {
+          "mapId": "S00:R01",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 300,
+      "money": 200,
+      "starStone": 3,
+      "unlockXingXiu": "XX00",
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M01",
+    "category": "MAIN",
+    "title": "扇落星痕",
+    "chapterUnlock": "M01",
+    "isMissable": false,
+    "fallbackRedirectScene": "S01:R02",
+    "summary": "调查《天书OS》校园异象，在便利店解救叶婉青并击败失控娄金狗。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「银杏路商业街与猫巷·24小时便利店」 触发【扇落星痕】",
+        "tracker": {
+          "mapId": "S01:R02",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【扇落星痕】核心挑战",
+        "tracker": {
+          "mapId": "S01:R02",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 750,
+      "money": 500,
+      "starStone": 4,
+      "unlockXingXiu": "XX01",
+      "unlockHero": "wanqing",
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M02",
+    "category": "MAIN",
+    "title": "午夜末班车",
+    "chapterUnlock": "M02",
+    "isMissable": false,
+    "fallbackRedirectScene": "S02:R04",
+    "summary": "潜入江海地铁七号线星隙专列，解救危月燕与井木犴。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「江海地铁七号线·地下调度中心」 触发【午夜末班车】",
+        "tracker": {
+          "mapId": "S02:R04",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【午夜末班车】核心挑战",
+        "tracker": {
+          "mapId": "S02:R04",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 1200,
+      "money": 800,
+      "starStone": 5,
+      "unlockXingXiu": "XX15",
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M03",
+    "category": "MAIN",
+    "title": "天书体验馆",
+    "chapterUnlock": "M03",
+    "isMissable": false,
+    "fallbackRedirectScene": "S06:R01",
+    "summary": "潜入归墟科技体验日取证，与苏见微联手从凌霜华手下突围。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「归墟科技总部大厦·一楼大堂与天书体验馆」 触发【天书体验馆】",
+        "tracker": {
+          "mapId": "S06:R01",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【天书体验馆】核心挑战",
+        "tracker": {
+          "mapId": "S06:R01",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 1650,
+      "money": 1100,
+      "starStone": 6,
+      "unlockXingXiu": null,
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M04",
+    "category": "MAIN",
+    "title": "十字路口的剑客",
+    "chapterUnlock": "M04",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "捞回因御剑超速被拦的慕云峰，击败城隍古井暴走室火猪。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「老城夜市与民俗古玩巷·老城夜市排档与奶茶店」 触发【十字路口的剑客】",
+        "tracker": {
+          "mapId": "S03:R01",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【十字路口的剑客】核心挑战",
+        "tracker": {
+          "mapId": "S03:R01",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 2100,
+      "money": 1400,
+      "starStone": 7,
+      "unlockXingXiu": "XX16",
+      "unlockHero": "muyunfeng",
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M05",
+    "category": "MAIN",
+    "title": "1998的古董代码",
+    "chapterUnlock": "M05",
+    "isMissable": false,
+    "fallbackRedirectScene": "S04:R04",
+    "summary": "破译苏星澜1998手稿，击败翼火蛇护住初代《星辰劫》服务器。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「灵动软件园旧址·复古初代服务器机房」 触发【1998的古董代码】",
+        "tracker": {
+          "mapId": "S04:R04",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【1998的古董代码】核心挑战",
+        "tracker": {
+          "mapId": "S04:R04",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 2550,
+      "money": 1700,
+      "starStone": 8,
+      "unlockXingXiu": "XX17",
+      "unlockHero": "su",
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M06",
+    "category": "MAIN",
+    "title": "星轨错位之夜",
+    "chapterUnlock": "M06",
+    "isMissable": false,
+    "fallbackRedirectScene": "S00:R05",
+    "summary": "摧毁三座校园增幅塔解除催眠，说服天庭法务斗木獬。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「江海大学·图书馆古籍室与顶楼」 触发【星轨错位之夜】",
+        "tracker": {
+          "mapId": "S00:R05",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【星轨错位之夜】核心挑战",
+        "tracker": {
+          "mapId": "S00:R05",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 3000,
+      "money": 2000,
+      "starStone": 9,
+      "unlockXingXiu": "XX18",
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M07",
+    "category": "MAIN",
+    "title": "无崖残雪，旧梦重圆",
+    "chapterUnlock": "M07",
+    "isMissable": false,
+    "fallbackRedirectScene": "S07:R04",
+    "summary": "助叶婉青直面心魔撕碎二选一剧本，唤醒昴日鸡。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「无崖山·现世星隙投影·无崖断崖旧誓台」 触发【无崖残雪，旧梦重圆】",
+        "tracker": {
+          "mapId": "S07:R04",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【无崖残雪，旧梦重圆】核心挑战",
+        "tracker": {
+          "mapId": "S07:R04",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 3450,
+      "money": 2300,
+      "starStone": 10,
+      "unlockXingXiu": "XX07",
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M08",
+    "category": "MAIN",
+    "title": "跨界信号满格",
+    "chapterUnlock": "M08",
+    "isMissable": false,
+    "fallbackRedirectScene": "S08:R04",
+    "summary": "暴雨夜重启百年赤道仪开启星门，迎回胡惜雨真身！",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「滨海古天文台与东海灯塔·跨界星门祭坛滩」 触发【跨界信号满格】",
+        "tracker": {
+          "mapId": "S08:R04",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【跨界信号满格】核心挑战",
+        "tracker": {
+          "mapId": "S08:R04",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 3900,
+      "money": 2600,
+      "starStone": 11,
+      "unlockXingXiu": "XX19",
+      "unlockHero": "xiyu",
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M09",
+    "category": "MAIN",
+    "title": "旧界回响·两界之盟",
+    "chapterUnlock": "M09",
+    "isMissable": false,
+    "fallbackRedirectScene": "S10:R03",
+    "summary": "短暂重返星辰界会合胡清凝与仇月岚，击败太一零号重聚亢金龙。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「星辰界残墟·玄阴雪峰与狐祠·玄阴山顶望月台」 触发【旧界回响·两界之盟】",
+        "tracker": {
+          "mapId": "S10:R03",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【旧界回响·两界之盟】核心挑战",
+        "tracker": {
+          "mapId": "S10:R03",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 4350,
+      "money": 2900,
+      "starStone": 12,
+      "unlockXingXiu": "XX10",
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M10",
+    "category": "MAIN",
+    "title": "机房捉鼠记",
+    "chapterUnlock": "M10",
+    "isMissable": false,
+    "fallbackRedirectScene": "S05:R05",
+    "summary": "联手虚日鼠编写Chaos.exe，击破太白防火墙收服壁水貐。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「江海云海超算数据中心·太白防火墙核心室」 触发【机房捉鼠记】",
+        "tracker": {
+          "mapId": "S05:R05",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【机房捉鼠记】核心挑战",
+        "tracker": {
+          "mapId": "S05:R05",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 4800,
+      "money": 3200,
+      "starStone": 13,
+      "unlockXingXiu": "XX21",
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M11",
+    "category": "MAIN",
+    "title": "突袭归墟大厦",
+    "chapterUnlock": "M11",
+    "isMissable": false,
+    "fallbackRedirectScene": "S06:R04",
+    "summary": "强攻88层归墟总部，击败青鸾神使凌霜华瘫痪《天书OS》。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「归墟科技总部大厦·88层凌霜华总裁办公室」 触发【突袭归墟大厦】",
+        "tracker": {
+          "mapId": "S06:R04",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【突袭归墟大厦】核心挑战",
+        "tracker": {
+          "mapId": "S06:R04",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 5250,
+      "money": 3500,
+      "starStone": 14,
+      "unlockXingXiu": null,
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M12",
+    "category": "MAIN",
+    "title": "星隙镜廊与天道之谜",
+    "chapterUnlock": "M12",
+    "isMissable": false,
+    "fallbackRedirectScene": "S06:R06",
+    "summary": "直面仙帝投影辩道，做出核心理念抉择并收服鬼金羊。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「归墟科技总部大厦·天书镜像空间·星隙镜廊」 触发【星隙镜廊与天道之谜】",
+        "tracker": {
+          "mapId": "S06:R06",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【星隙镜廊与天道之谜】核心挑战",
+        "tracker": {
+          "mapId": "S06:R06",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 5700,
+      "money": 3800,
+      "starStone": 15,
+      "unlockXingXiu": "XX25",
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M13",
+    "category": "MAIN",
+    "title": "鄷都叫号机",
+    "chapterUnlock": "M13",
+    "isMissable": false,
+    "fallbackRedirectScene": "S11:R02",
+    "summary": "携仇月岚探访信息化幽冥鄷都，突破忘川渡口收服女土蝠。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「幽冥界·信息化鄷都·忘川渡船码头」 触发【鄷都叫号机】",
+        "tracker": {
+          "mapId": "S11:R02",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【鄷都叫号机】核心挑战",
+        "tracker": {
+          "mapId": "S11:R02",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 6150,
+      "money": 4100,
+      "starStone": 16,
+      "unlockXingXiu": "XX26",
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M14",
+    "category": "MAIN",
+    "title": "来生桃花约",
+    "chapterUnlock": "M14",
+    "isMissable": false,
+    "fallbackRedirectScene": "S11:R06",
+    "summary": "击溃太白稽核官实体，送轩明子仇月岚入轮回并获零号密钥。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「幽冥界·信息化鄷都·幽冥死档封印室」 触发【来生桃花约】",
+        "tracker": {
+          "mapId": "S11:R06",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【来生桃花约】核心挑战",
+        "tracker": {
+          "mapId": "S11:R06",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 6600,
+      "money": 4400,
+      "starStone": 17,
+      "unlockXingXiu": null,
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M15",
+    "category": "MAIN",
+    "title": "群星归位·逆登通天阁",
+    "chapterUnlock": "M15",
+    "isMissable": false,
+    "fallbackRedirectScene": "S12:R05",
+    "summary": "乘星轨电梯直闯五层融合塔，战胜第一部经典三人镜像。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「逆行通天阁与试炼塔·五层·穹顶星梯」 触发【群星归位·逆登通天阁】",
+        "tracker": {
+          "mapId": "S12:R05",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【群星归位·逆登通天阁】核心挑战",
+        "tracker": {
+          "mapId": "S12:R05",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 7050,
+      "money": 4700,
+      "starStone": 18,
+      "unlockXingXiu": null,
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M16",
+    "category": "MAIN",
+    "title": "大闹瑶池",
+    "chapterUnlock": "M16",
+    "isMissable": false,
+    "fallbackRedirectScene": "S14:R03",
+    "summary": "突入瑶池禁殿解救九尾狐王胡翌晨，彻底击败西王母。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「瑶池禁殿与青鸾秘道·星辰牢笼禁殿」 触发【大闹瑶池】",
+        "tracker": {
+          "mapId": "S14:R03",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【大闹瑶池】核心挑战",
+        "tracker": {
+          "mapId": "S14:R03",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 7500,
+      "money": 5000,
+      "starStone": 19,
+      "unlockXingXiu": null,
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "M17",
+    "category": "MAIN",
+    "title": "天星岩辩道·星落凡尘",
+    "chapterUnlock": "M17",
+    "isMissable": false,
+    "fallbackRedirectScene": "S15:R04",
+    "summary": "二十八星宿同耀星空！决战仙帝、无极天书与隐藏归寂之源。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「天星岩·《天道之书》中枢·无极天书核心台」 触发【天星岩辩道·星落凡尘】",
+        "tracker": {
+          "mapId": "S15:R04",
+          "x": 8,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【天星岩辩道·星落凡尘】核心挑战",
+        "tracker": {
+          "mapId": "S15:R04",
+          "x": 10,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 7950,
+      "money": 5300,
+      "starStone": 20,
+      "unlockXingXiu": null,
+      "unlockHero": null,
+      "items": [
+        {
+          "itemId": "ITEM_TARO_MILKTEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ01",
+    "category": "SIDE",
+    "title": "暴雨涉水骑士",
+    "chapterUnlock": "M03",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "追查暴雨天飙车帮骑手免超时的神秘水影——箕水豹！",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「银杏路商业街与猫巷·银杏路主商业街」 调查【暴雨涉水骑士】",
+        "tracker": {
+          "mapId": "S01:R01",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【暴雨涉水骑士】并领取奖励",
+        "tracker": {
+          "mapId": "S01:R01",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 500,
+      "money": 400,
+      "starStone": 5,
+      "unlockXingXiu": "XX03",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ02",
+    "category": "SIDE",
+    "title": "夜市炭火之王",
+    "chapterUnlock": "M04",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "与藏在烧烤炉底的尾火虎比拼精准控火烤串。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「老城夜市与民俗古玩巷·城隍古井与后院烧烤炉」 调查【夜市炭火之王】",
+        "tracker": {
+          "mapId": "S03:R05",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【夜市炭火之王】并领取奖励",
+        "tracker": {
+          "mapId": "S03:R05",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 750,
+      "money": 600,
+      "starStone": 5,
+      "unlockXingXiu": "XX04",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ03",
+    "category": "SIDE",
+    "title": "校内外卖大盗",
+    "chapterUnlock": "M03",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "布下加倍香菜烤冷面陷阱活捉毕月乌。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「江海大学·校内银杏林荫道」 调查【校内外卖大盗】",
+        "tracker": {
+          "mapId": "S00:R03",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【校内外卖大盗】并领取奖励",
+        "tracker": {
+          "mapId": "S00:R03",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 1000,
+      "money": 800,
+      "starStone": 5,
+      "unlockXingXiu": "XX02",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ04",
+    "category": "SIDE",
+    "title": "V我50，东山再起",
+    "chapterUnlock": "M05",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "三连识破古玩巷盲盒奸商氐土貉的套路。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「老城夜市与民俗古玩巷·古玩盲盒巷」 调查【V我50，东山再起】",
+        "tracker": {
+          "mapId": "S03:R02",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【V我50，东山再起】并领取奖励",
+        "tracker": {
+          "mapId": "S03:R02",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 1250,
+      "money": 1000,
+      "starStone": 5,
+      "unlockXingXiu": "XX05",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ05",
+    "category": "SIDE",
+    "title": "密室灵魂六问",
+    "chapterUnlock": "M06",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "通关觜火猴的星辰密室灵魂六问。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「银杏路商业街与猫巷·旧街机厅与星辰密室」 调查【密室灵魂六问】",
+        "tracker": {
+          "mapId": "S01:R04",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【密室灵魂六问】并领取奖励",
+        "tracker": {
+          "mapId": "S01:R04",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 1500,
+      "money": 1200,
+      "starStone": 5,
+      "unlockXingXiu": "XX09",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ06",
+    "category": "SIDE",
+    "title": "铁血深蹲教练",
+    "chapterUnlock": "M07",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "单挑苦练出八块腹肌的奎木狼教练。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「银杏路商业街与猫巷·商业街健身房与信号塔」 调查【铁血深蹲教练】",
+        "tracker": {
+          "mapId": "S01:R05",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【铁血深蹲教练】并领取奖励",
+        "tracker": {
+          "mapId": "S01:R05",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 1750,
+      "money": 1400,
+      "starStone": 5,
+      "unlockXingXiu": "XX11",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ07",
+    "category": "SIDE",
+    "title": "华强北炼器宗师",
+    "chapterUnlock": "M06",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "帮吴前贵组装液冷星力主机，收服胃土雉。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「灵动软件园旧址·废弃网吧大厅」 调查【华强北炼器宗师】",
+        "tracker": {
+          "mapId": "S04:R02",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【华强北炼器宗师】并领取奖励",
+        "tracker": {
+          "mapId": "S04:R02",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 2000,
+      "money": 1600,
+      "starStone": 5,
+      "unlockXingXiu": "XX12",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ08",
+    "category": "SIDE",
+    "title": "旧衫映狐影",
+    "chapterUnlock": "M09",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "护送心月狐重走玄阴山收集月华残片。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「星辰界残墟·玄阴雪峰与狐祠·红衣旧亭与记忆廊」 调查【旧衫映狐影】",
+        "tracker": {
+          "mapId": "S10:R02",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【旧衫映狐影】并领取奖励",
+        "tracker": {
+          "mapId": "S10:R02",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 2250,
+      "money": 1800,
+      "starStone": 5,
+      "unlockXingXiu": "XX08",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ09",
+    "category": "SIDE",
+    "title": "枯木逢春之约",
+    "chapterUnlock": "M09",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "慕云峰以无咎剑意安抚并收服角木蛟。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「星辰界残墟·道德宗与绝情谷·道德宗演武场」 调查【枯木逢春之约】",
+        "tracker": {
+          "mapId": "S09:R02",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【枯木逢春之约】并领取奖励",
+        "tracker": {
+          "mapId": "S09:R02",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 2500,
+      "money": 2000,
+      "starStone": 5,
+      "unlockXingXiu": "XX13",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ10",
+    "category": "SIDE",
+    "title": "反内卷植树节",
+    "chapterUnlock": "M11",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "破坏归墟66层007催生阵解救柳土獐。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「归墟科技总部大厦·66层生态花园中庭」 调查【反内卷植树节】",
+        "tracker": {
+          "mapId": "S06:R03",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【反内卷植树节】并领取奖励",
+        "tracker": {
+          "mapId": "S06:R03",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 2750,
+      "money": 2200,
+      "starStone": 5,
+      "unlockXingXiu": "XX23",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ11",
+    "category": "SIDE",
+    "title": "粉碎打卡机！",
+    "chapterUnlock": "M11",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "帮42层暴走黄牛牛金牛粉碎打卡机。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「归墟科技总部大厦·42层KPI渡劫室」 调查【粉碎打卡机！】",
+        "tracker": {
+          "mapId": "S06:R02",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【粉碎打卡机！】并领取奖励",
+        "tracker": {
+          "mapId": "S06:R02",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 3000,
+      "money": 2400,
+      "starStone": 5,
+      "unlockXingXiu": "XX24",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ12",
+    "category": "SIDE",
+    "title": "生死簿SQL优化",
+    "chapterUnlock": "M14",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "帮强迫症书虫轸水蚓修复生死簿索引。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「幽冥界·信息化鄷都·轮回SQL档案库」 调查【生死簿SQL优化】",
+        "tracker": {
+          "mapId": "S11:R04",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【生死簿SQL优化】并领取奖励",
+        "tracker": {
+          "mapId": "S11:R04",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 3250,
+      "money": 2600,
+      "starStone": 5,
+      "unlockXingXiu": "XX27",
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ13",
+    "category": "SIDE",
+    "title": "一串迟来的糖葫芦",
+    "chapterUnlock": "M08",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "叶婉青个人羁绊支线：复刻无崖山老摊糖葫芦。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「江海大学·人文学院花园」 调查【一串迟来的糖葫芦】",
+        "tracker": {
+          "mapId": "S00:R04",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【一串迟来的糖葫芦】并领取奖励",
+        "tracker": {
+          "mapId": "S00:R04",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 3500,
+      "money": 2800,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ14",
+    "category": "SIDE",
+    "title": "星君的奶茶初体验",
+    "chapterUnlock": "M09",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "胡惜雨个人羁绊支线：逛商业街喝三分糖奶茶打爆音游。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「银杏路商业街与猫巷·银杏路主商业街」 调查【星君的奶茶初体验】",
+        "tracker": {
+          "mapId": "S01:R01",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【星君的奶茶初体验】并领取奖励",
+        "tracker": {
+          "mapId": "S01:R01",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 3750,
+      "money": 3000,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ15",
+    "category": "SIDE",
+    "title": "那款2012年的老游戏",
+    "chapterUnlock": "M10",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "陆知远个人羁绊支线：寻访老陆修复初代卡带。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「灵动软件园旧址·旧园大门与老陆装机铺」 调查【那款2012年的老游戏】",
+        "tracker": {
+          "mapId": "S04:R01",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【那款2012年的老游戏】并领取奖励",
+        "tracker": {
+          "mapId": "S04:R01",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 4000,
+      "money": 3200,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ16",
+    "category": "SIDE",
+    "title": "绝情奶茶的红线",
+    "chapterUnlock": "M08",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "慕云峰个人羁绊支线：教剑修用手机写现代情书。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「老城夜市与民俗古玩巷·老城夜市排档与奶茶店」 调查【绝情奶茶的红线】",
+        "tracker": {
+          "mapId": "S03:R01",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【绝情奶茶的红线】并领取奖励",
+        "tracker": {
+          "mapId": "S03:R01",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 4250,
+      "money": 3400,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ17",
+    "category": "SIDE",
+    "title": "1998的未寄家书",
+    "chapterUnlock": "M14",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "苏见微个人羁绊支线：将苏星澜家书交予苏父。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「老城夜市与民俗古玩巷·民俗奇谭编辑部与天台」 调查【1998的未寄家书】",
+        "tracker": {
+          "mapId": "S03:R03",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【1998的未寄家书】并领取奖励",
+        "tracker": {
+          "mapId": "S03:R03",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 4500,
+      "money": 3600,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ18",
+    "category": "SIDE",
+    "title": "双姝夜话·不醉不归",
+    "chapterUnlock": "M12",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "叶婉青与胡惜雨天台饮果酒谈心，大幅提升双姝同心度！",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「老城夜市与民俗古玩巷·民俗奇谭编辑部与天台」 调查【双姝夜话·不醉不归】",
+        "tracker": {
+          "mapId": "S03:R03",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【双姝夜话·不醉不归】并领取奖励",
+        "tracker": {
+          "mapId": "S03:R03",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 4750,
+      "money": 3800,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ19",
+    "category": "SIDE",
+    "title": "青龙孟章遗匣",
+    "chapterUnlock": "M09",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "重探道德宗密室收集青龙神君·改套装。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「星辰界残墟·道德宗与绝情谷·道德宗密室遗迹」 调查【青龙孟章遗匣】",
+        "tracker": {
+          "mapId": "S09:R03",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【青龙孟章遗匣】并领取奖励",
+        "tracker": {
+          "mapId": "S09:R03",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 5000,
+      "money": 4000,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ20",
+    "category": "SIDE",
+    "title": "白虎监兵之试",
+    "chapterUnlock": "M10",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "响应吕林陆小凤跨界来信收集白虎神君·改套装。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「星辰界残墟·道德宗与绝情谷·绝情谷外长道」 调查【白虎监兵之试】",
+        "tracker": {
+          "mapId": "S09:R04",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【白虎监兵之试】并领取奖励",
+        "tracker": {
+          "mapId": "S09:R04",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 5250,
+      "money": 4200,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ21",
+    "category": "SIDE",
+    "title": "玄武执明镇海",
+    "chapterUnlock": "M12",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "镇压东海灯塔玄冥海妖收集玄武神君·改套装。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「滨海古天文台与东海灯塔·东海灯塔与玄冥礁洞」 调查【玄武执明镇海】",
+        "tracker": {
+          "mapId": "S08:R03",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【玄武执明镇海】并领取奖励",
+        "tracker": {
+          "mapId": "S08:R03",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 5500,
+      "money": 4400,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ22",
+    "category": "SIDE",
+    "title": "朱雀陵光浴火",
+    "chapterUnlock": "M15",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "通天阁朱雀炎廊试炼重铸朱雀神君·改套装。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「逆行通天阁与试炼塔·二层·朱雀炎廊」 调查【朱雀陵光浴火】",
+        "tracker": {
+          "mapId": "S12:R02",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【朱雀陵光浴火】并领取奖励",
+        "tracker": {
+          "mapId": "S12:R02",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 5750,
+      "money": 4600,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ23",
+    "category": "SIDE",
+    "title": "徐教授的神秘算法",
+    "chapterUnlock": "M06",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "找回夹着1998年苏星澜满分试卷的《图论讲义》。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「江海大学·图书馆古籍室与顶楼」 调查【徐教授的神秘算法】",
+        "tracker": {
+          "mapId": "S00:R05",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【徐教授的神秘算法】并领取奖励",
+        "tracker": {
+          "mapId": "S00:R05",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 6000,
+      "money": 4800,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ24",
+    "category": "SIDE",
+    "title": "免贵姓陆名仁嘉",
+    "chapterUnlock": "M04",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "帮路人甲剧本杀店老板陆仁嘉抓回跑丢的NPC幽灵。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「老城夜市与民俗古玩巷·路人甲剧本杀店」 调查【免贵姓陆名仁嘉】",
+        "tracker": {
+          "mapId": "S03:R04",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【免贵姓陆名仁嘉】并领取奖励",
+        "tracker": {
+          "mapId": "S03:R04",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 6250,
+      "money": 5000,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ25",
+    "category": "SIDE",
+    "title": "猫巷的午夜会议",
+    "chapterUnlock": "M03",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "开星瞳偷听流浪猫用修仙黑话开会并击退鼠妖。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「银杏路商业街与猫巷·天桥下流浪猫巷」 调查【猫巷的午夜会议】",
+        "tracker": {
+          "mapId": "S01:R03",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【猫巷的午夜会议】并领取奖励",
+        "tracker": {
+          "mapId": "S01:R03",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 6500,
+      "money": 5200,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ26",
+    "category": "SIDE",
+    "title": "星念的成长日记",
+    "chapterUnlock": "M11",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "为小星狐星念收集5种现世奇物。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「老城夜市与民俗古玩巷·民俗奇谭编辑部与天台」 调查【星念的成长日记】",
+        "tracker": {
+          "mapId": "S03:R03",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【星念的成长日记】并领取奖励",
+        "tracker": {
+          "mapId": "S03:R03",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 6750,
+      "money": 5400,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ27",
+    "category": "SIDE",
+    "title": "青鸾的自由羽翼",
+    "chapterUnlock": "M16",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "瑶池外苑接应青鸾一族逃离西王母监视。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「南天门与瑶池外苑·蟠桃冷链大棚园」 调查【青鸾的自由羽翼】",
+        "tracker": {
+          "mapId": "S13:R02",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【青鸾的自由羽翼】并领取奖励",
+        "tracker": {
+          "mapId": "S13:R02",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 7000,
+      "money": 5600,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "SQ28",
+    "category": "SIDE",
+    "title": "无尽星宿试炼",
+    "chapterUnlock": "M16",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "28星宿全明星车轮战与开发者老陆彩蛋终局BOSS战！",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "前往 「逆行通天阁与试炼塔·顶层隐秘·无尽星宿试炼塔」 调查【无尽星宿试炼】",
+        "tracker": {
+          "mapId": "S12:R06",
+          "x": 10,
+          "y": 8
+        }
+      },
+      {
+        "stageId": 2,
+        "objective": "完成【无尽星宿试炼】并领取奖励",
+        "tracker": {
+          "mapId": "S12:R06",
+          "x": 12,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 7250,
+      "money": 5800,
+      "starStone": 5,
+      "unlockXingXiu": null,
+      "items": [
+        {
+          "itemId": "ITEM_STAR_PILL_1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "DQ01",
+    "category": "DAILY",
+    "title": "绝情奶茶试喝配料",
+    "chapterUnlock": "M04",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "为王若离收集现世草木材料换取星石与奶茶。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "为王若离收集现世草木材料换取星石与奶茶。",
+        "tracker": {
+          "mapId": "S03:R01",
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 400,
+      "money": 350,
+      "starStone": 4,
+      "items": [
+        {
+          "itemId": "ITEM_HERB_TEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "DQ02",
+    "category": "DAILY",
+    "title": "地铁夜班清障",
+    "chapterUnlock": "M02",
+    "isMissable": false,
+    "fallbackRedirectScene": "S02:R01",
+    "summary": "帮危月燕清理地铁七号线星隙游荡怪。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "帮危月燕清理地铁七号线星隙游荡怪。",
+        "tracker": {
+          "mapId": "S02:R01",
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 400,
+      "money": 350,
+      "starStone": 4,
+      "items": [
+        {
+          "itemId": "ITEM_HERB_TEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "DQ03",
+    "category": "DAILY",
+    "title": "星宿投喂快递单",
+    "chapterUnlock": "M04",
+    "isMissable": false,
+    "fallbackRedirectScene": "S03:R01",
+    "summary": "给已收服星宿投喂现代零食补满活跃度。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "给已收服星宿投喂现代零食补满活跃度。",
+        "tracker": {
+          "mapId": "S03:R01",
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 400,
+      "money": 350,
+      "starStone": 4,
+      "items": [
+        {
+          "itemId": "ITEM_HERB_TEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "DQ04",
+    "category": "DAILY",
+    "title": "机房挖矿反制",
+    "chapterUnlock": "M10",
+    "isMissable": false,
+    "fallbackRedirectScene": "S05:R01",
+    "summary": "协助虚日鼠击退高悬赏归墟数据卫兵。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "协助虚日鼠击退高悬赏归墟数据卫兵。",
+        "tracker": {
+          "mapId": "S05:R01",
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 400,
+      "money": 350,
+      "starStone": 4,
+      "items": [
+        {
+          "itemId": "ITEM_HERB_TEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "DQ05",
+    "category": "DAILY",
+    "title": "鄷都错单纠偏",
+    "chapterUnlock": "M13",
+    "isMissable": false,
+    "fallbackRedirectScene": "S11:R01",
+    "summary": "清理幽冥乱流怪获取顶级幽冥素材。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "清理幽冥乱流怪获取顶级幽冥素材。",
+        "tracker": {
+          "mapId": "S11:R01",
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 400,
+      "money": 350,
+      "starStone": 4,
+      "items": [
+        {
+          "itemId": "ITEM_HERB_TEA",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "DQ06",
+    "category": "DAILY",
+    "title": "星隙寻宝雷达",
+    "chapterUnlock": "M01",
+    "isMissable": false,
+    "fallbackRedirectScene": "S00:R03",
+    "summary": "根据兔大姐群聊线索开启星瞳寻找隐藏宝箱。",
+    "stages": [
+      {
+        "stageId": 1,
+        "objective": "根据兔大姐群聊线索开启星瞳寻找隐藏宝箱。",
+        "tracker": {
+          "mapId": "S00:R03",
+          "x": 8,
+          "y": 8
+        }
+      }
+    ],
+    "rewards": {
+      "exp": 400,
+      "money": 350,
+      "starStone": 4,
+      "items": [
+        {
+          "itemId": "ITEM_HERB_TEA",
+          "qty": 1
+        }
+      ]
+    }
+  }
+]

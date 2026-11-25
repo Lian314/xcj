@@ -1,0 +1,47 @@
+{
+    "legacySprId": 159,
+    "actionCount": 2,
+    "frameCount": 3,
+    "frames": [
+        {
+            "frameIndex": 0,
+            "width": 142,
+            "height": 136,
+            "anchorX": 66,
+            "anchorY": 134,
+            "fileName": "spr_159_f0.png"
+        },
+        {
+            "frameIndex": 1,
+            "width": 142,
+            "height": 136,
+            "anchorX": 66,
+            "anchorY": 138,
+            "fileName": "spr_159_f1.png"
+        }
+    ],
+    "actions": [
+        [
+            2,
+            0,
+            2,
+            1
+        ],
+        [
+            1,
+            0,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2
+        ]
+    ],
+    "viewRect": [
+        0,
+        0,
+        0,
+        0
+    ]
+}

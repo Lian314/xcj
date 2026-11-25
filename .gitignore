@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+build/
+**/build/
+.idea/
+**/.idea/
+*.iml
+local.properties
+**/local.properties
+*.apk
+*.ipa
+*.xcarchive/

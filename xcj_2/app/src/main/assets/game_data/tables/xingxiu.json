@@ -1,0 +1,830 @@
+[
+  {
+    "id": "XX00",
+    "index": 0,
+    "name": "房日兔",
+    "palace": "EAST_QINGLONG",
+    "legacySpriteId": "spr_157",
+    "modernPortrait": "legacy_ported/sprites/spr_157_f0.png",
+    "modernTitle": "售货机闯入者 / 群主兔大姐",
+    "apCostPerBattle": 2,
+    "activeSkillId": "SK_XX_00",
+    "mantraIds": [
+      "BF39",
+      "BF46",
+      "BF41",
+      "BF43"
+    ],
+    "favoriteSnacks": [
+      "ITEM_CARROT_DRINK",
+      "ITEM_TARO_MILKTEA"
+    ],
+    "snackQuips": {
+      "ITEM_CARROT_DRINK": "算你小子有良心！比星宿宫工作餐强一百倍！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M00"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX03",
+    "index": 3,
+    "name": "箕水豹",
+    "palace": "EAST_QINGLONG",
+    "legacySpriteId": "spr_160",
+    "modernPortrait": "legacy_ported/sprites/spr_160_f0.png",
+    "modernTitle": "暴雨涉水极速外送员",
+    "apCostPerBattle": 18,
+    "activeSkillId": "SK_XX_03",
+    "mantraIds": [
+      "BF12",
+      "BF61",
+      "BF14",
+      "BF54"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ICED_AMERICANO",
+      "ITEM_COLA"
+    ],
+    "snackQuips": {
+      "ITEM_ICED_AMERICANO": "现世电动车居然限速25？本座跑着送比它快多了！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ01"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ01 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX04",
+    "index": 4,
+    "name": "尾火虎",
+    "palace": "EAST_QINGLONG",
+    "legacySpriteId": "spr_161",
+    "modernPortrait": "legacy_ported/sprites/spr_161_f0.png",
+    "modernTitle": "老城烧烤摊炭火总顾问",
+    "apCostPerBattle": 22,
+    "activeSkillId": "SK_XX_04",
+    "mantraIds": [
+      "BF15",
+      "BF56",
+      "BF17",
+      "BF67"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ROAST_PORK"
+    ],
+    "snackQuips": {
+      "ITEM_ROAST_PORK": "滋滋冒油的烤五花加孜然……天庭蟠桃是什么垃圾？"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ02"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ02 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX05",
+    "index": 5,
+    "name": "氐土貉",
+    "palace": "EAST_QINGLONG",
+    "legacySpriteId": "spr_162",
+    "modernPortrait": "legacy_ported/sprites/spr_162_f0.png",
+    "modernTitle": "夜市盲盒大亨 / V我50始祖",
+    "apCostPerBattle": 25,
+    "activeSkillId": "SK_XX_05",
+    "mantraIds": [
+      "BF18",
+      "BF69",
+      "BF20",
+      "BF57"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ROAST_PORK",
+      "ITEM_TARO_MILKTEA"
+    ],
+    "snackQuips": {
+      "ITEM_ROAST_PORK": "V我50助我东山再起！下次给你打九九折！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ04"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ04 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX08",
+    "index": 8,
+    "name": "心月狐",
+    "palace": "EAST_QINGLONG",
+    "legacySpriteId": "spr_165",
+    "modernPortrait": "legacy_ported/sprites/spr_165_f0.png",
+    "modernTitle": "汉服体验馆神秘女店主",
+    "apCostPerBattle": 35,
+    "activeSkillId": "SK_XX_08",
+    "mantraIds": [
+      "BF80",
+      "BF47",
+      "BF82",
+      "BF45"
+    ],
+    "favoriteSnacks": [
+      "ITEM_TARO_MILKTEA",
+      "ITEM_HERB_TEA"
+    ],
+    "snackQuips": {
+      "ITEM_TARO_MILKTEA": "月色与茶香皆如旧年，多谢你还记得。"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ08"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ08 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX10",
+    "index": 10,
+    "name": "亢金龙",
+    "palace": "EAST_QINGLONG",
+    "legacySpriteId": "spr_167",
+    "modernPortrait": "legacy_ported/sprites/spr_167_f0.png",
+    "modernTitle": "要求缴五险一金的时空大忙龙",
+    "apCostPerBattle": 45,
+    "activeSkillId": "SK_XX_10",
+    "mantraIds": [
+      "BF27",
+      "BF32",
+      "BF48",
+      "BF68"
+    ],
+    "favoriteSnacks": [
+      "ITEM_HERB_TEA",
+      "ITEM_ICED_AMERICANO"
+    ],
+    "snackQuips": {
+      "ITEM_HERB_TEA": "帮你们开时空门可以，记得按劳动法给本龙算三倍加班费！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M09"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX13",
+    "index": 13,
+    "name": "角木蛟",
+    "palace": "EAST_QINGLONG",
+    "legacySpriteId": "spr_170",
+    "modernPortrait": "legacy_ported/sprites/spr_170_f0.png",
+    "modernTitle": "植物园古树守护灵",
+    "apCostPerBattle": 50,
+    "activeSkillId": "SK_XX_13",
+    "mantraIds": [
+      "BF09",
+      "BF11",
+      "BF66",
+      "BF55"
+    ],
+    "favoriteSnacks": [
+      "ITEM_HERB_TEA",
+      "ITEM_TANGHULU_BOX"
+    ],
+    "snackQuips": {
+      "ITEM_HERB_TEA": "能再随慕云峰并肩作战，旧怨早已随风散去。"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ09"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ09 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX01",
+    "index": 1,
+    "name": "娄金狗",
+    "palace": "WEST_BAIHU",
+    "legacySpriteId": "spr_158",
+    "modernPortrait": "legacy_ported/sprites/spr_158_f0.png",
+    "modernTitle": "银杏路便利店暖气大金毛",
+    "apCostPerBattle": 10,
+    "activeSkillId": "SK_XX_01",
+    "mantraIds": [
+      "BF06",
+      "BF64",
+      "BF08",
+      "BF53"
+    ],
+    "favoriteSnacks": [
+      "ITEM_GRILLED_NOODLE",
+      "ITEM_ROAST_PORK"
+    ],
+    "snackQuips": {
+      "ITEM_GRILLED_NOODLE": "汪！烤冷面比劣质不锈钢好吃多了！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M01"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX02",
+    "index": 2,
+    "name": "毕月乌",
+    "palace": "WEST_BAIHU",
+    "legacySpriteId": "spr_159",
+    "modernPortrait": "legacy_ported/sprites/spr_159_f0.png",
+    "modernTitle": "校园外卖大盗 & 抓娃娃克星",
+    "apCostPerBattle": 14,
+    "activeSkillId": "SK_XX_02",
+    "mantraIds": [
+      "BF33",
+      "BF44",
+      "BF29",
+      "BF60"
+    ],
+    "favoriteSnacks": [
+      "ITEM_GRILLED_NOODLE"
+    ],
+    "snackQuips": {
+      "ITEM_GRILLED_NOODLE": "加倍香菜烤冷面！下次我不偷拿你们宿舍外卖了！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ03"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ03 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX06",
+    "index": 6,
+    "name": "参水猿",
+    "palace": "WEST_BAIHU",
+    "legacySpriteId": "spr_163",
+    "modernPortrait": "legacy_ported/sprites/spr_163_f0.png",
+    "modernTitle": "公园象棋大爷 / C++考古员",
+    "apCostPerBattle": 30,
+    "activeSkillId": "SK_XX_06",
+    "mantraIds": [
+      "BF24",
+      "BF38",
+      "BF51",
+      "BF76"
+    ],
+    "favoriteSnacks": [
+      "ITEM_HERB_TEA",
+      "ITEM_ICED_AMERICANO"
+    ],
+    "snackQuips": {
+      "ITEM_HERB_TEA": "老夫研究明白那段祖传注释了：确实不能动！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M05"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX07",
+    "index": 7,
+    "name": "昴日鸡",
+    "palace": "WEST_BAIHU",
+    "legacySpriteId": "spr_164",
+    "modernPortrait": "legacy_ported/sprites/spr_164_f0.png",
+    "modernTitle": "暴怒纠错读音早八闹钟",
+    "apCostPerBattle": 30,
+    "activeSkillId": "SK_XX_07",
+    "mantraIds": [
+      "BF77",
+      "BF42",
+      "BF79",
+      "BF59"
+    ],
+    "favoriteSnacks": [
+      "ITEM_TANGHULU_BOX",
+      "ITEM_CARROT_DRINK"
+    ],
+    "snackQuips": {
+      "ITEM_TANGHULU_BOX": "念 mǎo（三声）！不错，你小子语文没挂科！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M07"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX09",
+    "index": 9,
+    "name": "觜火猴",
+    "palace": "WEST_BAIHU",
+    "legacySpriteId": "spr_166",
+    "modernPortrait": "legacy_ported/sprites/spr_166_f0.png",
+    "modernTitle": "密室逃脱老板 / 灵魂拷问官",
+    "apCostPerBattle": 40,
+    "activeSkillId": "SK_XX_09",
+    "mantraIds": [
+      "BF30",
+      "BF23",
+      "BF52",
+      "BF63"
+    ],
+    "favoriteSnacks": [
+      "ITEM_COLA",
+      "ITEM_TANGHULU_BOX"
+    ],
+    "snackQuips": {
+      "ITEM_COLA": "行吧，这次六道题你答得比上一部机灵多了！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ05"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ05 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX11",
+    "index": 11,
+    "name": "奎木狼",
+    "palace": "WEST_BAIHU",
+    "legacySpriteId": "spr_168",
+    "modernPortrait": "legacy_ported/sprites/spr_168_f0.png",
+    "modernTitle": "健身房八块腹肌深蹲教练",
+    "apCostPerBattle": 45,
+    "activeSkillId": "SK_XX_11",
+    "mantraIds": [
+      "BF21",
+      "BF26",
+      "BF49",
+      "BF65"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ROAST_PORK",
+      "ITEM_CARROT_DRINK"
+    ],
+    "snackQuips": {
+      "ITEM_ROAST_PORK": "蛋白质到位！吃完再加练三组深蹲！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ06"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ06 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX12",
+    "index": 12,
+    "name": "胃土雉",
+    "palace": "WEST_BAIHU",
+    "legacySpriteId": "spr_169",
+    "modernPortrait": "legacy_ported/sprites/spr_169_f0.png",
+    "modernTitle": "华强北液冷装机兼炼器宗师",
+    "apCostPerBattle": 48,
+    "activeSkillId": "SK_XX_12",
+    "mantraIds": [
+      "BF36",
+      "BF35",
+      "BF50",
+      "BF62"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ICED_AMERICANO",
+      "ITEM_COLA"
+    ],
+    "snackQuips": {
+      "ITEM_ICED_AMERICANO": "液冷超频法器已就位，放心，绝不除零崩溃！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ07"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ07 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX15",
+    "index": 15,
+    "name": "井木犴",
+    "palace": "SOUTH_ZHUQUE",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx15.jpg",
+    "modernTitle": "地铁安检执纪官",
+    "apCostPerBattle": 16,
+    "activeSkillId": "SK_XX_15",
+    "mantraIds": [
+      "BF85",
+      "BF10",
+      "BF96",
+      "BF48"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ICED_AMERICANO"
+    ],
+    "snackQuips": {
+      "ITEM_ICED_AMERICANO": "摘掉归墟电子项圈后浑身舒坦！插队者依旧严惩！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M02"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX17",
+    "index": 17,
+    "name": "翼火蛇",
+    "palace": "SOUTH_ZHUQUE",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx17.jpg",
+    "modernTitle": "红发机车飙车大姐头",
+    "apCostPerBattle": 28,
+    "activeSkillId": "SK_XX_17",
+    "mantraIds": [
+      "BF16",
+      "BF86",
+      "BF88",
+      "BF59"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ROAST_PORK",
+      "ITEM_COLA"
+    ],
+    "snackQuips": {
+      "ITEM_ROAST_PORK": "归墟那群画大饼的老板，早该烧光他们的PPT！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M05"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX19",
+    "index": 19,
+    "name": "星日马",
+    "palace": "SOUTH_ZHUQUE",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx19.jpg",
+    "modernTitle": "江海马拉松幽灵先锋将",
+    "apCostPerBattle": 42,
+    "activeSkillId": "SK_XX_19",
+    "mantraIds": [
+      "BF78",
+      "BF97",
+      "BF85",
+      "BF_FIRST_STRIKE"
+    ],
+    "favoriteSnacks": [
+      "ITEM_CARROT_DRINK"
+    ],
+    "snackQuips": {
+      "ITEM_CARROT_DRINK": "星君所指，铁蹄必至！这胡萝卜饮品味道尚可。"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M08"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX20",
+    "index": 20,
+    "name": "张月鹿",
+    "palace": "SOUTH_ZHUQUE",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx20.jpg",
+    "modernTitle": "天文台Lo-Fi白鹿医者",
+    "apCostPerBattle": 42,
+    "activeSkillId": "SK_XX_20",
+    "mantraIds": [
+      "BF89",
+      "BF46",
+      "BF84",
+      "BF26"
+    ],
+    "favoriteSnacks": [
+      "ITEM_TARO_MILKTEA",
+      "ITEM_HERB_TEA"
+    ],
+    "snackQuips": {
+      "ITEM_TARO_MILKTEA": "配着白噪音喝三分糖芋泥波波，太治愈了。"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M08"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX23",
+    "index": 23,
+    "name": "柳土獐",
+    "palace": "SOUTH_ZHUQUE",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx23.jpg",
+    "modernTitle": "拒绝007加班的园丁神兽",
+    "apCostPerBattle": 36,
+    "activeSkillId": "SK_XX_23",
+    "mantraIds": [
+      "BF19",
+      "BF91",
+      "BF96",
+      "BF64"
+    ],
+    "favoriteSnacks": [
+      "ITEM_HERB_TEA"
+    ],
+    "snackQuips": {
+      "ITEM_HERB_TEA": "终于双休了！这辈子再也不帮归墟催生绿植！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ10"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ10 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX25",
+    "index": 25,
+    "name": "鬼金羊",
+    "palace": "SOUTH_ZHUQUE",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx25.jpg",
+    "modernTitle": "镜廊哥特风守灵小绵羊",
+    "apCostPerBattle": 48,
+    "activeSkillId": "SK_XX_25",
+    "mantraIds": [
+      "BF81",
+      "BF60",
+      "BF92",
+      "BF82"
+    ],
+    "favoriteSnacks": [
+      "ITEM_TANGHULU_BOX"
+    ],
+    "snackQuips": {
+      "ITEM_TANGHULU_BOX": "逝者的声音并不吓人，他们只是想被好好告别。"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M12"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX27",
+    "index": 27,
+    "name": "轸水蚓",
+    "palace": "SOUTH_ZHUQUE",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx27.jpg",
+    "modernTitle": "把生死簿写成SQL的书虫",
+    "apCostPerBattle": 55,
+    "activeSkillId": "SK_XX_27",
+    "mantraIds": [
+      "BF13",
+      "BF93",
+      "BF95",
+      "BF105"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ICED_AMERICANO"
+    ],
+    "snackQuips": {
+      "ITEM_ICED_AMERICANO": "索引已建好，查询耗时从三百年降至0.4毫秒！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ12"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ12 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX14",
+    "index": 14,
+    "name": "危月燕",
+    "palace": "NORTH_XUANWU",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx14.jpg",
+    "modernTitle": "午夜无人机风衣女侠",
+    "apCostPerBattle": 15,
+    "activeSkillId": "SK_XX_14",
+    "mantraIds": [
+      "BF87",
+      "BF22",
+      "BF30",
+      "BF91"
+    ],
+    "favoriteSnacks": [
+      "ITEM_COLA"
+    ],
+    "snackQuips": {
+      "ITEM_COLA": "摩天楼顶的风比天庭云海自由一万倍！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M02"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX16",
+    "index": 16,
+    "name": "室火猪",
+    "palace": "NORTH_XUANWU",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx16.jpg",
+    "modernTitle": "老城夜市吃播大胃王",
+    "apCostPerBattle": 24,
+    "activeSkillId": "SK_XX_16",
+    "mantraIds": [
+      "BF42",
+      "BF90",
+      "BF16",
+      "BF02"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ROAST_PORK",
+      "ITEM_GRILLED_NOODLE"
+    ],
+    "snackQuips": {
+      "ITEM_ROAST_PORK": "王若离姑娘烤的五花肉乃三界第一至宝！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M04"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX18",
+    "index": 18,
+    "name": "斗木獬",
+    "palace": "NORTH_XUANWU",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx18.jpg",
+    "modernTitle": "前天庭法务总监 / 劳动法普法员",
+    "apCostPerBattle": 32,
+    "activeSkillId": "SK_XX_18",
+    "mantraIds": [
+      "BF94",
+      "BF91",
+      "BF72",
+      "BF66"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ICED_AMERICANO",
+      "ITEM_HERB_TEA"
+    ],
+    "snackQuips": {
+      "ITEM_ICED_AMERICANO": "西王母走账违规，本座已准备好全套仲裁证据！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M06"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX21",
+    "index": 21,
+    "name": "虚日鼠",
+    "palace": "NORTH_XUANWU",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx21.jpg",
+    "modernTitle": "云海机房VR赛博黑客鼠",
+    "apCostPerBattle": 36,
+    "activeSkillId": "SK_XX_21",
+    "mantraIds": [
+      "BF34",
+      "BF98",
+      "BF99",
+      "BF100"
+    ],
+    "favoriteSnacks": [
+      "ITEM_COLA"
+    ],
+    "snackQuips": {
+      "ITEM_COLA": "冰阔落配光纤辣条，干翻天庭防火墙！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M10"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX22",
+    "index": 22,
+    "name": "壁水貐",
+    "palace": "NORTH_XUANWU",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx22.jpg",
+    "modernTitle": "数据中心社恐大盾哥",
+    "apCostPerBattle": 40,
+    "activeSkillId": "SK_XX_22",
+    "mantraIds": [
+      "BF73",
+      "BF74",
+      "BF102",
+      "BF101"
+    ],
+    "favoriteSnacks": [
+      "ITEM_TARO_MILKTEA"
+    ],
+    "snackQuips": {
+      "ITEM_TARO_MILKTEA": "……谢、谢谢投喂，我会拼命替大家挡住伤害的！"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M10"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  },
+  {
+    "id": "XX24",
+    "index": 24,
+    "name": "牛金牛",
+    "palace": "NORTH_XUANWU",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx24.jpg",
+    "modernTitle": "粉碎打卡机的996觉醒黄牛",
+    "apCostPerBattle": 44,
+    "activeSkillId": "SK_XX_24",
+    "mantraIds": [
+      "BF02",
+      "BF_SURE_HIT",
+      "BF64",
+      "BF104"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ROAST_PORK"
+    ],
+    "snackQuips": {
+      "ITEM_ROAST_PORK": "打工人站起来！谁再画大饼我一斧劈了他！"
+    },
+    "acquireSource": {
+      "type": "SIDE_QUEST",
+      "questId": "SQ11"
+    },
+    "fallbackHint": "零永久错过：通过支线 SQ11 或星宿互助群追踪补收",
+    "isMissable": false
+  },
+  {
+    "id": "XX26",
+    "index": 26,
+    "name": "女土蝠",
+    "palace": "NORTH_XUANWU",
+    "legacySpriteId": null,
+    "modernPortrait": "art_generated/xx_xx26.jpg",
+    "modernTitle": "鄷都夜班摸鱼检票员",
+    "apCostPerBattle": 50,
+    "activeSkillId": "SK_XX_26",
+    "mantraIds": [
+      "BF59",
+      "BF60",
+      "BF87",
+      "BF103"
+    ],
+    "favoriteSnacks": [
+      "ITEM_ICED_AMERICANO"
+    ],
+    "snackQuips": {
+      "ITEM_ICED_AMERICANO": "准点下班才是大道至简，这杯美式我收下了。"
+    },
+    "acquireSource": {
+      "type": "MAIN_QUEST",
+      "questId": "M13"
+    },
+    "fallbackHint": "主线必得",
+    "isMissable": false
+  }
+]

@@ -1,0 +1,1664 @@
+[
+  {
+    "scriptId": "SQ13_WANQING_TANGHULU",
+    "chapter": "SQ13",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ13_WANQING",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_02_warm"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "羁绊支线 SQ13 · 一串迟来的糖葫芦",
+        "bannerSubtitle": "把无崖山的老味道，复刻在江海的夕阳下"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "黄昏时分，江海大学人文学院花园镀上一层温柔暖金。叶婉青正站在长椅旁，盯着手里一小袋新鲜山楂微微出神。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "天涯，你来了。彻底觉醒前世记忆之后，我老是想起无崖观门口那位卖糖葫芦的老爷爷——可惜现世街边的糖衣总觉得太甜腻，少了一点山风的味道。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "包在我身上！我早就向王师姐借了铜锅和现世冰糖、外加一点点桂花干，今天咱们就在花园凉亭亲手熬一锅「无崖山限定复刻版」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哦？堂堂早八剑仙还会熬糖浆？别一会儿把锅烧穿了触发消防喷淋啊！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "二十分钟后，两人手忙脚乱地串好山楂、蘸满琥珀色脆糖浆。虽然有两颗糖壳挂歪得像抽象雕塑，但山楂酸甜混着桂花香弥漫开来。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "咔嚓——唔！就是这个脆度！！酸酸甜甜的，一点都不腻……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "方天涯，其实前阵子刚想起灭门那段记忆时，我夜里偷偷难过过很久。可咬下这口糖葫芦突然觉得——师父和师兄一定不想看我困在过去里哭。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "青儿，过去的痛咱们记在心里，未来的甜咱们一串一串补回来。你不是任何人的影子，你是执扇破局的叶婉青。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "……讨厌，突然讲这么肉麻的话。诺，这把结合了无崖青鸾灵纹与现世工艺的新扇「青鸾落霞扇」图纸我画好了，以后并肩作战，我可不会再输给任何人！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "夕阳把两人的影子拉得很长。叶婉青将最好看的那串糖葫芦塞进方天涯手里，笑得比晚霞更明媚。"
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "wanqing",
+        "delta": 15
+      },
+      {
+        "op": "ADD_STAT",
+        "key": "dual_harmony",
+        "delta": 5
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1500,
+        "starStone": 8,
+        "itemId": "ITEM_TANGHULU_BOX",
+        "qty": 3
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq13_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ13",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ14_XIYU_MILKTEA",
+    "chapter": "SQ14",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ14_XIYU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_night_market"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "羁绊支线 SQ14 · 星君的奶茶初体验",
+        "bannerSubtitle": "九霄凤鸣琴手速，血洗街机厅音游榜"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "银杏路商业街灯火璀璨。换上一身素雅连衣裙的胡惜雨正好奇地端详着手里那杯插着粗吸管的芋泥波波奶茶。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "天哥，这杯「三分糖少冰」之中圆润软糯的黑珠究竟是何种灵丹？入口竟如此甘甜爽滑！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈那叫黑糖珍珠，不是灵丹！走，既然都逛商业街了，带你去体验现世两大终极秘境——抓娃娃机和街机厅音游！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "十分钟后，抓娃娃机前围满了目瞪口呆的路人——胡惜雨凭借精准的星轨弹道计算，连续投币五次夹出五只毛茸茸的小狐狸玩偶。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "这铁爪的摆动轨迹颇有几分星象规律，倒也不难。这只最胖的送给青儿，这只银白的留给小星念。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "随后两人步入音游区。看着屏幕上密密麻麻倾泻而下的最高难度音符瀑布，胡惜雨轻挽衣袖，十指如弹凤鸣古琴般化出残影！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "三分钟后，全店屏幕爆出金色特效：【ALL PERFECT · 新纪录 1,000,000 分！】周围高中生集体下巴掉地：「姐姐您是国家队隐藏职业选手吗？！」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "呵呵……比在星宿宫独自抚琴三千年热闹多了。天哥，谢谢你带我真正看一眼这方充满烟火气的人间。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "这还只是第一站呢！以后海边烟花、跨年夜市、大学校园，我一点点全都带你逛遍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嗯。这份「凤鸣九霄·改」的琴弦共鸣已彻底圆融——无论星海多辽阔，惜雨的琴音永远为你而鸣。"
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "xiyu",
+        "delta": 15
+      },
+      {
+        "op": "ADD_STAT",
+        "key": "dual_harmony",
+        "delta": 5
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1500,
+        "starStone": 8,
+        "itemId": "ITEM_TARO_MILKTEA",
+        "qty": 3
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq14_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ14",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ15_LU_2012_GAME",
+    "chapter": "SQ15",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ15_LAOLU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_02_warm"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "羁绊支线 SQ15 · 那款2012年的老游戏",
+        "bannerSubtitle": "跨越十余年的两界共振代码"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "灵动软件园旧大门旁的二手装机铺里，一位留着山羊胡、穿着发黄文化衫的大叔正拿着放大镜焊一块2012年的手机测试主板。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "二叔！！不对，老陆叔！我把天涯从二手市场淘来的初代《星辰劫》测试卡带带来啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "老陆",
+        "portrait": "npc_laolu",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哟，阿远！还有这位就是天天在梦里把《星辰劫》当纪录片演的方同学吧？来，喝口枸杞茶。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "老陆前辈，您当年真是苏星澜前辈的大学死党？那款老游戏真是靠梦境信号写出来的？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "老陆",
+        "portrait": "npc_laolu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "哈哈，1998年星澜失踪后，我夜夜梦到漫天星辰和二十八道篆文算法。我一介码农不懂修仙，只好一边掉头发一边用J2ME把它写成单机RPG，想着万一哪天有人通关了，就能替我给星澜递个信。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "二叔……您当年写的那些防除零补丁和星宿数据结构，虽然藏着好几个让人笑死的小Bug，却阴差阳错成了连通两界的共振天线！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "老陆",
+        "portrait": "npc_laolu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "臭小子还敢吐槽你叔的代码有Bug！来来来，卡带里的隐藏彩蛋扇区我修好了——里面封存着星澜留下的「零号天机盘」硬件架构图，顺便还附赠一张通天阁顶层彩蛋试炼门票！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "谢啦二叔！！天涯，等这场仗打完，咱们也把这段经历写成一部零Bug、28宿全齐、还不用花钱等锻造倒计时的新《星辰劫Ⅱ》！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "一言为定！顺便把你画得帅一点，免得你天天吐槽自己像工具人！"
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "lu",
+        "delta": 20
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "team",
+        "delta": 10
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1800,
+        "starStone": 8,
+        "itemId": "ITEM_ICED_AMERICANO",
+        "qty": 3
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq15_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ15",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ16_MU_LOVE_LETTER",
+    "chapter": "SQ16",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ16_MUYUNFENG",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_night_market"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "羁绊支线 SQ16 · 绝情奶茶的红线",
+        "bannerSubtitle": "古风钢铁直男的现代情书大作战"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "老城夜市拐角阴影里，向来泰山崩于前而色不变的道德宗前首徒慕云峰正紧皱眉头，两根手指战战兢兢戳着智能手机屏幕。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "慕兄？你躲在电线杆后面干嘛呢，手里还捧着一束桂花？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "咳！方兄小声些！切莫让若离听见……下月初七乃若离生辰，慕某想学现世礼节，亲手在手机上订一枚蛋糕并写一封书信赠予她。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "奈何这语音输入总将「此生不负卿」错识为「吃生不付钱」，若离见了怕是要拿奶茶摇雪克杯砸我……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈「吃生不付钱」笑死我了！！别慌慕兄，今天兄弟手把手教你现代浪漫三件套：九宫格手写情书、外卖定时备注、加夜市天台看烟花！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "半小时后，在方天涯与叶婉青的远程军师指导下，慕云峰终于工工整整写下一段真挚滚烫的话，并成功完成了人生第一笔零错字手机下单。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "傍晚，绝情奶茶铺打烊时，王若离打开蛋糕盒，看着那张歪歪扭扭却字字赤诚的卡片，眼角微微泛红，嘴上却依旧飒爽嘴硬。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "王若离",
+        "portrait": "npc_wangruoli",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "……「昔年绝情谷外风雪重，今朝夜市灯火暖，愿与若离共煮一世茶」。哼，算你这根木头剑修开窍了。蛋糕不错，回头方天涯他们来喝奶茶一律免单！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "多谢方兄相助！心结既开，吾之太素剑意已达「太素无双」之境！此后无论面对何等强敌，慕某定为诸位挡下万钧雷霆！"
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "muyunfeng",
+        "delta": 20
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "team",
+        "delta": 10
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1800,
+        "starStone": 8,
+        "itemId": "ITEM_HERB_TEA",
+        "qty": 3
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq16_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ16",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ17_SU_1998_LETTER",
+    "chapter": "SQ17",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ17_SU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_03_remembrance"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "羁绊支线 SQ17 · 1998的未寄家书",
+        "bannerSubtitle": "跨越二十余载的迟到回音"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "1998纸质档案室的木桌前，苏见微小心翼翼拂去一个泛黄牛皮纸信封上的尘埃。里面夹着一张老式大学照片和一封字迹温润的钢笔信。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "天涯，陪我坐一会儿吧。从鄷都回来后，我在大伯旧档案夹层里找到了这封1998年他失踪前夜写给我爸的信，当时还没来得及贴邮票。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "上面写了什么？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "他说他发现了一道能通往星海的异常坐标，担心一去难返，特意叮嘱我爸照顾好家里，还夸刚满三岁的我「小微这丫头眼神机灵，将来一定是个不怕权贵的好姑娘」。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "以前我一直以为大伯是不负责任地抛下家人消失了，所以我拼命读审计、拼命查归墟，连休假都不敢，好像慢一步就会辜负他。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "现在终于知道啦——他一直在另一个世界当大英雄，还给你留了一位超厉害的堂妹胡惜雨！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "是啊……昨晚我把这封信扫描打印出来，连同惜雨写给二叔的问候信一起寄回老宅了。我爸给我打了两个小时电话，哭得像个小孩，说二十多年心里那块石头终于落了地。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "谢谢你一直陪在我身边，方天涯。现在我不再是为了查案而挥刃——我是为了守护我们这群不肯向996和天道低头的新家人。双刃「星澜司南」，彻底解封！"
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "su",
+        "delta": 20
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "team",
+        "delta": 10
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 2000,
+        "starStone": 8,
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq17_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ17",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ18_DUAL_ROOFTOP",
+    "chapter": "SQ18",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ18_DUAL_ROOFTOP",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_ending_peachblossom"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "双姝核心支线 SQ18 · 双姝夜话·不醉不归",
+        "bannerSubtitle": "撇开方天涯的天台果酒密谈"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "星夜微风拂过老城编辑部天台。叶婉青与胡惜雨难得把方天涯支去楼下排长队买烤冷面，两人在小圆桌旁摆上了王若离酿的低度青梅果酒。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "来，星君大人，现世特供青梅酒——敬你辞职下凡成功，顺便敬我撕碎了那个狗屁二选一剧本！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "干杯，青儿。说来惭愧，在星宿宫那段日子，我最怕的就是回到现世后，你会怪我当年未能拦住天庭诏书、害我们天各一方。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "傻话。我在无崖残影里早就看明白了——真正逼我们互相消耗、非要留下遗憾的，从来不是你，也不是我，是那群高高在上把感情当筹码的老神仙！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "再说了，咱俩联手合击的《双姝同心·逆星斩》伤害那么高，把方天涯那根榆木脑袋管得服服帖帖的，哪轮得到天道挑拨离间？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "呵呵……青儿还是这般直率耀眼。对了，小星念在铃铛里听说青姨要做现世糖葫芦给她吃，方才高兴得在里面转了三个圈呢。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "真的吗？！那我明天再去买十斤最好的大红山楂！来，惜雨，咱们先在天台草拟一份《战后方天涯家务与奶茶跑腿公约》——"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "楼下提着四大袋夜宵气喘吁吁爬上楼梯的方天涯，突然莫名其妙打了个喷嚏。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "阿嚏！怎么感觉天台上传来一股极其温馨又极其危险的合谋气息……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "来得正好方大侠！快把烤冷面放下，过来签字按手印！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "放心天哥，条款很公道——余生漫长，我们三人同心同行，绝不再分离。"
+      },
+      {
+        "op": "ADD_STAT",
+        "key": "dual_harmony",
+        "delta": 25
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "wanqing",
+        "delta": 10
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "xiyu",
+        "delta": 10
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 2000,
+        "starStone": 10,
+        "itemId": "ITEM_FULL_HP_PILL",
+        "qty": 2
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq18_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ18",
+        "toStage": 3
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_029_DUAL_ROOFTOP_AFTER",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ19_QINGLONG_RELIC",
+    "chapter": "SQ19",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ19_QINGLONG_BOX",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_04_mystery"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "神装支线 SQ19 · 青龙孟章遗匣",
+        "bannerSubtitle": "致敬第一部道德宗密室的东方苍龙传承"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "道德宗密室遗迹深处，一座刻满东方苍龙七宿星纹的青铜遗匣缓缓浮现。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "此地正是昔年道德宗珍藏青龙神君残甲的密室！只是当年密室机关凶险，如今已被星隙守卫占据。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "小意思！有本兔大姐和东方苍龙气息共鸣，击败这尊青龙守卫机关，就能把改良版「青龙神君·改」套装收入囊中！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "开匣试炼，开始！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B33",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "青铜遗匣轰然开启，湛青流光化作神君战甲落入背包！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "速度与木雷增伤拉满！这下咱们的先手爆发更上一层楼了！"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 2500,
+        "starStone": 10,
+        "itemId": "ARM_SET11_ARMOR",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq19_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ19",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ20_BAIHU_TRIAL",
+    "chapter": "SQ20",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ20_BAIHU_TRIAL",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_01_battle"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "神装支线 SQ20 · 白虎监兵之试",
+        "bannerSubtitle": "吕林与陆小凤后人的跨界来信"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "绝情谷旧庭石碑上夹着一封盖有火漆印的豪迈书信——署名为昔日星辰界豪侠吕林与陆小凤留下的跨界秘藏线索！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈吕林大哥和陆小凤！第一部里最讲义气的一对搭档，他们把西方白虎监兵圣物藏在了这处试炼阵里！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "汪！西方白虎的传承就该由最能打的战士继承！击碎试炼石灵，拿走白虎神君战甲！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B34",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "金白剑鸣震动山谷，白虎监兵神甲凝成实形！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "攻防兼备，锋芒毕露！多谢吕兄与陆兄跨界相赠！"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 2600,
+        "starStone": 10,
+        "itemId": "ARM_SET12_ARMOR",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq20_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ20",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ21_XUANWU_SEA",
+    "chapter": "SQ21",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ21_XUANWU_SEA",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_boss_xingxiu"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "神装支线 SQ21 · 玄武执明镇海",
+        "bannerSubtitle": "镇压东海灯塔下的玄冥海妖"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "东海灯塔礁洞深处寒浪拍岸，一口刻有北方玄武龟蛇纹的古老镇海钟剧烈嗡鸣。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "海沟里的上古玄冥海妖被归墟星隙吵醒了……如果放任不管，今晚涨潮会淹掉滨海渔村的……我来开盾，大家一起镇压它！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "没问题，顺便继承执明神君的玄武御水战甲！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B35",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "海啸平息，蔚蓝月光映照灯塔，玄武执明神甲自古钟内腾空而起！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太好了……渔村平安无事，我又能安心回水塔听歌啦。"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 2800,
+        "starStone": 12,
+        "itemId": "ARM_SET13_ARMOR",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq21_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ21",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ22_ZHUQUE_FLAME",
+    "chapter": "SQ22",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ22_ZHUQUE_FLAME",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_boss_xingxiu"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "神装支线 SQ22 · 朱雀陵光浴火",
+        "bannerSubtitle": "通天阁二层隐秘火殿终极锻甲"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "逆行通天阁二层朱雀炎廊暗门之后，赤金圣火熊熊燃烧，陵光神君的浴火试炼祭坛正等待真正能承载炎威的勇者。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "南方朱雀之火焚尽虚妄，亦能重塑新生。天哥、青儿，让我们一同通过陵光试炼！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "朱雀七宿在此为星君助威！！燃起来吧！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B36",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "赤羽清啼响彻塔层，浴火重生的朱雀神君神甲光芒万丈！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "四大神君神装全部齐活！这下仙帝和西王母真得掂量掂量了！"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 3000,
+        "starStone": 12,
+        "itemId": "ARM_SET14_ARMOR",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq22_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ22",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ23_PROF_XU_PAPER",
+    "chapter": "SQ23",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ23_PROF_XU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_campus_morning"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "彩蛋支线 SQ23 · 徐教授的神秘算法",
+        "bannerSubtitle": "1998年满分试卷里的惊天伏笔"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "校史馆后巷，脱离《天书OS》催眠恢复严厉本色的徐教授正推着眼镜焦急翻找公文包。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "徐教授",
+        "portrait": "npc_xu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "方天涯！来得正好！刚才校园断网乱成一锅粥，我的手写《图论讲义》被一只发光怪鸟叼进操场星隙里了！限你十分钟帮我找回来，不然平时分扣光！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "遵命徐教授！为了平时分拼了！！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B37",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "击退星隙怪鸟夺回讲义，一页泛黄的1998年《离散数学期末试卷》悄然滑落——卷首鲜红的【100分】，姓名栏赫然写着「苏星澜」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧槽！！徐教授您当年竟然教过前任星君苏星澜？！而且还给了他满分？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "徐教授",
+        "portrait": "npc_xu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "……哼，那孩子是我从教三十年来最有灵气的学生。他当年在试卷背面画过一张「二十八节点动态图」，说绝不能让单点中心垄断全图自由度。可惜后来失踪了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "徐教授",
+        "portrait": "npc_xu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "方天涯，你小子虽然天天踩点进教室，但身上有股跟苏星澜很像的倔劲。这张「学分豁免护符」……咳，是加分证明拿着，别给计算机学院丢人！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "谢谢徐教授！！这辈子头一回从四大名捕手里拿到免挂科金牌！！"
+      },
+      {
+        "op": "ADD_STAT",
+        "key": "humanity_spark",
+        "delta": 4
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "lu",
+        "delta": 5
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1800,
+        "starStone": 8,
+        "itemId": "ITEM_PERM_ALL_1",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq23_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ23",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ24_LURENJIA_SHOP",
+    "chapter": "SQ24",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ24_LURENJIA",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_02_warm"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "情怀支线 SQ24 · 免贵姓陆名仁嘉",
+        "bannerSubtitle": "四方镇谐音路人在现世开了剧本杀店"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "老城巷深处一家挂着「免贵姓陆名仁嘉沉浸式剧本杀」招牌的小店里，老板正抱着一摞古装剧本唉声叹气。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆仁嘉",
+        "portrait": "npc_clerk",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "哎呀各位大侠救命！小人免贵姓陆，单名一个仁嘉——从星辰界四方镇一路卷到江海市开剧本杀店容易吗我？结果昨晚星隙漏风，把我店里演反派的NPC幽灵全放跑了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈陆仁嘉！第一部四方镇经典谐音梗之王，连你都跨界创业啦？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "行吧，帮路人甲大哥把跑丢的剧本杀怪抓回来，顺便赚点零花钱！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B38",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆仁嘉",
+        "portrait": "npc_clerk",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太感谢诸位主角光环爆棚的大侠啦！这八千块谢礼外加本店终身VIP免单卡请务必收下！下次剧本杀缺凶手位记得来客串！"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 8000,
+        "starStone": 6,
+        "itemId": "ITEM_BIG_HP_PILL",
+        "qty": 3
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq24_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ24",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ25_CAT_COUNCIL",
+    "chapter": "SQ25",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ25_CAT_COUNCIL",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_night_market"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "趣味支线 SQ25 · 猫巷的午夜会议",
+        "bannerSubtitle": "星瞳偷听流浪猫用修仙黑话开长老会"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "开启「星瞳视野」踏入银杏路天桥下猫巷，只见七八只毛色各异的流浪猫围坐成八卦阵，为首的大橘猫正严肃地甩着尾巴发言——"
+      },
+      {
+        "op": "SAY",
+        "speaker": "大橘长老（星瞳同声传译）",
+        "portrait": "npc_xingnian",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "「喵！据本座神识探查，昨晚偷袭便利店猫粮库房的并非黑猫长老，而是从下水道星隙钻出来的星隙鼠妖！谁愿领命护我猫巷灵脉？」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "噗哈哈哈哈！开了星瞳居然还能听懂流浪猫用修仙黑话开会！大橘长老好可爱！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "交给我们人类修士吧大橘长老！保证帮你们把偷猫粮的星隙鼠妖清理干净！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B39",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "大橘长老（星瞳同声传译）",
+        "portrait": "npc_xingnian",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "「喵呜！此子剑法不凡且深谙撸猫之道！赐汝等本猫巷珍藏多年的星辰灵丹一枚，今后途经天桥可免收小鱼干过路费！」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "赚大了！白嫖一颗永久全属性强化灵丹，顺便撸了十把大橘肚皮！"
+      },
+      {
+        "op": "ADD_STAT",
+        "key": "humanity_spark",
+        "delta": 3
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1200,
+        "starStone": 6,
+        "itemId": "ITEM_PERM_ALL_1",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq25_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ25",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ26_XINGNIAN_DIARY",
+    "chapter": "SQ26",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ26_XINGNIAN",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_ending_peachblossom"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "温情支线 SQ26 · 星念的成长日记",
+        "bannerSubtitle": "为未生小狐灵收集现世的五件小小奇迹"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "编辑部书桌上，胡惜雨珍藏的暖玉铃铛正发出柔和粉金光晕，里面沉睡的未生星灵小狐「<term id=\"GL_XINGNIAN\">星念</term>」轻轻蹭着玉壁。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "天哥，青儿，星念感应到了你们带来的现世奇物——糖葫芦的甜香、滨海海螺的潮声、银杏叶标本、老游戏卡带，还有大家在群聊里的欢笑声。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "小家伙好像在说，她迫不及待想快点出生，看看这个又吵又热闹的世界呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星念",
+        "portrait": "npc_xingnian",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "（一阵清脆如银铃般的微弱心声在六人脑海同时响起：「爹爹、娘亲、青姨、叔叔阿姨们加油！星念给你们加满星轨连携能量！」）"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哇塞！！团队共鸣和星轨连携能量直接爆棚！为了这么可爱的小星念，天星岩一战咱们只许胜不许败！"
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "team",
+        "delta": 10
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "xiyu",
+        "delta": 6
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "wanqing",
+        "delta": 6
+      },
+      {
+        "op": "ADD_STAT",
+        "key": "dual_harmony",
+        "delta": 8
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 2000,
+        "starStone": 10,
+        "itemId": "ITEM_PERM_ALL_2",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq26_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ26",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ27_QINGLUAN_WINGS",
+    "chapter": "SQ27",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ27_LING_WINGS",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_yaochi_war"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "救赎支线 SQ27 · 青鸾的自由羽翼",
+        "bannerSubtitle": "粉碎仙籍枷锁，还青鸾一族蓝天"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "西玄山百年残宴台风声猎猎。凌霜华立于石柱阴影中，身后数十名青鸾族人正准备趁夜撤离西王母的监控结界。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "方天涯，你果然如约赶来了。西王母的巡天监刑卫已经察觉异动，只要挡住这波追兵，青鸾三百族人就能借星门安全迁往现世滨海！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "以前在归墟你天天扣我年假，今天算我连本带利替你打掩护——别客气，打完记得请全队吃海鲜！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "一言为定！随我斩碎这最后的仙籍锁链！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B40",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "无数青色光羽振翅冲破云层，向着辽阔自由的现世星门飞去。凌霜华深深向主角团鞠躬致意。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "大恩不言谢。瑶池禁殿的暗门与防御破绽我已全部标注在星图上——去吧，替苏星澜，也替所有渴望自由的人，赢下这一战！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "lingshuanghua_alive",
+        "boolValue": true
+      },
+      {
+        "op": "ADD_STAT",
+        "key": "humanity_spark",
+        "delta": 6
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 3000,
+        "starStone": 12,
+        "itemId": "ITEM_FULL_MP_PILL",
+        "qty": 2
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq27_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ27",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ28_ENDLESS_TRIAL",
+    "chapter": "SQ28",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_SQ28_ENDLESS_TRIAL",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_tianxingyan_final"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "终局试炼 SQ28 · 无尽星宿试炼",
+        "bannerSubtitle": "开发者「老陆」亲自下场的硬核终极彩蛋战！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "逆行通天阁顶层隐秘试炼塔星光璀璨。一道戴着复古代码眼镜、手握巨型机械键盘的神秘虚影正坐在主机椅上微笑等待。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "老陆",
+        "portrait": "npc_laolu",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "欢迎来到隐藏彩蛋房！我是2012初代《星辰劫》的神秘开发者「老陆」！能打到这里，说明你不仅把装备和星宿构筑玩透了，连28宿和四象阵眼也都摸门清啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "二叔！！你怎么披着终极隐藏BOSS的血条坐在这里？！你这技能表里怎么还有「线上强制热更」啊？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "老陆",
+        "portrait": "npc_laolu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈！作为献给所有硬核策略玩家的终极礼遇——接招吧！赢了我，就送你全游至高神话秘宝「未定义核心」与终极灵丹！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "全员满状态上阵！今天连开发者咱们都一起通关给你看！！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B47",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "老陆",
+        "portrait": "npc_laolu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "服了服了！我的线上热更补丁居然被你们用星轨合击当场回滚了！！不愧是能够重写《天道之书》的满编小队！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "老陆",
+        "portrait": "npc_laolu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "谢谢你一路游玩至此——无论你是十几年前守在按键机前打通第一部的老朋友，还是今天第一次踏入江海市的新旅人，愿你现实中的每一次选择，都如星辰般自在璀璨！"
+      },
+      {
+        "op": "ADD_BOND",
+        "heroId": "team",
+        "delta": 15
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 9999,
+        "starStone": 28,
+        "itemId": "ITEM_PERM_ALL_2",
+        "qty": 2
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq28_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ28",
+        "toStage": 3
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  }
+]

@@ -1,0 +1,938 @@
+[
+  {
+    "id": "E00",
+    "name": "早八怨念球",
+    "templateType": 0,
+    "baseLevel": 2,
+    "regionTag": "S00",
+    "spriteId": "enemy_e00",
+    "maxShield": 1,
+    "weaknesses": [
+      "YANG",
+      "PHYSICAL"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_01"
+    ],
+    "expReward": 101,
+    "goldReward": 71,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E01",
+    "name": "游离星魅",
+    "templateType": 2,
+    "baseLevel": 3,
+    "regionTag": "S00",
+    "spriteId": "enemy_e01",
+    "maxShield": 1,
+    "weaknesses": [
+      "YANG",
+      "WOOD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_02"
+    ],
+    "expReward": 129,
+    "goldReward": 89,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "name": "失控自动贩卖机",
+    "templateType": 1,
+    "baseLevel": 5,
+    "regionTag": "S00",
+    "spriteId": "enemy_e02",
+    "maxShield": 1,
+    "weaknesses": [
+      "GOLD",
+      "WATER"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_03"
+    ],
+    "expReward": 185,
+    "goldReward": 125,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "name": "催眠合规傀儡",
+    "templateType": 4,
+    "baseLevel": 6,
+    "regionTag": "S00",
+    "spriteId": "enemy_e03",
+    "maxShield": 1,
+    "weaknesses": [
+      "WOOD",
+      "FIRE"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_04"
+    ],
+    "expReward": 213,
+    "goldReward": 143,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "name": "猫巷星隙鼠妖",
+    "templateType": 3,
+    "baseLevel": 12,
+    "regionTag": "S01",
+    "spriteId": "enemy_e04",
+    "maxShield": 1,
+    "weaknesses": [
+      "FIRE",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_05"
+    ],
+    "expReward": 381,
+    "goldReward": 251,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "name": "过载外卖无人机",
+    "templateType": 3,
+    "baseLevel": 14,
+    "regionTag": "S01",
+    "spriteId": "enemy_e05",
+    "maxShield": 1,
+    "weaknesses": [
+      "WATER",
+      "EARTH"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_06"
+    ],
+    "expReward": 437,
+    "goldReward": 287,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "name": "地铁无票幽影",
+    "templateType": 2,
+    "baseLevel": 10,
+    "regionTag": "S02",
+    "spriteId": "enemy_e06",
+    "maxShield": 1,
+    "weaknesses": [
+      "YANG",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_07"
+    ],
+    "expReward": 325,
+    "goldReward": 215,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E07",
+    "name": "归墟外勤特工",
+    "templateType": 0,
+    "baseLevel": 12,
+    "regionTag": "S02",
+    "spriteId": "enemy_e07",
+    "maxShield": 1,
+    "weaknesses": [
+      "WOOD",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_08"
+    ],
+    "expReward": 381,
+    "goldReward": 251,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E08",
+    "name": "古井炭火精",
+    "templateType": 2,
+    "baseLevel": 22,
+    "regionTag": "S03",
+    "spriteId": "enemy_e08",
+    "maxShield": 2,
+    "weaknesses": [
+      "WATER",
+      "EARTH"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_09"
+    ],
+    "expReward": 661,
+    "goldReward": 431,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E09",
+    "name": "剧本杀错位鬼影",
+    "templateType": 4,
+    "baseLevel": 23,
+    "regionTag": "S03",
+    "spriteId": "enemy_e09",
+    "maxShield": 2,
+    "weaknesses": [
+      "YANG",
+      "FIRE"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_10"
+    ],
+    "expReward": 689,
+    "goldReward": 449,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E10",
+    "name": "1998蓝屏数据虫",
+    "templateType": 4,
+    "baseLevel": 27,
+    "regionTag": "S04",
+    "spriteId": "enemy_e10",
+    "maxShield": 2,
+    "weaknesses": [
+      "GOLD",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_01"
+    ],
+    "expReward": 801,
+    "goldReward": 521,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E11",
+    "name": "软盘磁化魔像",
+    "templateType": 5,
+    "baseLevel": 29,
+    "regionTag": "S04",
+    "spriteId": "enemy_e11",
+    "maxShield": 3,
+    "weaknesses": [
+      "FIRE",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_02"
+    ],
+    "expReward": 857,
+    "goldReward": 557,
+    "drops": [
+      {
+        "itemId": "MAT_GOLD_1",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E12",
+    "name": "挖矿电弧蛛",
+    "templateType": 3,
+    "baseLevel": 55,
+    "regionTag": "S05",
+    "spriteId": "enemy_e12",
+    "maxShield": 2,
+    "weaknesses": [
+      "EARTH",
+      "WOOD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_03"
+    ],
+    "expReward": 1585,
+    "goldReward": 1025,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E13",
+    "name": "冷却塔水灵",
+    "templateType": 1,
+    "baseLevel": 57,
+    "regionTag": "S05",
+    "spriteId": "enemy_e13",
+    "maxShield": 2,
+    "weaknesses": [
+      "EARTH",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_04"
+    ],
+    "expReward": 1641,
+    "goldReward": 1061,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E14",
+    "name": "996加班傀儡",
+    "templateType": 4,
+    "baseLevel": 61,
+    "regionTag": "S06",
+    "spriteId": "enemy_e14",
+    "maxShield": 2,
+    "weaknesses": [
+      "YANG",
+      "PHYSICAL"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_05"
+    ],
+    "expReward": 1753,
+    "goldReward": 1133,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E15",
+    "name": "KPI审计巡检机",
+    "templateType": 5,
+    "baseLevel": 63,
+    "regionTag": "S06",
+    "spriteId": "enemy_e15",
+    "maxShield": 3,
+    "weaknesses": [
+      "YIN",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_06"
+    ],
+    "expReward": 1809,
+    "goldReward": 1169,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E16",
+    "name": "青鸾风卫",
+    "templateType": 3,
+    "baseLevel": 65,
+    "regionTag": "S06",
+    "spriteId": "enemy_e16",
+    "maxShield": 2,
+    "weaknesses": [
+      "GOLD",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_07"
+    ],
+    "expReward": 1865,
+    "goldReward": 1205,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E17",
+    "name": "天书镜像残影",
+    "templateType": 2,
+    "baseLevel": 68,
+    "regionTag": "S06",
+    "spriteId": "enemy_e17",
+    "maxShield": 2,
+    "weaknesses": [
+      "YANG",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_08"
+    ],
+    "expReward": 1949,
+    "goldReward": 1259,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E18",
+    "name": "残影剑修",
+    "templateType": 0,
+    "baseLevel": 38,
+    "regionTag": "S07",
+    "spriteId": "enemy_e18",
+    "maxShield": 2,
+    "weaknesses": [
+      "FIRE",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_09"
+    ],
+    "expReward": 1109,
+    "goldReward": 719,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E19",
+    "name": "星雪猴精",
+    "templateType": 3,
+    "baseLevel": 39,
+    "regionTag": "S07",
+    "spriteId": "enemy_e19",
+    "maxShield": 2,
+    "weaknesses": [
+      "FIRE",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_10"
+    ],
+    "expReward": 1137,
+    "goldReward": 737,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E20",
+    "name": "妖化冰蜘蛛",
+    "templateType": 4,
+    "baseLevel": 41,
+    "regionTag": "S07",
+    "spriteId": "enemy_e20",
+    "maxShield": 2,
+    "weaknesses": [
+      "FIRE",
+      "EARTH"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_01"
+    ],
+    "expReward": 1193,
+    "goldReward": 773,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E21",
+    "name": "堕落花妖",
+    "templateType": 2,
+    "baseLevel": 50,
+    "regionTag": "S09",
+    "spriteId": "enemy_e21",
+    "maxShield": 2,
+    "weaknesses": [
+      "FIRE",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_02"
+    ],
+    "expReward": 1445,
+    "goldReward": 935,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E22",
+    "name": "狂躁虎妖",
+    "templateType": 0,
+    "baseLevel": 51,
+    "regionTag": "S09",
+    "spriteId": "enemy_e22",
+    "maxShield": 2,
+    "weaknesses": [
+      "WATER",
+      "WOOD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_03"
+    ],
+    "expReward": 1473,
+    "goldReward": 953,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E23",
+    "name": "道德宗旧阵傀",
+    "templateType": 1,
+    "baseLevel": 52,
+    "regionTag": "S09",
+    "spriteId": "enemy_e23",
+    "maxShield": 2,
+    "weaknesses": [
+      "WOOD",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_04"
+    ],
+    "expReward": 1501,
+    "goldReward": 971,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E24",
+    "name": "玄阴鬼卒",
+    "templateType": 4,
+    "baseLevel": 53,
+    "regionTag": "S10",
+    "spriteId": "enemy_e24",
+    "maxShield": 2,
+    "weaknesses": [
+      "YANG",
+      "FIRE"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_05"
+    ],
+    "expReward": 1529,
+    "goldReward": 989,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E25",
+    "name": "跨界机械狼妖",
+    "templateType": 5,
+    "baseLevel": 54,
+    "regionTag": "S10",
+    "spriteId": "enemy_e25",
+    "maxShield": 3,
+    "weaknesses": [
+      "WATER",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_06"
+    ],
+    "expReward": 1557,
+    "goldReward": 1007,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E26",
+    "name": "潮汐玄冥蟹",
+    "templateType": 1,
+    "baseLevel": 45,
+    "regionTag": "S08",
+    "spriteId": "enemy_e26",
+    "maxShield": 2,
+    "weaknesses": [
+      "EARTH",
+      "WOOD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_07"
+    ],
+    "expReward": 1305,
+    "goldReward": 845,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E27",
+    "name": "忘川摆渡鬼差",
+    "templateType": 0,
+    "baseLevel": 72,
+    "regionTag": "S11",
+    "spriteId": "enemy_e27",
+    "maxShield": 2,
+    "weaknesses": [
+      "YANG",
+      "FIRE"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_08"
+    ],
+    "expReward": 2061,
+    "goldReward": 1331,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E28",
+    "name": "排队插队恶灵",
+    "templateType": 3,
+    "baseLevel": 74,
+    "regionTag": "S11",
+    "spriteId": "enemy_e28",
+    "maxShield": 2,
+    "weaknesses": [
+      "YANG",
+      "GOLD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_09"
+    ],
+    "expReward": 2117,
+    "goldReward": 1367,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E29",
+    "name": "错表索引毒虫",
+    "templateType": 4,
+    "baseLevel": 77,
+    "regionTag": "S11",
+    "spriteId": "enemy_e29",
+    "maxShield": 2,
+    "weaknesses": [
+      "FIRE",
+      "WOOD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_10"
+    ],
+    "expReward": 2201,
+    "goldReward": 1421,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E30",
+    "name": "天庭拘魂专员",
+    "templateType": 5,
+    "baseLevel": 79,
+    "regionTag": "S11",
+    "spriteId": "enemy_e30",
+    "maxShield": 3,
+    "weaknesses": [
+      "YANG",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_01"
+    ],
+    "expReward": 2257,
+    "goldReward": 1457,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E31",
+    "name": "通天星轨机甲兵",
+    "templateType": 5,
+    "baseLevel": 84,
+    "regionTag": "S12",
+    "spriteId": "enemy_e31",
+    "maxShield": 3,
+    "weaknesses": [
+      "GOLD",
+      "WATER"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_02"
+    ],
+    "expReward": 2397,
+    "goldReward": 1547,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E32",
+    "name": "蟠桃大棚机械蜂",
+    "templateType": 3,
+    "baseLevel": 90,
+    "regionTag": "S13",
+    "spriteId": "enemy_e32",
+    "maxShield": 2,
+    "weaknesses": [
+      "FIRE",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_03"
+    ],
+    "expReward": 2565,
+    "goldReward": 1655,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E33",
+    "name": "巡天审计天兵",
+    "templateType": 0,
+    "baseLevel": 92,
+    "regionTag": "S13",
+    "spriteId": "enemy_e33",
+    "maxShield": 2,
+    "weaknesses": [
+      "YIN",
+      "WOOD"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_04"
+    ],
+    "expReward": 2621,
+    "goldReward": 1691,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E34",
+    "name": "瑶池金甲天将",
+    "templateType": 1,
+    "baseLevel": 94,
+    "regionTag": "S14",
+    "spriteId": "enemy_e34",
+    "maxShield": 2,
+    "weaknesses": [
+      "FIRE",
+      "YIN"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_05"
+    ],
+    "expReward": 2677,
+    "goldReward": 1727,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  },
+  {
+    "id": "E35",
+    "name": "归寂概念黑影",
+    "templateType": 5,
+    "baseLevel": 98,
+    "regionTag": "S15",
+    "spriteId": "enemy_e35",
+    "maxShield": 3,
+    "weaknesses": [
+      "YANG",
+      "PHYSICAL"
+    ],
+    "immunities": [],
+    "skillIds": [
+      "SK_EN_06"
+    ],
+    "expReward": 2789,
+    "goldReward": 1799,
+    "drops": [
+      {
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 1,
+        "dropChancePct": 55
+      }
+    ]
+  }
+]

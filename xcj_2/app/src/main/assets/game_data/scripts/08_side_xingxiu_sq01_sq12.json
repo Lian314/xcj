@@ -1,0 +1,1384 @@
+[
+  {
+    "scriptId": "SQ01_JISHUIBAO",
+    "chapter": "SQ01",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_JISHUIBAO",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ01 · 暴雨涉水骑士",
+        "bannerSubtitle": "电动车限速25？本座跑得比高铁还快"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "银杏路商业街暴雨倾盆，几名淋成落汤鸡的外卖骑手却在路边一脸懵逼地盯着手机订单：「刚刚一团蓝色水影嗖地接过我的保温箱，三分钟把全街十单全送完了还没扣超时费？！」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "这股熟悉的湿漉漉水灵气加上强迫症般的极速执念——绝对是<term id=\"GL_EAST_QINGLONG\">东方苍龙</term>·箕水豹！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哈哈哈被你认出来啦方天涯！现世这破电动自行车居然限速25公里每小时，滴滴滴叫得本座头疼，干脆自己踏水步替小哥们跑腿过过瘾！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "哥们你这速度直接能把江海市外卖平台算法干崩溃啊！顺便问下，你的「神速」真言这回生效吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "闭嘴眼镜仔！！第一部神速真言写漏代码不生效那是前作程序员的锅，这回大地图移速+30%实打实生效！不信先跟本座过两招试速度！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "行呀，正好活动活动筋骨，输了乖乖跟我们回家！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B21",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "箕水豹",
+        "portrait": "xx_xx03",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "痛快！！速度跟上了，破盾也干脆！方天涯，本座箕水豹正式归队——记住，以后跑图记得把我神速真言装上，体验丝滑推图！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "成交！顺便给你带杯冰美式提提神！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX03"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 400,
+        "starStone": 5,
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq01_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ01",
+        "toStage": 3
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_013_JISHUIBAO_DELIVERY",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX03"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ02_WEIHUOHU",
+    "chapter": "SQ02",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_WEIHUOHU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ02 · 夜市炭火之王",
+        "bannerSubtitle": "高傲烈虎终究败给了孜然烤五花"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "老城夜市后院烧烤摊生意爆满，老板满脸玄学崇拜：「我家这口炭炉三天三夜不用加一块炭，烤出来的腰子和五花肉居然外焦里嫩自带金光！」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "不用掀炉盖我都猜得到里面趴着谁了……出来吧，<term id=\"GL_EAST_QINGLONG\">尾火虎</term>！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "吼！！谁敢打扰本座修炼「精准控火三昧孜然大道」？！——咦，是方天涯？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哼！第一部里要不是老子高傲错过了，哪轮得到房日兔抢风头！不过现世这烤五花肉刷上蜂蜜辣椒面，确实比天庭干巴巴的仙果强多了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "前辈既爱人间烟火，何不随我等同行，共护这片夜市不被归墟吞噬？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "有理！但想请本座出山，先接住本座这炉「天火燎原」试试火候够不够旺！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B22",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "尾火虎",
+        "portrait": "xx_xx04",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈火候恰到好处，七分熟不焦边！行，从今往后本座尾火虎归你麾下——记得每天给本座投喂两串烤五花！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好耶！咱们队里现在有吃播室火猪配炭火总监尾火虎，随时都能原地开烧烤摊了！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX04"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 500,
+        "starStone": 5,
+        "itemId": "ITEM_ROAST_PORK",
+        "qty": 3
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq02_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ02",
+        "toStage": 3
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_014_WEIHUOHU_BBQ",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX04"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ03_BIYUEWU",
+    "chapter": "SQ03",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_BIYUEWU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ03 · 校内外卖大盗",
+        "bannerSubtitle": "加倍香菜烤冷面陷阱大获全胜"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "江海大学男寝楼下外卖架贴满了愤怒的告示：「连续三天偷吃烤冷面、却把香菜挑出来塞回塑料袋的怪盗，有种别跑！」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "连我那份加双蛋加烤肠的豪华烤冷面都惨遭毒手！！方天涯，这作案手法百分百是会「妙手空空」的星宿干的！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "别急，我刚才特意点了一份「十倍折耳根配三倍香菜烤冷面」当诱饵。嘘——黑影落下来了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "嘎！！呸呸呸！！这什么黑暗料理！！哪个缺德鬼在烤冷面里塞了半斤香菜和折耳根？！——糟糕，中计了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "抓个现行！<term id=\"GL_WEST_BAIHU\">西方白虎</term>·毕月乌，还不乖乖束手就擒！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "休想抓本乌鸦去蹲校园保安亭！先吃我一招「妙手空空·改」，这回不仅偷东西还能破盾！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B23",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "毕月乌",
+        "portrait": "xx_xx02",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "哎呦别拔我羽毛了！我赔钱还不行吗——这是我从校园抓娃娃机和归墟巡逻兵兜里顺出来的三千块零花钱，全归你们！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哇塞，真金白银三千块！毕月乌大哥，原谅你了，以后打BOSS专偷稀有材料就靠你了！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX02"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 3000,
+        "starStone": 5,
+        "itemId": "ITEM_GRILLED_NOODLE",
+        "qty": 2
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq03_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ03",
+        "toStage": 3
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_011_BIYUEWU_TAKEOUT",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX02"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ04_DITUHE",
+    "chapter": "SQ04",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_DITUHE",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ04 · V我50，东山再起",
+        "bannerSubtitle": "这次休想再坑我一万三千两！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "古玩巷转角支起了一块金光闪闪的折叠摊位，招牌上赫然写着：「上古星辰开光防挂科盲盒！今日疯狂星期四，V我50助我东山再起！」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "这位玉树临风的小哥留步！看你印堂发亮，只要扫码转小神五十块钱，明天我让你成为江海首富——咦，这不是当年那个冤大头方天涯吗？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "谁是冤大头！！第一部你在四方镇骗了我一万三千两银子买一堆破铜烂铁，这回落地现世不到三天你又开始割大学生韭菜了？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "咳咳！那叫天使轮风险投资，怎么能叫骗呢！再说了，这回只要你能识破本座三招商业套路并在切磋中胜过我，不仅分文不取，还倒贴你财运挂件！"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "面对氐土貉推销的「999元开光防挂科星辰盲盒」，你决定：",
+        "options": [
+          {
+            "id": "sq04_expose",
+            "text": "当场揭穿：保底概率没公示，而且里面装的全是两块钱义乌玻璃珠！",
+            "effects": [
+              {
+                "op": "ADD_STAT",
+                "key": "humanity_spark",
+                "delta": 2
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "氐土貉",
+                "portrait": "xx_xx05",
+                "emotion": "shock",
+                "side": "RIGHT",
+                "text": "卧槽！！你怎么连我进货渠道都查得清清楚楚？！看来今天不亮出真本事是不行了！"
+              }
+            ]
+          },
+          {
+            "id": "sq04_law",
+            "text": "掏出手机准备呼叫斗木獬发律师函并举报虚假宣传",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "team",
+                "delta": 2
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "氐土貉",
+                "portrait": "xx_xx05",
+                "emotion": "shock",
+                "side": "RIGHT",
+                "text": "别别别！千万别喊天庭法务部那个死板老头！我跟你正经打一场，输了立马收摊入伙！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B24",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "氐土貉",
+        "portrait": "xx_xx05",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "佩服佩服！方老板这一部精明多了，再也坑不动啦！从今天起小神氐土貉帮你管账搞钱，保证财运滚滚来！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX05"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1500,
+        "starStone": 6,
+        "itemId": "ITEM_STAR_PILL_1",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq04_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ04",
+        "toStage": 3
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_012_DITUHE_SCAM",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX05"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ05_ZUIHUOHOU",
+    "chapter": "SQ05",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_ZUIHUOHOU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ05 · 密室灵魂六问",
+        "bannerSubtitle": "升级版吃瓜拷问，答错也不永久错过！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "商业街旧街机厅地下室挂起了霓虹招牌：「星辰密室逃脱——答对灵魂拷问才能通关！」吧台后蹲着一只戴侦探帽、喝可乐的赤毛灵猴。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哟，方天涯！还记得第一部里被本座四道星宿题考得抓耳挠腮吗？放心，这一部废除了答错永久跑路的阴间设定，改成了「现世吃瓜灵魂拷问」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哦？吃瓜问题我最擅长了，放马过来吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "第一问：二十八星宿总共分为东方青龙、西方白虎、南方朱雀、北方玄武四宫，每宫七宿——本作是不是全部28位都实装啦？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "送分题！28位全员实装，而且零永久错过！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "不错不错！终极灵魂拷问来了：假如叶婉青和胡惜雨同时在奶茶店排队，你手里只剩最后一份限定款芋泥波波，你怎么办？"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "面对觜火猴的终极修罗场灵魂拷问，你的答案是：",
+        "options": [
+          {
+            "id": "sq05_both",
+            "text": "插两根吸管让她们俩分着喝，我自己喝白开水——或者现场再去排一小时买第二杯！",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 8
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 8
+              },
+              {
+                "op": "ADD_STAT",
+                "key": "dual_harmony",
+                "delta": 6
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "哼，这求生欲我给满分！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "觜火猴",
+                "portrait": "xx_xx09",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "哈哈哈哈端水宗师！！比上一部那根木头脑袋开窍一百倍！"
+              }
+            ]
+          },
+          {
+            "id": "sq05_wq",
+            "text": "先递给青儿，再哄着惜雨一起去买热可可！",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 10
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "blush",
+                "side": "RIGHT",
+                "text": "算你有良心！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "觜火猴",
+                "portrait": "xx_xx09",
+                "emotion": "smug",
+                "side": "RIGHT",
+                "text": "偏心眼也要哄全套，机灵！"
+              }
+            ]
+          },
+          {
+            "id": "sq05_xy",
+            "text": "先给刚下凡没喝过现世奶茶的惜雨尝第一口，青儿那边加倍补偿十串糖葫芦！",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 10
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "觜火猴",
+                "portrait": "xx_xx09",
+                "emotion": "smug",
+                "side": "RIGHT",
+                "text": "有理有据，糖葫芦永远能精准收买青儿！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "问答满分！不过想拿走本座的「炼丹+1」和「暴击3」真言，还得跟本座在密室机关里痛快切磋一局！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B25",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "觜火猴",
+        "portrait": "xx_xx09",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "打得过瘾！密室先挂牌歇业，本座觜火猴随你去掀翻西王母的蟠桃宴！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX09"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 800,
+        "starStone": 6,
+        "itemId": "ITEM_COLA",
+        "qty": 2
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq05_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ05",
+        "toStage": 3
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_015_ZUIHUOHOU_MBTI",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX09"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ06_KUIMULANG",
+    "chapter": "SQ06",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_KUIMULANG",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ06 · 铁血深蹲教练",
+        "bannerSubtitle": "练出八块腹肌雪耻归来的白虎硬汉"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "商业街24小时健身房里传来震耳欲聋的口号声：「核心收紧！！深蹲再加三组！！连一百个深蹲都做不完还想考过体测？！」"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "那位披着健身毛巾、肌肉块块如花岗岩的银狼教练……是<term id=\"GL_WEST_BAIHU\">奎木狼</term>？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哼！方天涯！当年在星辰界四方镇和绝情谷连输给你两次，本座痛定思痛——来到现世后天天举铁加蛋白粉，终于练成了无懈可击的八块腹肌！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "狼哥您体脂率都降到5%了，咱能不能别逼我跟着做一千个深蹲……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "废话少说！想请本座出山助战，先接下本座的铁血体能实战课！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B26",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "奎木狼",
+        "portrait": "xx_xx11",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈好身手！你们这帮现世大学生看着瘦弱，爆发力和默契却强得离谱！本座奎木狼愿随你们出战，顺便每天督促你们拉伸放松！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "奎前辈筋骨强健，改日必与前辈同练晨功！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX11"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 900,
+        "starStone": 6,
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq06_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ06",
+        "toStage": 3
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_016_KUIMULANG_GYM",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX11"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ07_WEITUZHI",
+    "chapter": "SQ07",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_WEITUZHI",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ07 · 华强北炼器宗师",
+        "bannerSubtitle": "从打沧水剑进化到手搓液冷显卡"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "废弃网吧角落居然闪烁着炫酷的RGB水冷管灯效！一位头戴护目镜、左手电烙铁右手打铁锤的羽冠工匠正全神贯注焊接一块发光芯片。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哎呀方小子来得正好！我刚帮老朋友吴前贵在现世盘了个二手装机铺——你说现世的3D打印加分体式水冷散热，拿来改造成现代炼器炉是不是天才创意？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "不愧是当年在星辰界痴迷锻剑的<term id=\"GL_WEST_BAIHU\">胃土雉</term>前辈！您连沧水剑都加上液冷散热管了？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "前辈！您这台星力水冷机箱居然把「凝炼」真言的耗蓝压到硬上限80%还不死机？！求收我当徒弟！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哈哈哈哈好说好说！先把我新造的「磐石护心」防御测试机打爆做完压力测试，本座立刻打包工具箱跟你回天机工坊！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B27",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "胃土雉",
+        "portrait": "xx_xx12",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "完美！散热曲线稳得一批！这把现世改装法器材料和本座的「凝炼」真言全归你们啦！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX12"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1000,
+        "starStone": 7,
+        "itemId": "MAT_CHIP_QUARTZ",
+        "qty": 3
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq07_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ07",
+        "toStage": 3
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_017_WEITUZHI_PC",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX12"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ08_XINYUEHU",
+    "chapter": "SQ08",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_XINYUEHU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ08 · 旧衫映狐影",
+        "bannerSubtitle": "月华流照，故人旧梦犹温"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "玄阴雪峰红衣旧亭中，月色如银。一位身着典雅暗红汉服的神秘女店主正轻轻抚平袖口上的月牙刺绣。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "方公子，惜雨小姐……想不到我们还能在玄阴雪峰再会。这些年我在现世开了家国风汉服馆，总爱做些像极了当年清凝夫人初见苏星君时的衣裳。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "心月狐姐姐，娘亲方才还提起你呢。她说谢谢你这些年一直替狐族记着那段温柔往事。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "这旧亭里尚余几缕被西王母留下的暗月残魇。请与我并肩净化这三道残影，我便重回索星石，以「暗月噬灵」伴诸位踏平瑶池！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B28",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "心月狐",
+        "portrait": "xx_xx08",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "月色清澈如初了。方公子，惜雨，青儿——愿此去前程似锦，再无分离之苦。"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX08"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1200,
+        "starStone": 8,
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq08_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ08",
+        "toStage": 3
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX08"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ09_JIAOMUJIAO",
+    "chapter": "SQ09",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_JIAOMUJIAO",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ09 · 枯木逢春之约",
+        "bannerSubtitle": "太素剑意重逢旧搭档"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "道德宗残墟演武场古树参天，狂暴的青色荆棘在石台间疯狂抽打。一头苍青鳞甲的木龙正因残余戾气焦躁咆哮。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "是<term id=\"GL_EAST_QINGLONG\">角木蛟</term>……当年我被心魔所惑时，曾以戾气强行驱使它，以至于它落入星隙后仍被旧怨缠身。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "角木蛟",
+        "portrait": "xx_xx13",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "慕云峰！！昔日你我皆困于执念深渊，今日你既提剑归来，便让我瞧瞧你的剑心究竟有没有真正清澄！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "好！昔日之过，今日慕云峰以彻底洗净戾气的太素剑意，堂堂正正安抚你的怒火！方兄，助我一臂之力！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B29",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "角木蛟",
+        "portrait": "xx_xx13",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "……好一股光明磊落的剑气！云峰，你真的走出来了。哈哈，顺便一提，我在江海植物园刷园艺修剪短视频可解压了——走吧，随你再战一场！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "拿到角木蛟的「定力真言」啦！而且这一部定力绝不会再误拦截友方加血加攻Buff，爽爆！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX13"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1400,
+        "starStone": 8,
+        "itemId": "ITEM_STAR_PILL_2",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq09_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ09",
+        "toStage": 3
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX13"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ10_LIUTUZHANG",
+    "chapter": "SQ10",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_LIUTUZHANG",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ10 · 反内卷植树节",
+        "bannerSubtitle": "拯救被007催花榨干的秃头园丁"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "归墟大厦66层生态花园中庭，一只头顶只剩三根呆毛、黑眼圈快掉到下巴的温顺神兽正哭丧着脸对着一排会议室绿萝疯狂输灵气。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "呜呜呜……别再发周报催我催花了……归墟行政部说要「打造四季如春的高效办公氧吧」，把我关在这儿007连轴转了三个月，我的灵毛都快掉光了……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "归墟连南方朱雀星宿都能当成免费盆栽加湿器压榨？！方天涯，砸烂这台007催生矩阵，咱们带柳土獐去江海大学植物园晒太阳！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "小心！行政部的安保傀儡冲过来了——打赢它们我就立刻提交离职申请跟你们跑路！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B30",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "柳土獐",
+        "portrait": "xx_xx23",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "自由的空气！！太感动了！！以后谁敢提无偿加班，本座用「垂柳缚龙」把他的日程表全推迟40%！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX23"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1600,
+        "starStone": 8,
+        "itemId": "ITEM_STAR_PILL_3",
+        "qty": 1
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq10_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ10",
+        "toStage": 3
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX23"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ11_NIUJINNIU",
+    "chapter": "SQ11",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_NIUJINNIU",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ11 · 粉碎打卡机！",
+        "bannerSubtitle": "牛马觉醒之日，一斧劈开996"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "归墟大厦42层「KPI渡劫室」烟尘滚滚！一尊披着鎏金重甲、手持巨斧的魁梧神牛正双目赤红，一斧子把墙上的人脸识别打卡机劈成了两半！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "哞——！！把本座<term id=\"GL_NORTH_XUANWU\">北方玄武</term>·牛金牛骗来当永动灵能电池就算了，迟到一分钟居然还扣本座三百功德绩效？！今天老牛宣布彻底觉醒，粉碎所有996打卡机！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "牛哥太燃了！！简直是全体打工人与早八大学生的精神图腾！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "归墟人事督察傀儡又围上来了！各位英雄，随老牛一起把这帮黑心监工砸个稀巴烂！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B31",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "牛金牛",
+        "portrait": "xx_xx24",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "痛快！！老牛发表正式《牛马觉醒宣言》：绝不内卷，绝不白干，只为值得守护的伙伴挥斧破岳！归队！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX24"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 1800,
+        "starStone": 9,
+        "itemId": "MAT_STARFIRE_SHARD",
+        "qty": 2
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq11_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ11",
+        "toStage": 3
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX24"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SQ12_ZHENSHUIYIN",
+    "chapter": "SQ12",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_ZHENSHUIYIN",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "支线 SQ12 · 生死簿SQL优化",
+        "bannerSubtitle": "最后一位朱雀宿：数据库强迫症书虫"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "鄷都轮回SQL档案库里，成千上万块发光玉简漂浮在机架之间。一条戴着厚底眼镜、尾巴疯狂敲击键盘的清蓝水蛇星宿正急得团团转。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轸水蚓",
+        "portrait": "xx_xx27",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "天杀的太白稽核官！！他临走前把生死簿主表全表锁死了，还把五条轮回索引全改成了笛卡尔积慢查询！我堂堂最后一位<term id=\"GL_SOUTH_ZHUQUE\">南方朱雀宿</term>·轸水蚓强迫症都要犯了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "交给我！！加联合复合索引、清掉幽灵死锁事务——不过外面的乱流数据怪正往服务器扑过来，天涯你们替我争取三十秒！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轸水蚓",
+        "portrait": "xx_xx27",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太棒了眼镜小哥！只要你们帮我护住主库完成优化，我就把破除仙帝绝对双防减伤的终极奥义「水载万川」全盘托付给你们！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B32",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "Query OK, 0.002 sec！全部索引修复完毕，轩明子和仇谷主的来生桃花记录已经加上三副本强一致保护！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轸水蚓",
+        "portrait": "xx_xx27",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "舒坦！！强迫症彻底被治愈了！方少侠，轸水蚓正式归位——若是二十八宿全部集齐，天星岩一战必将惊天动地！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX27"
+      },
+      {
+        "op": "GRANT_REWARD",
+        "gold": 2200,
+        "starStone": 10,
+        "itemId": "ITEM_STAR_PILL_3",
+        "qty": 2
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "sq12_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "SQ12",
+        "toStage": 3
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX27"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  }
+]

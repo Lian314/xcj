@@ -1,0 +1,3141 @@
+[
+  {
+    "scriptId": "EXPLORE_S08_R02",
+    "chapter": "M08",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S08:R02",
+      "condition": "!flags.seen_S08_R02",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "百年古天文台的半球形铜质穹顶缓缓裂开一道缝隙，狂风暴雨裹着咸涩海风倾泻而入，巨大的青铜赤道仪正随星轨微微转动。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "百年前的老式赤道仪配上我现焊的索星石中继天线，居然真的和天庭星宿宫握手成功了！RTT延迟只有300毫秒！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "等等，穹顶外侧有青鸾风刃的切割声——凌霜华带人先一步赶到海边礁石滩了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "休想破坏我们的跨界星门！方天涯，快沿着石阶冲向礁石滩祭坛，绝不能让惜雨的传送中途断掉！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "加速！哪怕顶着十二级台风，今晚也要把惜雨接回现世！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "海风骤急，路滑礁险，诸位紧随我破风开路！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "感应到了！惜雨已经把凤鸣古琴抱在怀里蓄力了！她准备里应外合直接劈开天幕！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "不愧是前任星君大人！这出场排面直接拉满！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "雷霆劈亮漆黑海面，穹顶齿轮发出悲壮而雄浑的轰鸣。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "走，去灯塔礁石滩迎接咱们的第六位满编队友！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S08_R02",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S08_R03",
+    "chapter": "M12",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S08:R03",
+      "condition": "!flags.seen_S08_R03",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "高耸的红白灯塔光束刺破海雾，下方幽深礁洞中海浪轰鸣回荡，隐隐传来低沉古老的钟鸣与水汽寒意。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "这处礁洞藏在灯塔正下方，星瞳视野下居然刻着北方玄武执明神君的镇海古符。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "古籍有载，东海海眼与星辰界北冥暗流相通。每逢星隙震荡，便有上古玄冥海妖趁潮涌动。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "既然撞见了，回头等实力充足一定要来敲响这口镇海古钟，既护渔村周全，又顺便拿下玄武神君神甲（SQ21）！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "顺便吹吹海风听听浪声——比待在大学机房听风扇噪音解压一万倍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "礁石缝隙里卡着几个被海潮冲上来的星隙宝箱，记得切换星瞳检查一下别漏掉。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "潮汐涨落有时，洞内寒气颇重，切记备好火阳法术与温热茶饮。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "灯塔光柱缓缓扫过海平面，在礁洞水洼里折射出碎金般的星辉。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "现世的沧海明月，竟比星宿宫的九重云海更让人心生欢喜。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "等打完仙帝，咱们专门挑个晴天来灯塔下面露营看日出！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S08_R03",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S08_R04",
+    "chapter": "M08",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S08:R04",
+      "condition": "!flags.seen_S08_R04",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "狂风卷起数丈白浪拍打在古老星纹石坛上。暴雨深处，归墟CEO凌霜华与两尊神光凛冽的南方朱雀大将正步步紧逼！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "凌霜华！放开赤道仪核心！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "对面是三体联手高难战——凌霜华加上星日马和张月鹿，大家提前把复活丹和群体回血准备妥当！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "别怕！只要坚持到星门撕开，咱们最强的法核炮台胡惜雨真身就会立刻入队参战！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "重剑护道，决不后退半步！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "凌霜华的弱点我已经记熟了，今天定让她吃不了兜着走！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "冲呀冲呀！接咱家星君大人辞职下凡咯！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "九天之上乌云骤裂，一道炽烈赤金琴音正蓄势劈落海面！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "惜雨，我来接你了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "撑好雨伞，准备迎接世纪重逢！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S08_R04",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S09_R01",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S09:R01",
+      "condition": "!flags.seen_S09_R01",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "穿过滨海星门，湿咸海风骤然化作苍翠山岚。昔日香火鼎盛的东华山道德宗前山，如今半悬于流动的紫金星墟之中。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "这里就是星辰界东华山……上次来还是第一部闯道德宗的时候，没想到再见面已经变成半浮空星墟了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "自二十八宿尽数坠落现世，灵脉失衡，故山亦难保昔日完整。然山门石阶尚在，宗门风骨未灭。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "咔嚓咔嚓——哇塞，浮空仙山配瀑布云海！等我回去把照片P一下，发小红书绝对爆款！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "阿远你注意点脚下，再往前退半步就要掉进浮空云海里直接回档了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "前山通往道德宗演武场与密室遗迹，再往深处便是绝情谷旧道。亢金龙与娘亲此刻都在玄阴雪峰等候。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "原来大伯苏星澜当年就是穿过这样的山门走上星宿宫的……这里的空气确实令人心旷神怡。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "大家顺路搜搜星墟里的经典宝箱，再去找胡清凝伯母和仇月岚谷主会合！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "演武场那边隐约传来故友角木蛟的咆哮，得空定要前去安抚它一番。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "一阵古拙钟声穿过云海，仿佛欢迎远游归来的少年剑客重返故界。"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S09_R01",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S09_R02",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S09:R02",
+      "condition": "!flags.seen_S09_R02",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "宽阔的汉白玉演武场布满深深剑痕，几根倒塌的石柱上缠满翠绿带刺的发光古藤。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "这里是我从前每日晨起挥剑三千次的地方。方兄，你还记得当年咱俩在这块演武石上险些拼个你死我活吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "怎么会忘！那时候看你一脸冰山臭屁样我就手痒，谁能想到如今咱俩居然一起在老城夜市撸烤串、躲交警呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "咳……闯红灯一事方兄切莫再提。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈，果然男人之间的友谊都是打出来的！看石台中央，那头苍青木龙就是角木蛟吧？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "它身上的戾气尚未散尽，慕兄如今剑心通明，定能唤醒它的神智。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "收服角木蛟就能解锁「定力」真言——免疫一切负面异常，打后期BOSS神技啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "做好木属性抗性准备，随时可以上前切磋安抚。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "走，帮慕兄再续前缘！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "演武场古树枝叶沙沙作响，青龙星芒在落叶间悄然闪烁。"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S09_R02",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S09_R03",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S09:R03",
+      "condition": "!flags.seen_S09_R03",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "穿过演武场暗门，一座布满四象青铜浮雕的静谧密室呈现在眼前，石壁上仍留着历代掌门刻下的星象推演图。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "老玩家DNA动了！！第一部里为了进这间密室拿青龙套装，我可是跑断了腿解四象机关！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "原来这儿就是传说中的青龙孟章遗匣所在地？！这密室连防火墙都没有，全靠物理暗格和上古符文锁！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "密室中央的青铜遗匣被星隙守卫封存，唯有实力获得青龙认可者方可开启。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "那还等什么？把守卫打服，给全队换上顶级青龙神君套装！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "小心室内的毒气陷阱痕迹，好在如今已被星尘净化得七七八八。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "青龙主东方生发与迅捷，正合天哥与见微的凌厉身法。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "太好了，有空立刻开匣拿神装！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "青铜遗匣感应到索星石的靠近，发出清越悠长的龙吟轻响。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "东方苍龙出品，必属精品！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S09_R03",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S09_R04",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S09:R04",
+      "condition": "!flags.seen_S09_R04",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "紫色山花漫山遍野，石阶蜿蜒通向清幽峻峭的绝情谷。谷口石碑上「绝情断念」四字已被藤蔓温柔覆去半边。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "虽说叫绝情谷，可我认识的绝情谷人——仇月岚谷主和王若离师姐——明明是全星辰界最重情重义的！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "方兄所言甚是……若离嘴上总嫌在下木讷，实则事事细心周全。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哟哟哟，铁树开花的慕大侠一提到王师姐耳朵尖就红透啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "谷主姐姐当年亦对娘亲多有照拂。如今她为轩明子前辈奔走百年，这一次我们一定要在鄷都帮她圆梦。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "顺着长道往里走就是绝情谷旧庭，前面山风里飘着一股淡淡的草药清香——跟王师姐夜市奶茶一个味儿！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "看来绝情谷的秘制草药配方，放在现世卖奶茶简直是降维打击。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "走，进谷里瞧瞧有没有故人留下的信物和秘藏！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "山花随风落满青石道，远处传来清脆的溪水叮咚声。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "诸位请随我来。"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S09_R04",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S09_R05",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S09:R05",
+      "condition": "!flags.seen_S09_R05",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "清雅竹楼环绕着一池碧水，庭院石桌上静静摆着一壶未冷的清茶与一块刻着豪迈字迹的石碑。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "咦？石碑上写着「吕林、陆小凤留字：若方兄弟重返故界，可于此地挑战白虎监兵之试，莫负当年饮酒之约」！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太有心了吧！哪怕跨越两部时光，旧友们留下的情分依然暖烘烘的！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "而且白虎神君神甲加超高物攻和暴击，给方天涯或慕云峰穿上简直一刀一个小朋友！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "庭院清静安全，正好适合在此整备行装，再向玄阴雪峰进发。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "检查好背包里的丹药与星宿AP，玄阴山顶可还有归墟跨界追兵潜伏着呢。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "绝情谷旧庭虽空，却处处可见若离往日打理花草的巧思……待战事平息，我愿陪她常回此处小住。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "慕兄这波觉悟满分！回头我一定帮你在王师姐面前美言几句！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "竹影摇曳，池中锦鲤跃出水面激起一圈圈微光涟漪。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "走啦，去玄阴雪峰拜见胡伯母吧！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S09_R05",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S10_R01",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S10:R01",
+      "condition": "!flags.seen_S10_R01",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "踏入玄阴雪峰古道，鹅毛大雪纷扬漫天，晶莹冰棱悬在松枝之间，脚下积雪发出咯吱咯吱的脆响。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "嘶——好冷！！早知道穿羽绒服再跨星门了！你们修仙的都不怕零下二十度吗？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "呵呵，阿远别抖了，我用九尾狐火替你凝一道暖身灵盾吧。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哇塞瞬间26度恒温空调房！！惜雨姐你是全队最贴心的活体暖气！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "玄阴雪峰……我模模糊糊记得，第一部里我曾在这里险些被禁制吞噬。可现在再走这条雪道，只觉得风雪清冽，一点都不怕了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "因为现在不仅有我，还有惜雨、阿远、慕兄和苏姐一起踩着雪往前走啊！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "前方红衣旧亭似有淡淡月华流转，山顶望月台便是胡清凝前辈所在。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "雪地中有归墟投下的寒冰侦察傀儡巡逻，大家注意防滑与抗冰冻。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "向雪峰山顶进发！顺便带好给胡伯母准备的《甄嬛传》平板！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "电量100%，外加两块两万毫安充电宝，保证岳母大人追剧不断电！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S10_R01",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S10_R02",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S10:R02",
+      "condition": "!flags.seen_S10_R02",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "积雪覆盖的朱红八角亭独立崖边，一盏琉璃宫灯在风雪中静静摇曳，映照着廊柱上淡淡的月牙浮雕。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "这里便是爹爹苏星澜与娘亲初遇的地方。当年娘亲一身红衣立于亭中，爹爹却穿着格格不入的现世风衣误闯雪峰，还差点滑进雪坑里。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "噗……听起来确实像我大伯能干出来的事。他从小做物理实验就经常走路看星星踩进花坛。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "亭子里站着一位穿典雅红黑汉服的小姐姐——身上散发着东方苍龙宿心月狐的气息呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "心月狐姐姐对清凝伯母一片赤诚，有空一定要陪她重走记忆廊、请她归队（SQ08）！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "记忆廊尽头的风景绝美，抬头就能看见现世江海市与星辰界重叠的双重银河。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "情之一字，跨越两界仍炽热如初，令人动容。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "继续往上就是玄阴山顶望月台了，走吧！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "风雪拂过朱红亭檐，铃铛轻响仿佛吟唱着跨越千年的柔情旧事。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "娘亲，惜雨回来看您了。"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S10_R02",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S10_R03",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S10:R03",
+      "condition": "!flags.seen_S10_R03",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "玄阴山顶云海辽阔，巨大满月仿佛触手可及。望月台尽头，胡清凝与仇月岚正迎风而立，空中却隐隐响起刺耳的金属推进器轰鸣！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "胡伯母和仇谷主就在前面！不过天上那团黑影……怎么看着像一台装了仙界八卦炉的巨型变形金刚？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "我靠，西王母居然把归墟重工的战斗机甲空投到修仙界来了？！画风严重串台啊喂！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "而且机甲后面被追得满天飞的那条金龙不就是<term id=\"GL_EAST_QINGLONG\">亢金龙</term>大哥吗？！快上去救龙！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "竟敢追杀到玄阴雪峰来——全员迎战，护住娘亲与亢金龙！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "见岳母顺便拆机甲，方天涯你今天表现机会来了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "看我露一手！全员冲上望月台！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "机甲护盾偏金与雷属性，记得多用火系与破盾技能打断它的星轨炮蓄力。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "随我上台护驾！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "凛冽山风骤然化作滚烫热浪，一场跨越古今科技的雪巅激战一触即发！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S10_R03",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S10_R04",
+    "chapter": "M09",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S10:R04",
+      "condition": "!flags.seen_S10_R04",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "九尾狐祠深处的冰晶雪洞温暖如春，九盏千年狐火灯沿着洞壁排开，照亮壁画上九尾狐族与星宿共舞的古老传说。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "这里是我幼时修习凤鸣古琴的地方。壁画上记载着二十八星宿最初并非天庭奴仆，而是守护四方星海的自由灵神。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "原来如此！是后来西王母和旧天庭用严苛戒律把星宿圈禁起来当工具人，才害得星海越来越死气沉沉！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "怪不得星宿们掉进江海市之后，烤串的烤串、写代码的写代码、开密室的开密室，个个比在天上开心一万倍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "这叫「释放核心生产力，回归自由市场与人文关怀」——写进毕业论文绝对拿高分！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "雪洞深处还留着九尾狐王胡翌晨当年收藏的星辰灵材与宝箱，清凝伯母特意嘱咐我们尽管取用备战瑶池。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "狐王大义，我等定拼死救其脱离瑶池樊笼！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "外祖父，请再坚持几日，惜雨马上就带大家来接您回家。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "九盏狐火齐齐轻轻跳动，仿佛回应着少女坚定的誓言。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "检查完补给箱就准备返回现世，向云海超算数据中心发起总攻吧！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S10_R04",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S11_R02",
+    "chapter": "M13",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S11:R02",
+      "condition": "!flags.seen_S11_R02",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "幽蓝雾气笼罩着波澜微兴的忘川河，一排排装有LED电子航显牌的青灯木船正有序停靠在智能闸机旁。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "忘川渡船居然还支持「阴德积分优先登船」和「扫码购票」……地府的产品经理生前绝对在大厂卷过十年！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仇月岚",
+        "portrait": "npc_qiuyuelan",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "莫看这些新奇器物，忘川渡口最深处仍保留着古时渡魂的温情——你看河畔那块留影石，专门用来封存先人临行前给亲友的最后一眼。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "师父……我感觉到那块石碑在呼唤我……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "走吧青儿，我陪你去看看。前面闸口还站着一位打哈欠的北方玄武守渡官，待会儿正好请她替咱们开内部通道。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "女土蝠生性洒脱爱摸鱼，绝非死忠西王母之辈，好好沟通便能事半功倍。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "实在不行就帮她合法制造一点「工伤调休」理由，打工人何苦为难打工人。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "苏姑娘此计甚妙，甚合兵法「攻心为上」之道！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "忘川水拍打着青石渡口，一盏温暖的青灯缓缓漂向叶婉青脚边。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嗯，我们过去吧。"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S11_R02",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S11_R03",
+    "chapter": "M13",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S11:R03",
+      "condition": "!flags.seen_S11_R03",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "横跨忘川的古老奈何桥头，竟挂起了一块潮流国风霓虹灯牌：「孟婆茶研社 · 忘忧生椰拿铁第二杯半价（活人禁饮）」。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈救命啊！！连孟婆汤都进化成新中式茶饮品牌了，还贴心标注「去冰/少糖/保留前任联系方式需加5功德」？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太有梗了吧！！可惜标了活人禁饮，不然我真想尝尝杨枝甘露味忘忧汤是什么口感！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "千万别尝叶姐！！喝完要是把咱们打BOSS的连携按键忘光了，天星岩咱就团灭了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "过了奈何桥便是轮回SQL档案库与阎罗议事殿。我感觉到父亲的气息就在档案库更深处的封印室里。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "大伯和轩明子前辈就在前面。大家保持警惕，太白稽核官肯定在死档区布了重兵。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仇月岚",
+        "portrait": "npc_qiuyuelan",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "百年寻觅，只差这最后几步了……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "谷主放心，今日无论谁挡在桥头，慕某定一剑开路！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "桥下忘川水映出桥上七道坚定背影，电子叫号机的播报声在雾中显得莫名温暖。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "走，过奈何桥，进轮回档案库！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S11_R03",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S11_R04",
+    "chapter": "M14",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S11:R04",
+      "condition": "!flags.seen_S11_R04",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "高耸入云的檀木玉简架与闪着蓝光的数据库服务器并行排列，一条戴厚眼镜的水蓝书虫星宿正急得用尾巴狂敲键盘。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哇塞！！把千年纸质生死簿迁移到分布式关系型数据库里，这位星宿老哥绝对是工程界奇才！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "那就是最后一位南方朱雀宿<term id=\"GL_SOUTH_ZHUQUE\">轸水蚓</term>！帮它修好被太白稽核官搞乱的数据库索引（SQ12），二十八星宿就能全部开放收齐啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "若能集齐二十八宿同耀星空，天星岩之战必能彻底扭转乾坤！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "各位，集齐28星宿可是开启真结局5~8的硬条件哦——有空顺手把轸水蚓救下来，绝对血赚！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "档案库最里面通往阎罗议事殿与死档封印室，先帮书虫还是先救大伯都可以，随时能回来。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "此地档案关乎三界众生轮回，切莫在战斗中波及玉简架。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "放心，我打怪精准单点，绝不误删生产库！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "机架间飘过几行泛金的SQL查询日志，轸水蚓焦急的嘀咕声清晰可闻。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "走，既修数据库，也救故人魂！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S11_R04",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S11_R05",
+    "chapter": "M14",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S11:R05",
+      "condition": "!flags.seen_S11_R05",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "巍峨庄严的阎罗议事殿内，红木公案上堆着两座山一样的电子审批平板，几名判官正戴着防蓝光眼镜飞速审核投胎工单。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "店员",
+        "portrait": "npc_clerk",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "咳咳，阎罗王大人已经提前批过条子了：西王母派来的太白稽核官非法占用本殿地下死档封印室，属于严重违章搭建，诸位大侠进去拆违建本殿绝不阻拦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈阎王爷太懂事了！！居然把太白稽核官定性成「违章搭建」！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "有地府官方背书，这波我们师出有名，拆起来毫无心理负担。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "爹爹的残魂就在下一扇石门之后……十八年来，我终于能亲眼见一见父亲的模样了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "别紧张惜雨，我握着你的手呢。苏姐也在，咱们一起去见苏伯伯和轩明子前辈。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仇月岚",
+        "portrait": "npc_qiuyuelan",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "恩公们，此去若能解开百年锁链，月岚来生结草衔环以报。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "老掌门，弟子慕云峰来了！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "大殿深处的青铜封印门轰隆开启，微弱却温暖的桃花光晕自门缝逸散而出。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "全员整装，步入幽冥死档封印室！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S11_R05",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S11_R06",
+    "chapter": "M14",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S11:R06",
+      "condition": "!flags.seen_S11_R06",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "寒玉铸就的死档封印室正中，两道金色锁链死死缚住两道温和却不屈的魂影，前方的鎏金太白稽核官正冷冷转动审判轮盘。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "大伯就在后面！！绝不允许这台冰冷的天庭删档机器再碰他一根毫毛！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "凤鸣琴已弦满——敢囚禁我父亲与轩明子前辈，今日定叫你魂飞魄散！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "警告：太白稽核官实体会驱散我方全部增益并重铸无限法典护盾！记得多用异常状态和破盾合击压制它！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "休要啰嗦！看我一剑劈断这狗屁锁链！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "六人满编、星宿齐备——打赢这场，送二位前辈干干净净迎桃花！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "上吧！！斩碎不公枷锁！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "金色锁链在众人的气势震荡下嗡嗡作响，轩明子与苏星澜缓缓抬起头，露出了跨越漫长岁月的欣慰微笑。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "轩明子",
+        "portrait": "npc_xuanmingzi",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "……方小友、云峰，你们真的来了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏星澜",
+        "portrait": "npc_suxinglan",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "好闺女，好侄女，别哭——先教训教训这个抢我地盘的官僚铁疙瘩！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S11_R06",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S12_R02",
+    "chapter": "M15",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S12:R02",
+      "condition": "!flags.seen_S12_R02",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "星轨电梯稳稳停靠在通天阁二层。古朴青铜砖墙与炽烈红金霓虹光管交织，漫天朱雀火羽在长廊中缓缓飘落。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "此处乃南方朱雀护阁大阵所在。若已收服南方七宿，长廊火焰非但不会灼伤我等，反而会化作温暖祝福。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "星日马",
+        "portrait": "xx_xx19",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "星君大人放心！朱雀炎廊原本是咱们兄弟七个值班的地盘，今天咱们自己给自己开VIP绿灯！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈监守自盗的感觉真爽！对了，走廊东侧暗门后面好像藏着「朱雀陵光浴火祭坛」（SQ22），待会儿别忘了进去锻一套朱雀终极神甲！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "而且电梯随时能一键传回老城夜市补血买药，这登塔体验比第一部人性化一万倍！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "不过电梯能量每上一层都需要清一波守卫解锁闸机，正好刷点高级经验和素材。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "炎气灼人，注意火抗护盾，稳步向三层推进！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "走吧，让天庭看看什么叫专业拆塔团队。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "朱雀雕像双目亮起赤红星光，为众人照亮通往三层的星轨阶梯。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "冲向三层玄武冰阶！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S12_R02",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S12_R03",
+    "chapter": "M15",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S12:R03",
+      "condition": "!flags.seen_S12_R03",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "通天阁三层骤然化作冰晶蓝与赛博紫交错的寒霜长阶，玄武龟蛇星图在透明玻璃地板下缓缓旋转。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "壁水貐",
+        "portrait": "xx_xx22",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "……这里是北方玄武的防线，以前我最喜欢蹲在角落冰柱后面戴耳机听歌……现在大家放心往前走，寒气伤不到你们的。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "有虚日鼠和壁水貐两位内部员工带路，连三层的防盗激光网都直接改成了欢迎光临霓虹字！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "噗，天庭安保系统要是知道自家二十八宿全成了咱们的带路党，估计气得芯片都要烧冒烟了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "下一层就是「四层·初代镜廊」。根据苏大伯留下的笔记，那里会映照出挑战者内心最深的过往执念。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "不管是第一部的老执念还是遗憾，咱们早就一起跨过去了。走，上去会会镜子里的老朋友！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嗯，天哥、青儿，我们并肩踏上去吧。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "冰阶湿滑，我走最前探路！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "电梯指示灯稳步跳向数字「4」，古风编钟声与现代电子音交融出一曲激昂序章。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "四层初代镜廊，我们来了！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S12_R03",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S12_R04",
+    "chapter": "M15",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S12:R04",
+      "condition": "!flags.seen_S12_R04",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "整层塔殿由十二面高耸入云的古铜水镜围成，镜面上隐约浮现2012年经典像素风与手绘风的无崖山、四方镇与华夏镇光影。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "……真怀念啊。从无崖观后山出发，一路走到四方镇、道德宗、绝情谷、玄阴山，再登上旧通天阁……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "老玩家看到这面镜子肯定瞬间泪目吧！不过新玩家也能一眼看懂——那是我们曾经走过的起点，而现在，我们要把故事续写得比从前更盛大、更圆满！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "镜中映出的昔日之影正在五层穹顶前等待考校。天哥，青儿，让我们一起向过去的迷茫挥手告别吧。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "顺便一提，四层镜廊里藏着好几个高阶星隙宝箱，开启星瞳扫一圈再去五层决战！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "记住，面对昔日三人镜像时，他们擅长经典连携爆发，先破盾打断合击节奏就能轻松掌控全场。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "看到你们三人如今如此默契从容，慕某亦深感欣慰！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "整装完毕，直登五层穹顶星梯！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "十二面古镜齐齐绽放温柔金光，仿佛在向跨越十余年时光的旅人们致敬。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "走咯！打穿穹顶，杀进南天门！！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S12_R04",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S12_R05",
+    "chapter": "M15",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S12:R05",
+      "condition": "!flags.seen_S12_R05",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "五层穹顶之上，星云如瀑倾泻！巨大的星轨门户后方已是仙界南天门，而门前矗立着昔日之影与威严的穹顶星傀！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "终于站到通天阁最顶端了！这一次没人孤军奋战，也没人被迫二选一！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "六人齐心，星宿满阵——先过昔日镜像，再碎穹顶守卫！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "另有一道隐秘星梯通往顶层之外的「无尽星宿试炼塔」，据说那里藏着连天道都无法预测的神秘开发者彩蛋挑战。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哇塞！！那是二叔老陆留下的硬核终局彩蛋房（SQ28）！等咱们等级够高了一定要来挑战一把！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "眼下先专注突破南天门入口，九尾狐王还在瑶池等着我们去救！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "剑锋所指，穹顶洞开！上吧！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "星梯两侧二十八盏星灯轰然点亮，照彻苍穹。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "逆登通天阁，最终突破开始！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "全员冲锋！！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S12_R05",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S12_R06",
+    "chapter": "SQ28",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S12:R06",
+      "condition": "!flags.seen_S12_R06",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "踏入云端之外的隐秘试炼空间，四周漂浮着发光的绿色代码瀑布、2012年老式手机按键轮廓与二十八星宿全息星盘。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧槽！！这里根本就是《星辰劫》的开发者后台测试房间！！连地板贴图上都印着「TODO: Fix Bug #25」！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈太会玩梗了吧！看正前方那台发光电竞椅上坐着的大叔——居然是老陆本尊的终极试炼投影！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "据说这是全游戏最高难度的硬核策略挑战BOSS（Lv.110+推荐），想拿终极神话秘宝「未定义核心」就必须真刀真枪打赢老陆！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "切记备齐九转回生丹、星海甘露与四神君神装，善用阵前换人与破势打断，方可万无一失。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "把开发者本尊都打到回滚代码——听起来就让人热血沸腾。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "既为至高武道与智谋之试炼，慕某求之不得！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "随时准备好就上前接受开发者老陆的终极挑战吧！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "机械键盘敲击声如雷鸣回荡在星海之间，终极彩蛋战蓄势待发。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "老陆",
+        "portrait": "npc_laolu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嘿嘿，敢来踢开发者的馆，先接住我的线上热更补丁再说！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S12_R06",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S13_R02",
+    "chapter": "M16",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S13:R02",
+      "condition": "!flags.seen_S13_R02",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "传说中云霞缭绕的瑶池蟠桃园，竟被西王母改造成了一排排惨白刺眼的标准化恒温玻璃冷链大棚，每颗蟠桃都贴着条形码与灵能纯度等级标签。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "……大闹天宫的齐天大圣要是看见蟠桃园变成了无尘标准化流水线大棚，估计当场气得把金箍棒折成两截。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "室火猪",
+        "portrait": "xx_xx16",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "难怪天上蟠桃干巴巴一点桃味都没有！！全是用工业营养液催熟的标准化果子，连老城夜市三块钱一斤的水蜜桃都比不上！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "连桃树都不许歪着长枝丫、不许招一只蜜蜂……这就是西王母和旧天庭引以为傲的「绝对秩序」吗？真让人窒息。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "外祖父当年最爱在自然山野间品茶赏桃，西王母却把万物都装进冰冷玻璃罩里。今天我们一定要砸开这些枷锁！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "穿过前方巡天审计署和西玄山残宴台，便能直入瑶池禁殿！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "顺手把冷链园里的特供宝箱全打包带走，就当替天庭报销咱们一路的差旅费了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "善！取敌之粮以养义师，兵家常理。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "冷链大棚的自动喷淋发出单调机械音，一行人坚定地向禁殿深处大步迈进。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "走，下一站去帮斗木獬查封巡天审计署！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S13_R02",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S13_R03",
+    "chapter": "M16",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S13:R03",
+      "condition": "!flags.seen_S13_R03",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "金碧辉煌却鸦雀无声的巡天审计署长廊里，无数漂浮的玉简印章正机械地盖着「驳回」「合规」「待复核」的红戳。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "可恶！！这帮吃里扒外的老同事！当年本座在任时三令五申严禁挪用星宿经费，他们倒好，背着我给西王母批了八千万颗星石建归墟大厦！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "别急斗总监，我已经把整条走廊的财务云盘全打包备份了，等打完西王母直接全三界公示。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "哈哈哈哈仙界反腐第一大案现场直播！比打怪还解气！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "走廊里守备的巡天金甲卫等级都很高，大家小心应对，多用破盾与四象共鸣清场。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "没关系，正好给全队练练手热热身，把连携槽攒满带进瑶池禁殿！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "前面便是西玄山残宴台，也是我父亲与母亲当年最后一次共饮的旧地。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "全员整肃衣甲，继续推进！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "长廊两侧的玉简纷纷炸裂化作金粉，巡天审计署的官僚高墙在众人脚下土崩瓦解。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "斗木獬",
+        "portrait": "xx_xx18",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "痛快！！法治之光永存！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S13_R03",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S13_R04",
+    "chapter": "M16",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S13:R04",
+      "condition": "!flags.seen_S13_R04",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "云雾缭绕的玉石露台上，几张倾覆的玉桌仍保留着百年前那场惨烈仙宴的剑痕，远方瑶池禁殿的金顶在雷云中若隐若现。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "娘亲曾说，当年西王母就是在这座露台上设下鸿门宴，逼迫爹爹交出星君印信、又以九尾狐族相威胁。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "十八年前的债，今天我们替苏前辈、替胡伯母、也替九尾狐王连本带利讨回来！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "留意石柱阴影——如果我们在M11饶恕了凌霜华，她此刻应该就在残宴台等候我们接应青鸾一族脱困（SQ27）！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "太好了！救下青鸾一族既能还她们自由，又能拿到瑶池秘道内应支援，一举两得！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "露台尽头连接青鸾秘道侧廊，跨过那道门便是西王母的核心禁殿。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "提醒全员：打西王母前记得把武器强化到高阶、带足驱散丹禁的净灵技能或驱风丸！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "收到！西王母最爱贴「丹禁」不让吃药，咱有方天涯霸王喝和治疗技能，根本不怕她！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "狂风吹散百年残尘，青色星辉照亮通往瑶池禁殿的最后征途。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "外祖父，我们来了！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S13_R04",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S14_R01",
+    "chapter": "M16",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S14:R01",
+      "condition": "!flags.seen_S14_R01",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "雕满青鸾展翅浮雕的幽深秘道绕过了正面千军万马，柔润青光沿着玉石阶梯一路延伸至瑶池前殿。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "这条青鸾秘道真宽敞安静，省去了硬闯十重天兵大阵的麻烦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "凌霜华在职场里虽然苛刻，但做人确实讲信用。连前殿的防御机关开关都替我们画好了红圈标注。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "所以说嘛，与其一味把对手赶尽杀绝，有时候给身不由己的人留一条生路，反倒会换来最关键的盟友。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "穿过前方瑶池玉座前殿，就能直接杀入囚禁外祖父的星辰牢笼禁殿。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "秘道虽隐蔽，仍有西王母亲卫巡查，切莫掉以轻心。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "全员蓝量血量拉满，随时准备大闹瑶池！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "前殿方向隐约传来西王母冰冷威严的训斥声与锁链撞击声。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "听见那锁链声我就来气——加速前进！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "今晚这顿蟠桃宴，咱们免费替她砸个干净！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S14_R01",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S14_R02",
+    "chapter": "M16",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S14:R02",
+      "condition": "!flags.seen_S14_R02",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "瑶池玉座前殿广袤宏伟，十二根盘龙金柱倒映在如镜碧池之中，空气中弥漫着令人压抑的绝对威压。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "再往前推开那扇星辰玉门，就是星辰牢笼禁殿！外祖父就在里面！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "胡清凝伯母和王若离师姐已经把外围天兵全牵制住了，接下来西王母就交给我们六人彻底解决！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "大家最后检查一遍四象阵眼、真言装配和装备耐久——不对，本作武器零耐久损耗，只要看准血蓝和丹药就行！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "顺便一提，西王母两阶段切换时会召唤堕落仙将并附加「丹禁」与反伤结界，记得用惜雨的《惊神咒》或见微的《绝对审计》驱散她身上的反伤！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "专业审计驱散，专治各种花里胡哨的BOSS增益。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "重剑在手，护诸位直捣玉座！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "玉门缓缓震开，刺目金霞与九尾狐火自禁殿深处轰然迸发！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "大闹瑶池，正式开场！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "西王母，出来受审吧！！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S14_R02",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S14_R03",
+    "chapter": "M16",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S14:R03",
+      "condition": "!flags.seen_S14_R03",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "穹顶星阵倒悬，九道炽金锁链紧紧缚住白发九尾狐王胡翌晨；昆仑玉座之上，西王母冷冷俯视着闯入禁殿的六位少年少女。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "外祖父！！我们一定马上斩断这些星锁！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "西王母，你的《天书OS》废了，归墟大厦垮了，二十八星宿也全站到我们这边了——今天就彻底清算两代新仇旧恨！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "别废话了老妖婆，接招吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "顺便替大伯苏星澜，讨回十八年前那笔血账！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "六人同心，战意已至巅峰！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "全员连携槽准备爆发，掀翻昆仑玉座！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "玉座周围爆发出漫天金色华盖光幕，一场决定两界命运的巅峰决战轰然打响！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "西王母",
+        "portrait": "npc_queen",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "狂妄蝼蚁！就让你们葬身于昆仑天罚之下！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "谁葬身还不一定呢——上！！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S14_R03",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S15_R01",
+    "chapter": "M17",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S15:R01",
+      "condition": "!flags.seen_S15_R01",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "走出瑶池，天地豁然开朗——脚下是一条流淌着亿万星尘的浩瀚银河古渡口，远方云巅之上，古老而苍凉的星宿宫与天星岩静静悬浮。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "终于走回这里了……第一部的终点，也是第二部真正的终章舞台。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "抬头看星空，东方青龙、西方白虎、南方朱雀、北方玄武的星芒全都在往天星岩汇聚呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "因为这一次，二十八星宿不再是冷冰冰的星宫仆从，而是带着现世的欢笑、烤串香和自由意志一同奔赴而来的伙伴。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "家人们，我手机虽然在天界彻底没基站了，但本地离线录屏全程开着——这波天星岩辩道必须载入史册！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "提醒大家：星河渡口保留了返回现世的星轨传送锚点！如果28星宿还没收齐、或者个人支线还没做完，随时可以传回去补齐再打终战，绝无封路遗憾！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "如此甚好！既无后顾之忧，便让我等以最强之姿踏上星宿宫废殿！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "全员齐步，迈向三千年的最终答案！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "星河涟漪轻轻托起六人的脚步，每一步都在银河水面荡开金蓝交织的璀璨星火。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "冲鸭！！二十八宿全员在天星岩顶给你们压阵！！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S15_R01",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S15_R02",
+    "chapter": "M17",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S15:R02",
+      "condition": "!flags.seen_S15_R02",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "昔日辉煌威严的星宿宫如今柱断瓦残——正是胡惜雨辞职下凡前亲手掀翻星辰大阵留下的壮观战场！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧槽！！惜雨姐你那天辞职的动静也太大了吧？！整座大殿顶棚都被你用凤鸣琴掀飞到平流层去了！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "blush",
+        "side": "RIGHT",
+        "text": "咳……当时情况紧急，若不彻底震碎主阵眼，二十八位星宿便无法全数平安坠入江海市。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈哈干得漂亮！那张拍在残破案头上的「辞职信」居然还插着一根凤鸣琴弦压着呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "我看看上面写着啥——「天庭无双休、克扣自由、强迫相离，此星君之位恕不奉陪，违约金请找天道自结。——胡惜雨绝笔」！太飒了吧！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "字迹工整、理由充分、程序合规，斗木獬看了都要给满分。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "走吧，穿过废殿后门便是「天星岩星海栈道」，仙帝已在前方静候。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "废殿残壁间仍有二十八道残存星辉轻轻共鸣，仿佛在为旧时代的枷锁送行。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "这里曾囚禁了苏星澜前辈三千年，也曾困住惜雨……今天之后，再也不会有人被锁在这座孤宫里了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "嗯，我们向前走，再也不回头。"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S15_R02",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S15_R03",
+    "chapter": "M17",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S15:R03",
+      "condition": "!flags.seen_S15_R03",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "漫长而壮美的透明星海栈道横贯苍穹，脚下是缓缓旋转的银河星涡，尽头便是屹立十万年的《天道之书》核心台。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "走过这段栈道，就是最终决战了。趁着最后这几十步，大家还有什么想说的话吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "说句矫情的——大三开学那天我以为这辈子最刺激的事就是抢课和通宵改Bug，谢谢你方天涯，带我过了一趟全宇宙最牛逼的青春！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "昔年慕某孤傲偏执，若非遇上方兄与诸位挚友，绝无今日之剑心通明。此战过后，绝情奶茶铺不醉不归！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "我原本以为自己是独自背负家族秘密的孤狼，现在才明白，有你们这群不按套路出牌的伙伴并肩，连天道都敢审计。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "话不多说——打完仙帝赶紧回学校准备答辩，顺便欠我的十串糖葫芦一串都不能少！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "天哥，青儿，阿远，慕兄，见微——能与诸位同登天星岩，是惜雨三生有幸。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "好！！那咱们就去给活了十万年的仙帝老前辈，上一堂最热血、最吵闹、最不讲道理的人间公开课！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "六道身影并肩踏过栈道尽头，漫天星辰齐齐为之闪耀！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "二十八星宿全员就位！！天星岩最终决战，点火开干！！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S15_R03",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S15_R04",
+    "chapter": "M17",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S15:R04",
+      "condition": "!flags.seen_S15_R04",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "宏伟无垠的天星岩核心台上，高耸入云的《天道之书》巨石散发着冷冽金光，日月双曜在仙帝身后缓缓轮转。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "仙帝",
+        "portrait": "npc_emperor",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "方天涯，你带着二十八星宿与这群凡人少年站到了朕面前。上前吧，以你们的全部信念与实力，向天道发起最终辩论！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "各位，终极BOSS战（一阶段日月双曜 + 二阶段无极天书 + 满足条件开启隐藏三阶段归寂之源）就在眼前！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "战术备忘：仙帝一阶段每三回合切换物理/法术免疫，善用「换人(免耗)」让物理与法系主力交替输出！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "全员装备、真言、四象共鸣、回血回蓝丹药确认无误——出发！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "这一次，由我们自己执笔，重写星辰劫的结局！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "琴弦已震，星火永燃！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "太素重剑，护道破天！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "苍穹之下，二十八道星芒化作璀璨光柱垂落祭坛。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "来吧，仙帝——让我们见证，星落凡尘！！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S15_R04",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "EXPLORE_S15_R05",
+    "chapter": "M17",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S15:R05",
+      "condition": "!flags.seen_S15_R05",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "柔和温暖的晨光铺满归途光廊，光廊一端连着焕然一新的浩瀚星空，另一端映出江海大学银杏大道与老城夜市的万家灯火。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "微风吹过来了……闻得到现世的桂花香、烤面筋香，还有清晨的阳光味。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "兜兜转转两界三千年，果然还是烟火滚烫的人间最让人舍不得离开呀。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "天哥，青儿，你看那片星海——它不再高高在上地俯视人间，而是化作繁星温柔地照亮每一条归家小路。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "顺便一提，这间光廊还藏着几只开发者悄悄放的纪念宝箱，走之前别忘了全打开留作纪念哦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "归途漫长而自由，再没有任何剧本能框住我们的明天。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "慕云峰",
+        "portrait": "hero_muyunfeng",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "诸位，回家吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "回江海市开庆功宴咯！！本群主今天要喝十瓶胡萝卜能量棒！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "星光洒落肩头，笑声沿着光廊一路回荡向崭新的清晨。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "出发——奔赴我们未定义的新生活！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "seen_S15_R05",
+        "boolValue": true
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  }
+]

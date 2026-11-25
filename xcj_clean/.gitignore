@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+**/build/
+**/.gradle/
+local.properties
+*.iml
+*.apk
+*.ipa
+*.xcarchive/
+XCJ_iOS/XCJ.xcodeproj/
+XCJ_iOS/Resources/WebApp/assets/
+XCJ_iOS/Resources/WebApp/js/xcj-game*
+tools/
+apk_decoded/
+assets_clean/

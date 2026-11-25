@@ -1,0 +1,2 @@
+-keep class com.GameMIDLet { *; }
+-keep class com.cwa.xcj.fxsd.XCJActivity { *; }

@@ -1,0 +1,1835 @@
+[
+  {
+    "scriptId": "S00_M00_PROLOGUE_START",
+    "chapter": "M00",
+    "trigger": {
+      "type": "AUTO_ENTER",
+      "roomId": "S00:R01",
+      "condition": "quest.M00.stage == 1 && !flags.prologue_woke",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_03_remembrance"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "序章 · 梦醒十点",
+        "bannerSubtitle": "满级大号返厂，但早八不放过我"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "无垠星海在黑暗中翻涌，一道金光织就的天庭诏书横贯云巅，将怀抱古琴的红袖少女缓缓卷向穹顶深处。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "？？？",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "天哥……别忘了星辰宫的约定……还有，把<em c=\"gold\">二十八星宿</em>全部找回来……",
+        "glossaryTags": [
+          "GL_XINGJUN"
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "？？？",
+        "portrait": "hero_xiyu",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "莫信西王母的甜言蜜语，莫签天道的安稳契约……这一次，别再让剧本替我们做决定了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "惜雨！等等——把你手给我！别被这破天道带走！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "指尖只差半寸便能触及那截微凉的衣袖，星海却骤然坍塌——一首震碎耳膜的魔性DJ版《好运来》闹钟铃声轰然劈碎梦境！"
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_0"
+      },
+      {
+        "op": "CAM_SHAKE",
+        "intensity": 10,
+        "durationMs": 350
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_campus_morning"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "咚——！一声巨响，江海大学男生宿舍404室尘土飞扬。方天涯从一米八高的上铺精准空翻落地，左手掐剑诀，右手摸向空气。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "可惜空气里没有飞剑，只有半箱陆知远藏在床底下防室友偷吃的老坛酸菜面。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧槽！我的老腰！怎么又从床上摔下来了？这个习惯从第一部……咳，从大一改到大三怎么还改不掉！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "方大侠早安。今天这记「平沙落雁式」落地角度非常标准，就是赔我两桶酸菜面谢谢。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "陆知远！你大爷的都几点了怎么不叫我起床？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "七点四十八。哦，顺便温馨提示一下，今天早八第一节课是计算机学院四大名捕之首——<em c=\"gold\">徐教授</em>的《数据结构》。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "七点四十八？！徐教授点名那是必中因果律技能，连<term id=\"GL_MANTRA\">定力真言</term>都免疫不了的！兄弟你眼睁睁看我挂科，三年宿舍情分就这么碎了？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "冤枉啊哥们！我喊了你三遍！第一遍你迷迷糊糊喊「房日兔别偷喝我可乐」，第二遍你抓着被角喊「轩明子受死」，第三遍你眼角还挂着泪喊什么「惜雨青儿」……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "我说天涯，你两周前通宵打完那个<term id=\"GL_LEGACY_2012\">2012年古董单机《星辰劫》</term>之后，电子阳痿加戒断反应是不是太重了点？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "……是啊，连我从小戴到大的那块玉石项链都莫名其妙不见了。算了，梦里御剑飞升再牛逼，也抵不过挂科重修——穿鞋！开溜！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "对了，顺手帮你把桌角那把29块9包邮的黑色天堂伞塞书包了，天气预报说午后有星隙……咳，局部阵雨。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "你啥时候学会拿气象局口吻剧透的？快跑吧，再晚十秒咱俩就得在徐教授门口表演滑跪了！"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【梦境同步 · 新人零门槛】那段真实得离谱的古装穿越梦境还在眼前晃动……",
+        "options": [
+          {
+            "id": "opt_newcomer",
+            "text": "管它什么前尘旧梦，先保住大三早八学分再说！（推荐新人）",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "sync_newcomer",
+                "boolValue": true
+              },
+              {
+                "op": "ADD_STAT",
+                "key": "humanity_spark",
+                "delta": 2
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "陆知远",
+                "portrait": "hero_lu",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "这就对了！已为你开启「星辰手账」大白话词条提示——遇到看不懂的修仙名词直接点右上角气泡，三秒变老司机！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "行！就算没玩过前作，我方天涯照样能靠现世大学生的求生欲杀穿全场！"
+              }
+            ]
+          },
+          {
+            "id": "opt_end6",
+            "text": "梦里最后飞升的是惜雨，醒来后教室里重逢了叶婉青……（老玩家正史）",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "sync_legacy_end6",
+                "boolValue": true
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 2
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "wanqing",
+                "delta": 2
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "sad",
+                "side": "LEFT",
+                "text": "<thought>那不是游戏，那是真真实实发生过的星辰界。惜雨被强封星君带走，我被迫回到现代……</thought>"
+              },
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "angry",
+                "side": "LEFT",
+                "text": "<thought>这一次，我绝不会再被狗屁二选一的剧本摆布！</thought>"
+              }
+            ]
+          },
+          {
+            "id": "opt_end7",
+            "text": "奇怪，梦里我曾在无崖山陪惜雨住了五年，怎么一睁眼又回宿舍了？（老玩家平行残响）",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "sync_legacy_end7",
+                "boolValue": true
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 3
+              },
+              {
+                "op": "ADD_STAT",
+                "key": "dual_harmony",
+                "delta": 2
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "sad",
+                "side": "LEFT",
+                "text": "<thought>桃花落了五春，梦醒还是大三早八……可心口那份牵挂不会骗人。</thought>"
+              }
+            ]
+          },
+          {
+            "id": "opt_mu_echo",
+            "text": "监牢那一剑的悔恨太重了……若能重来，绝不让任何人遗憾。（杀慕线残响）",
+            "effects": [
+              {
+                "op": "SET_FLAG",
+                "key": "sync_legacy_mu",
+                "boolValue": true
+              },
+              {
+                "op": "ADD_BOND",
+                "heroId": "muyunfeng",
+                "delta": 3
+              },
+              {
+                "op": "ADD_STAT",
+                "key": "humanity_spark",
+                "delta": 2
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "<thought>若是还能再见慕云峰，这一次一定要堂堂正正与他并肩喝一顿酒。</thought>"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "prologue_woke",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M00",
+        "toStage": 2
+      },
+      {
+        "op": "NARRATOR",
+        "text": "【目标更新】走出男寝404，前往第三教学楼躲避徐教授早八点名，并调查走廊拐角的自动售货机！"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "S00_M00_CLASSROOM",
+    "chapter": "M00",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_PROF_XU",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "NARRATOR",
+        "text": "上午8:00:00整，铃声炸响的刹那，方天涯一个丝滑贴地滑铲钻进后门，精准落座倒数第二排空位。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "徐教授",
+        "portrait": "npc_xu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "方天涯！别以为你贴着地皮滑进来我就看不见！怎么，咱们计算机学院的地板是需要你每天早上亲自抛光一次吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "报告徐教授！我这是在亲身实践《数据结构》里的「边界条件极限压测」，卡在0.01秒内完成入队操作，保证零超时、零溢出！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "徐教授",
+        "portrait": "npc_xu",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "……少贫嘴。上回期中实验报告你把红黑树旋转写成了「青龙摆尾逆星阵」，这回再敢写得像修仙小说，你就直接准备明年重修吧！翻开第112页！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "全班响起压抑的闷笑。方天涯长舒一口气，刚一抬头，一张叠得方方正正的纸巾轻飘飘落在了他的课本上。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "方同学，极限入队很帅，就是右脸颊上粘了一粒脱水青菜叶，略微影响剑仙形象。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "咳咳！谢了啊叶大才女……不对，你怎么知道我刚才嘴里念叨剑仙的？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "你这两周每天进教室都像在御剑，昨天还神神秘秘塞给我一串<term id=\"GL_WUYAGUAN\">冰糖葫芦</term>，问我记不记得什么无崖观后山。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "顺便提醒一下，人文学院转过来的只是普通大学生，不是你游戏里跑出来的NPC——对了，那串糖葫芦五块钱我微信转你了，山楂再放桌肚里真要渡劫成精了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "<thought>眉眼、声线、甚至气鼓鼓哼人的小动作，跟青儿简直一模一样……可她眼神干干净净，确实不记得那些血和火。</thought>"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "<thought>也好。如果青儿能在这个没有灭门、没有禁制的世界当个无忧无虑的大学生……或许这样才是最好的吧。</thought>"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "喂，发什么呆呢？徐教授眼神锁死你了。另外，下课帮我把这摞选修表搬去一楼，抵消你上周撞翻我三分糖芋泥波波的债！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "好嘞叶老板，得令！<thought>行吧，不管在哪个世界，我都逃不过被青儿精准拿捏的命。先去走廊尽头自动售货机买瓶冰美式续命吧！</thought>"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "小声提醒：走廊拐角那台售货机刚才一直滋啦闪紫光，我怀疑它装了《天书OS》广告插件，去瞧瞧？"
+      }
+    ]
+  },
+  {
+    "scriptId": "S00_M00_VENDING_MACHINE",
+    "chapter": "M00",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "PROP_VENDING_MACHINE",
+      "condition": "!flags.metFangRiTu",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "天涯，你看校园墙没？最近那个叫<term id=\"GL_TIANSHU_OS\">《天书OS》</term>的新App火疯了，号称接入了什么东方玄学大模型，帮你一键规划抢课、保研、避开渣男，全校一半人都装了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "帮避开渣男我信，帮避开徐教授点名它行吗？算了，先投币来瓶冰美式续命……咦？这破机器怎么黑屏了？"
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_3"
+      },
+      {
+        "op": "SHADER_PULSE",
+        "effect": "STAR_RIFT_GLITCH",
+        "durationMs": 500
+      },
+      {
+        "op": "CAM_SHAKE",
+        "intensity": 9,
+        "durationMs": 350
+      },
+      {
+        "op": "NARRATOR",
+        "text": "售货机广告屏骤然扭曲，雪花噪点中蹦出古代篆文与十六进制报错：[ERROR 28: XINGXIU_PACKET_ARRIVED]！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧槽？！这自动售货机用的不是安卓工控板吗？怎么屏幕里蹦出甲骨文和堆栈溢出了？！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "哗啦一声巨响！取货口挡板被人从里面一脚踹飞！一团雪白毛茸茸、披着微型仙袂、戴着复古蛤蟆镜的身影连滚带爬滚了出来，怀里还死死攥着两罐胡萝卜汁！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "呸呸呸！什么破时空通道！落点精度差了三公里，差点把本大姐卡在冰红茶货道里闷死！",
+        "glossaryTags": [
+          "GL_FANGRITU"
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "兔……兔大姐？！<term id=\"GL_FANGRITU\">房日兔</term>？！你、你怎么从自动售货机里掉出来了？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哟呵，方天涯你小子还没秃头呢？挺精神嘛！快别愣着了，把你那块破玉石项链掏出来，大事不好啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "天涯……我是不是昨晚写完多线程作业产生幻觉了？为什么自动售货机里吐出来一只会说大白话、像素精度还比易拉罐高一截的白毛兔子？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "谁是普通兔子！本座乃<term id=\"GL_EAST_QINGLONG\">东方苍龙七宿</term>之房日兔！还有你这戴眼镜的小子，把闪光灯关了，本大姐素颜不上镜！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "等等兔大姐！你怎么跑到现世来了？！我的<term id=\"GL_SUOXINGSHI\">索星石</term>醒来那天就不见了！还有——惜雨呢？！<term id=\"GL_XINGCHENJIE\">星辰界</term>怎么了？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "长话短说——你被赶回现世之后，<term id=\"GL_XIANDI\">仙帝</term>和<term id=\"GL_XIWANGMU\">西王母</term>那个老阴比根本没打算让惜雨好好当星君，他们扣押了九尾狐王，想逼她洗掉记忆、彻底封死两界！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "结果你猜你家<term id=\"GL_XINGJUN\">惜雨</term>干了啥？她趁着星辰大朝会，反手把整个天庭星辰大阵的网线……不对，阵眼给掀了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "一口气把咱们老哥十四个、连带着天庭那帮端铁饭碗的<term id=\"GL_SOUTH_ZHUQUE\">南方朱雀七宿</term>和<term id=\"GL_NORTH_XUANWU\">北方玄武七宿</term>——总共二十八个星宿全打包空投到你们江海市啦！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "等等！！让我用计算机系的专业术语翻译一下！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "意思就是——你有个在异世界当高管的女朋友，为了反抗无良甲方（西王母）的007压榨，直接执行了「删库跑路 + 异地多活容灾备份」，把全公司28个核心守护进程全热迁移到咱们江海市本地服务器？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哎呦我去！这小子虽然看着像个从不去健身房的弱鸡，但理解能力比方天涯强一百倍啊！一点就透！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "喂！夸他就夸他，顺带拉踩我干嘛？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "先别拌嘴了！我穿过裂缝的时候后面跟了天庭清道夫的巡察小尾巴，它们顺着你的早八怨念具现化出来了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "接着——这是惜雨托我带下来的「索星石残片·初星」，先跟我结契顶上！记住，强敌身上都有<term id=\"GL_BREAK_SHIELD\">星隙护盾</term>，打弱点破盾就能触发破势暴击！"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "面对从售货机蹦出来的兔大姐与袭来的星隙傀儡，你的第一反应是：",
+        "options": [
+          {
+            "id": "opt_calm",
+            "text": "兔大姐！先别管冰红茶了，惜雨在天上现在安全吗？！",
+            "effects": [
+              {
+                "op": "ADD_BOND",
+                "heroId": "xiyu",
+                "delta": 4
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "房日兔",
+                "portrait": "xx_xx00",
+                "emotion": "normal",
+                "side": "RIGHT",
+                "text": "放心，你家小狐狸精明着呢！她故意把28宿全丢下来，就是赌西王母不敢立刻撕破脸。先干翻眼前这堆铁疙瘩，咱们再想办法接她下来！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "smug",
+                "side": "LEFT",
+                "text": "好！陆知远往后站三步——让你见识一下，什么叫物理级数据结构排序！"
+              }
+            ]
+          },
+          {
+            "id": "opt_joke",
+            "text": "兔大姐，你这趟时空快递居然还顺了两罐胡萝卜汁？",
+            "effects": [
+              {
+                "op": "ADD_STAT",
+                "key": "humanity_spark",
+                "delta": 3
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "房日兔",
+                "portrait": "xx_xx00",
+                "emotion": "angry",
+                "side": "RIGHT",
+                "text": "闭嘴！这是战备口粮！星隙里又没有美团外卖！快举起你的天堂伞迎战！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "陆知远",
+                "portrait": "hero_lu",
+                "emotion": "shock",
+                "side": "LEFT",
+                "text": "等等天涯！你拿一把29块9的天堂伞摆剑诀姿势真的有用吗？！——卧槽它怎么发光了！！"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX00"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B00",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "metFangRiTu",
+        "boolValue": true
+      },
+      {
+        "op": "TOGGLE_RIFT_LAYER",
+        "riftEnabled": true
+      },
+      {
+        "op": "NARRATOR",
+        "text": "随着星隙巡察傀儡轰然解体，一层微光流转的紫色古篆网格在教学楼走廊浮现又隐去。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "刚才我屏幕里那些乱码全变成可读协议了！这难道就是传说中的AR增强现实……不对，修仙界表里图层切换？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "漂亮！已为你解锁<term id=\"GL_STAR_RIFT\">星瞳视野</term>！平时点右上角「星瞳」按钮就能在现世表界和星隙里界之间一键切换，里面藏着57个星隙宝箱和隐藏通道呢！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "顺便我拉了个手机群聊「星宿互助群」，以后咱们收服的星宿都会进群唠嗑报点。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "等等，索星石残片在往校门外震动……感应方向是银杏路！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "糟糕！我感应到<em c=\"gold\">娄金狗</em>那条大笨狗正在银杏路24小时便利店里拆店！快去人文学院花园找叶婉青问问路，然后杀去便利店！"
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M00",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M01",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_001_GROUP_INIT",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX00"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M00"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "S00_M01_GARDEN_CLUE",
+    "chapter": "M01",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_WANQING_GARDEN",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "方天涯？陆知远？你们俩怎么跑得气喘吁吁的——对了，刚刚你们有没有觉得校园里气氛怪怪的？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "你也发现了？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "嗯……刚才在画室，拿过油画金奖的林学姐把画笔全扔进了垃圾桶，面无表情地说<term id=\"GL_TIANSHU_OS\">《天书OS》</term>评估她画画的商业变现率为零，决定转行去考精算师。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "还有体育系天天翘课打球的那帮家伙，竟然齐刷刷撕了球星海报说运动投入产出比太低……这哪是AI助手，简直像把人的魂抽走了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "卧槽，连热血体育生都不打球了，这绝对是反人类级恶性Bug！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "（从方天涯背包缝里探出半只兔耳朵小声嘀咕）哼，这股冰冷死板的味道，妥妥是西王母和天道算法搞的鬼！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "……方天涯，你书包里是不是塞了一只戴墨镜的毛绒玩具？怎么还自己动了一下？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "blush",
+        "side": "LEFT",
+        "text": "啊哈哈那是新款AI语音挂件！对了婉青，你今晚去哪儿？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "银杏路24小时便利店值夜班呀。你们要是去商业街查《天书OS》的线索，记得顺路来买两串关东煮照顾下生意。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "好，我们马上过去——等等，千万注意安全，今晚如果看见发光的大金毛千万别摸它头！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "……方天涯，你这两天是不是熬夜把脑子熬坏了？慢走不送！"
+      }
+    ]
+  },
+  {
+    "scriptId": "S01_M01_CONVENIENCE_STORE",
+    "chapter": "M01",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_STORE_WANQING",
+      "condition": "!flags.m01_done",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_night_market"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第一章 · 扇落星痕",
+        "bannerSubtitle": "转校生一扇拍碎了我的世界观"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "晚22:15，银杏路24小时便利店暖黄的灯光映在玻璃门上。叶婉青穿着蓝色店员围裙，正把热气腾腾的甜不辣摆进关东煮机。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "欢迎光临——哟，真是你们俩呀。今天鱼丸刚出锅，第二串半价哦。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "等等！我终端的星力雷达突然爆表了！频率峰值就在门外三米——"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_legacy_00_crisis"
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_3"
+      },
+      {
+        "op": "CAM_SHAKE",
+        "intensity": 10,
+        "durationMs": 400
+      },
+      {
+        "op": "NARRATOR",
+        "text": "轰隆——！便利店玻璃门被一道耀眼金色剑气震成漫天碎屑！一只体型堪比越野车、浑身缠绕雷金星纹的失控巨犬低吼着扑了进来！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "嗷呜——！！劣质不锈钢！！工业塑料感太重！！这现世的金属怎么全掺着塑化剂！！全给本座碎成渣吧！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "失控巨犬张嘴喷出数道金芒飞剑，精准把关东煮机里的鱼丸萝卜戳成了筛子！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "……那是店长今天刚进的新鲜甜不辣！！哪家大金毛没拴绳还自带金属吐痰技能啊？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "叶婉青快躲开！那是<term id=\"GL_WEST_BAIHU\">西方白虎星宿</term>·娄金狗！它脖子上套着<term id=\"GL_GUIXU_CORP\">归墟科技</term>的星力干扰项圈，现在彻底失控了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "扫描结果出来了！它身上有3层【金属性星隙护盾】，弱点是【木】和【火】！可天涯你现在只有物理和土系啊！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "三道凌厉金芒直劈方天涯面门，方天涯刚为护住倾倒的货架失去重心，根本来不及格挡！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "千钧一发之际，一道身影比风更快地横插进来——叶婉青顺手抽出收银台旁滞销的9块9包邮竹骨文创折扇，脚下竟自然踏出玄妙无比的<term id=\"GL_WUYAGUAN\">无崖观</term>七星步！"
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_1"
+      },
+      {
+        "op": "SHADER_PULSE",
+        "effect": "WOOD_FAN_BURST",
+        "durationMs": 400
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "给我……安静点！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "青翠木灵星辉骤然炸开！廉价纸扇在叶婉青掌心宛如神兵，一扇卷着淡淡桃花与松木清香的劲风，竟硬生生拍碎三道金剑，直接震裂娄金狗一层护盾！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "卧……卧槽！！叶同学！！你刚才是把义乌小商品市场批发的竹扇子打出了木属性暴击真伤吗？！求你了把拼多多链接发我一下！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "我……我刚才怎么会用出这招？身体自己就动起来了……而且那一瞬间，我好像听见一个白胡子老爷爷叫我「青儿」……"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "欢迎归队，青儿——不，叶同学。先别急着研究链接了，咱们先把这只拆店拆得理直气壮的大金毛按住！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "方天涯！打完这架你要是解释不清这只发光的大狗、你书包里那只说东北话的兔子、还有这个月便利店玻璃门赔款找谁报销——我第一个拿扇子拍你！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "哎呀青儿丫头还是这么暴脾气！放心，咱们三个人刚好凑齐出战满编，狠狠给这傻狗醒醒脑！"
+      },
+      {
+        "op": "ADD_HERO",
+        "heroId": "wanqing",
+        "minLevel": 5
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B01",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX01"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "随着脖子上的黑色金属干扰项圈咔嚓崩裂，巨犬身上的狂暴紫雾散去，缩小成一只眼神清澈、委屈巴巴的金色灵犬。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "呜……刚才是什么破铁环箍着本座脖子，逼本座满大街咬不锈钢防盗门……啃得牙都崩了！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "活该！谁让你落地现世就瞎乱啃路灯杆，被归墟那群孙子趁虚而入套了项圈！还不赶紧跟方天涯重新结契？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "娄金狗",
+        "portrait": "xx_xx01",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "哼，看在这位拿折扇的小姑娘身法颇有故人之风的份上，本座就暂且归队！……对了，刚才被我戳漏的那个烤肠机，能匀一根黑椒味的吗？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "一根烤肠四块五，从方天涯这个月生活费里扣。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "不是，我兜里总共就三十八块钱，怎么全宇宙都在扣我钱啊？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "哥们别哭穷了，我刚拆开娄金狗脖子上碎掉的干扰项圈——里面的蓝牙芯片信号源，全部指向晚十一点半停运后的江海地铁七号线延长线！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "房日兔",
+        "portrait": "xx_xx00",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "我也感应到了！那底下有一股贼高傲、带着天庭官方编制味儿的星宿波动，还有一股微弱得快断气的熟悉灵讯！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "行吧，既然莫名其妙被卷进这种大事里，而且我刚才挥扇子的时候心里有种说不出的畅快……我正式入队监督你们。下一站，江海地铁七号线（S02）！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "m01_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M01",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M02",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_002_WANQING_JOIN",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX01"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M01"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "S02_M02_MIDNIGHT_TRAIN",
+    "chapter": "M02",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_WEIYUEYAN",
+      "condition": "!flags.m02_xiyu_signal",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_subway_rift"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第二章 · 午夜末班车",
+        "bannerSubtitle": "地铁七号线没有这一站，但有天庭保安"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "午夜00:12，江海地铁七号线未完工延长线。切换「星瞳视野」后，潮湿的水泥隧道覆上一层流动的霓虹星河，幽蓝灯笼悬于车厢两侧。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "家人们谁懂啊，江海地铁七号线平时挤得像沙丁鱼罐头，半夜居然改跑修仙界星轨专列了？"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "车厢尽头骤然爆发刺眼青光！一名身着酷飒黑风衣的银蓝影女子单膝跪地，正死死护住怀里一只快递箱，对面站着穿高定西装的归墟执事与浑身绿炎的威武星宿！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "归墟执事·顾辞",
+        "portrait": "npc_guci",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "检测到未备案高能星力实体！方天涯同学，根据《天书OS现世安全条例》第19条，请立即交出索星石残片并配合记忆格式化。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "归墟执事·顾辞",
+        "portrait": "npc_guci",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "另外顺便问一句，你们谁带了Type-C充电宝？我手机只剩3%电了，等会儿还要在钉钉上给凌总交巡检战报。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "……这反派的班味儿重得我隔着五米都能闻到星巴克美式味。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "别废话了！我是<term id=\"GL_NORTH_XUANWU\">北方玄武七宿</term>·危月燕！归墟给井木犴套了洗脑项圈，现在谁没戴他们发的天道健康码手环，他就当场拿警棍把谁拘留！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "无天道健康码者——严禁乘车！！<term id=\"GL_SOUTH_ZHUQUE\">南方朱雀</term>木狱，镇！！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "狂暴青木星刺瞬间封死整节车厢！就在退无可退的刹那，车厢顶部的地铁广播喇叭突然发出一阵老式拨号上网般的刺耳电流杂音——"
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_2"
+      },
+      {
+        "op": "SHADER_PULSE",
+        "effect": "HOLOGRAM_1G",
+        "durationMs": 500
+      },
+      {
+        "op": "NARRATOR",
+        "text": "一声空灵清冽的古琴泛音穿透钢铁车顶！车窗玻璃表面竟浮现出一道略带马赛克雪花、却美得令人屏息的青衣女子虚影——右上角还顽强闪烁着【📶 1/5格】！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨（1格信号投影）",
+        "portrait": "hero_xiyu",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "何方宵小，竟敢动我的人……惊神咒！",
+        "glossaryTags": [
+          "GL_XINGJUN"
+        ]
+      },
+      {
+        "op": "NARRATOR",
+        "text": "无形琴音化作金色涟漪横扫车厢，顾辞身上的合规护盾瞬间咔嚓碎裂，井木犴也被震退三步！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "惜雨！！真的是你吗？！你现在在星宿宫怎么样了？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨（1格信号投影）",
+        "portrait": "hero_xiyu",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "天哥……还有青儿，太好了，你们平安重逢了。我无碍，只是借星宫残阵向现世发一次定向传讯……"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "轰隆——列车骤然钻入深层混凝土隧道，胡惜雨的全息影像猛地卡成PPT，声音夹杂着凄惨的电音重传！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "胡惜雨（1格信号投影）",
+        "portrait": "hero_xiyu",
+        "emotion": "shock",
+        "side": "RIGHT",
+        "text": "听好……别信归墟的<term id=\"GL_TIANSHU_OS\">《天书OS》</term>……西王母想把现世……滋滋……二十八宿全在江海……滋滋……还有，现世的地铁隧道里……怎么一点信号都没……[ERROR_504]"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "伴随一声凄凉的「嘟嘟」挂断音，古琴虚影化作星尘消散。整节车厢陷入足足两秒的尴尬死寂。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "归墟执事·顾辞",
+        "portrait": "npc_guci",
+        "emotion": "deadpan",
+        "side": "RIGHT",
+        "text": "……刚刚那是新任星君本尊跨界放了个大招，然后因为咱们七号线没装5G室分基站断线了？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "方、天、涯。刚才那位长得像从古画里走出来的绝世仙女，一开口就管你叫「天哥」，还顺带熟门熟路地叫我「青儿」——"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "现在，给你十秒钟交代清楚这位「地铁信号不太好的仙女姐姐」是谁！先去前面调度中心把井木犴放倒，再坦白从宽！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "happy",
+        "side": "LEFT",
+        "text": "兄弟稳住！这叫大型情感修罗场前置剧情！危月燕大姐已经和咱们结盟了，快冲去调度室救下井木犴！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "谢了三位！我的夜空隐匿之力借你们一用，走吧，去给老井拆狗圈！"
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX14"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "m02_xiyu_signal",
+        "boolValue": true
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_003_XIYU_1G",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX14"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "S02_M02_BOSS_JINGMUAN",
+    "chapter": "M02",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_JINGMUAN",
+      "condition": "!flags.m02_done",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "擅闯地下星轨调度中心！本座奉归墟合规部令，将尔等非法滞留分子就地收押！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "归墟执事·顾辞",
+        "portrait": "npc_guci",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "井木犴大人，加油！打完这场我给您申请加急充能——我先去隔壁找插座充电了，告辞！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "angry",
+        "side": "LEFT",
+        "text": "喂！反派怎么还带临阵找插座溜号的？！不管了，打碎井木犴的护盾就能震断洗脑项圈！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B02",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "GRANT_XINGXIU",
+        "xingXiuId": "XX15"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "紫黑电弧自项圈炸裂，威严的南方朱雀首宿猛地甩头清醒过来，低头看着自己身上被套着的荧光反光背心，整张脸瞬间涨成猪肝色。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "奇耻大辱！！堂堂南方朱雀首宿井木犴，镇守天门三千年，竟被凡人套了个电子狗圈兼职地铁保安！！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "危月燕",
+        "portrait": "xx_xx14",
+        "emotion": "happy",
+        "side": "RIGHT",
+        "text": "哈哈哈老井别气了，方天涯是星君亲自选中的人，跟咱们一起去把西王母的现世老巢端了吧！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "井木犴",
+        "portrait": "xx_xx15",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "既如此……方少侠，本座井木犴愿随你效命！待重登天界，定要找那帮归墟宵小算清这笔颜面账！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "危机暂歇，众人在废弃站台长椅歇脚。方天涯深吸一口气，第一次向叶婉青与陆知远坦白了<term id=\"GL_XINGCHENJIE\">星辰界</term>、<term id=\"GL_WUYAGUAN\">无崖观</term>、以及<term id=\"GL_XINGJUN\">胡惜雨</term>掀翻星辰大阵的全部前尘。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "原来如此！听懂了——总结起来你不是中二病，你是被迫跟异世界大厂签了霸王条款的受害者家属，而惜雨姐是掀翻甲方服务器的热血女侠！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "……难怪我刚才在玻璃上看见她的时候，心里一点都不讨厌，反而觉得像久别重逢的亲姐妹。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "方天涯，不管我前世是不是你嘴里那个爱吃糖葫芦的小青儿，既然有人拿我跟她当棋子算计——这局棋，我叶婉青奉陪到底！"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "正说着，角落里一个缩成一团的年轻身影瑟瑟发抖——竟是江海大学大二的学弟，正抱着一台《天书OS》手持终端哭丧着脸求饶。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "店员",
+        "portrait": "npc_clerk",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "学长学姐饶命！我就是看归墟给的兼职日薪五百，想凑齐下学期学费才帮顾执事搬设备的，我真不知道他们在抓神仙啊！"
+      },
+      {
+        "op": "CHOICE",
+        "prompt": "【抉择点 1】面对为赚学费替归墟打工的同校实习生，如何处置？",
+        "options": [
+          {
+            "id": "c1_human",
+            "text": "砸毁《天书OS》终端，放学弟回去好好读书",
+            "effects": [
+              {
+                "op": "ADD_STAT",
+                "key": "humanity_spark",
+                "delta": 6
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "happy",
+                "side": "LEFT",
+                "text": "走吧，这破机器我替你砸了。以后缺学费去学校勤工俭学，别再接西王母的外包单了！"
+              },
+              {
+                "op": "SAY",
+                "speaker": "叶婉青",
+                "portrait": "hero_wanqing",
+                "emotion": "happy",
+                "side": "RIGHT",
+                "text": "这还差不多。人嘛，犯错能改就好，归墟才是最坏的那个源头。"
+              }
+            ]
+          },
+          {
+            "id": "c1_order",
+            "text": "强行提取归墟凭证并消除他的这段记忆",
+            "effects": [
+              {
+                "op": "ADD_STAT",
+                "key": "celestial_order",
+                "delta": 6
+              }
+            ],
+            "steps": [
+              {
+                "op": "SAY",
+                "speaker": "方天涯",
+                "portrait": "hero_fang",
+                "emotion": "normal",
+                "side": "LEFT",
+                "text": "对不住了学弟，为了保密和效率，你的归墟权限归我们，今晚的事就当做了一场梦吧。"
+              },
+              {
+                "op": "SAY",
+                "speaker": "陆知远",
+                "portrait": "hero_lu",
+                "emotion": "deadpan",
+                "side": "LEFT",
+                "text": "确实干净高效……可怎么感觉咱们的作风也越来越像归墟了？"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "好消息！我从顾辞掉下的门禁卡里破解出了一张VIP邀请函——明天归墟科技一楼大厅举办《天书OS 2.0》公开体验日！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "正好！咱们大摇大摆走正门进去，掀了他们的赛博发布会！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "m02_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M02",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M03",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_004_SUBWAY_SECURITY",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "SKIT_XX15"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M02"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "S06_M03_EXPERIENCE_HALL",
+    "chapter": "M03",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "actorId": "NPC_M03_HALL",
+      "condition": "!flags.m03_done",
+      "once": true
+    },
+    "steps": [
+      {
+        "op": "LOCK_INPUT"
+      },
+      {
+        "op": "PLAY_BGM",
+        "bgmId": "bgm_guixu_corp"
+      },
+      {
+        "op": "SHOW_BANNER",
+        "bannerTitle": "第三章 · 天书体验馆",
+        "bannerSubtitle": "免费的东西最贵，尤其是帮你做选择的AI"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "归墟科技总部一楼展厅纯白得令人发冷，十米高的全息<term id=\"GL_TIANXINGYAN\">天星岩</term>在穹顶缓缓旋转。银灰西装的CEO<term id=\"GL_LINGSHUANGHUA\">凌霜华</term>步入聚光灯中央。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "欢迎来到<term id=\"GL_GUIXU_CORP\">归墟科技</term>。各位思考过一个问题吗？为什么人类明明拥有百年寿命，却有42%的时间消耗在焦虑、内耗、选错专业与爱错人的后悔里？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "smug",
+        "side": "RIGHT",
+        "text": "因为人类的大脑至今仍在用原始的「随机盲猜」运行人生。而今天，<term id=\"GL_TIANSHU_OS\">《天书OS 2.0》</term>接入上古星轨大模型，为您消除一切意外与遗憾——把选择交给天道，把平静留给自己。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "台下数百名戴着体验手环的观众齐刷刷机械鼓掌，每个人嘴角挂着弧度精确到毫米的微笑。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "妈呀，我当年在星宿宫面见仙帝都没这么渗人。这哪是科技发布会，这分明是「全自动养成NPC传销大会」！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "叶婉青",
+        "portrait": "hero_wanqing",
+        "emotion": "sad",
+        "side": "RIGHT",
+        "text": "你看前排那个女生，那是咱们学院最爱画画的学姐，她刚才亲手把画笔扔进了门口的「无效执念回收箱」……"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "就在三人悄悄摸向后台机房时，一只修长白皙的手从展柱阴影里伸出，往叶婉青掌心精准塞进一枚冰凉的银色加密U盘。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "别回头，往东侧安全通道走。我是归墟前首席伦理审计师苏见微——U盘里是《天书OS》把「非理性善意」和「偶然心动」全标记为高危熵增的底层日志。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "姐！！你就是传说中从大厂核心部门提桶跑路的内部吹哨人吗？！请受计算机系后辈一拜！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "deadpan",
+        "side": "LEFT",
+        "text": "少贫嘴。凌霜华的青鸾感知已经扫过来了——哦，晚了，消防门被她远程锁死了。"
+      },
+      {
+        "op": "PLAY_SFX",
+        "sfxId": "sfx_3"
+      },
+      {
+        "op": "CAM_SHAKE",
+        "intensity": 8,
+        "durationMs": 300
+      },
+      {
+        "op": "NARRATOR",
+        "text": "整座体验馆灯光骤暗，纯白地板裂开金色星纹！凌霜华的幻影踏着青色羽刃自全息屏中缓步走出！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "angry",
+        "side": "RIGHT",
+        "text": "苏审计师，离职交接流程还没走完，就把公司的核心机密送给三个刚入门的大学生……西王母大人对你的季度绩效，恐怕要打成D了。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "抱歉凌总，按现世劳动法我今天休年假——至于归墟的防火墙？代码是我写的，后门也是我留的。小朋友们，准备突围！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "smug",
+        "side": "LEFT",
+        "text": "有内部架构师带路可太爽了！婉青、阿远，打碎她的幻影演武场，咱们撤往老城据点！"
+      },
+      {
+        "op": "START_BATTLE",
+        "battleId": "B03",
+        "allowFlee": false,
+        "canLose": false
+      },
+      {
+        "op": "NARRATOR",
+        "text": "清脆的玻璃碎裂声响彻大厅！苏见微双刃精准斩断算力锚点，消防通道绿灯骤然亮起！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "凌霜华",
+        "portrait": "npc_ling",
+        "emotion": "normal",
+        "side": "RIGHT",
+        "text": "……有趣。能伤到本座三成幻影，方天涯果然不可小觑。传令下去，启动全城星宿回收预案。"
+      },
+      {
+        "op": "NARRATOR",
+        "text": "四人顺着地下车库一路狂奔出归墟园区，直到街角飘来烤面筋和草药奶茶的香气才终于停下喘气。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "陆知远",
+        "portrait": "hero_lu",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "苏姐，我刚顺手扫了一眼你给的加密U盘——《天书OS》底层源码的注释签名居然写着1998年「苏星澜」，还有初代《星辰劫》的协议头？！"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "sad",
+        "side": "LEFT",
+        "text": "……苏星澜，是我1998年离奇失踪的亲大伯。这也是我卧底归墟三年的唯一原因。"
+      },
+      {
+        "op": "SAY",
+        "speaker": "苏见微",
+        "portrait": "hero_su",
+        "emotion": "normal",
+        "side": "LEFT",
+        "text": "此地不宜久留，跟我去老城夜市我的民俗奇谭编辑部细聊——对了，刚才路过十字路口，好像听交警喇叭喊有个踩铁片闯红灯的古装男？"
+      },
+      {
+        "op": "SAY",
+        "speaker": "方天涯",
+        "portrait": "hero_fang",
+        "emotion": "shock",
+        "side": "LEFT",
+        "text": "踩铁片……闯红灯的古装男？！不会是我认识的那个道德宗剑修吧？！快去老城夜市捞人！！"
+      },
+      {
+        "op": "SET_FLAG",
+        "key": "m03_done",
+        "boolValue": true
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M03",
+        "toStage": 3
+      },
+      {
+        "op": "ADVANCE_QUEST",
+        "questId": "M04",
+        "toStage": 1
+      },
+      {
+        "op": "TRIGGER_PHONE_CHAT",
+        "chatId": "CHAT_005_GUIXU_PPT",
+        "mode": "NOTIFY_BADGE"
+      },
+      {
+        "op": "CALL_SCRIPT",
+        "targetScriptId": "DEBRIEF_M03"
+      },
+      {
+        "op": "UNLOCK_INPUT"
+      }
+    ]
+  },
+  {
+    "scriptId": "SHOP_OPEN_CAMPUS",
+    "chapter": "M01",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "OPEN_SHOP",
+        "shopId": "SHOP_CAMPUS"
+      }
+    ]
+  },
+  {
+    "scriptId": "SHOP_OPEN_NIGHTMARKET",
+    "chapter": "M04",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "OPEN_SHOP",
+        "shopId": "SHOP_NIGHTMARKET"
+      }
+    ]
+  },
+  {
+    "scriptId": "OPEN_WORKSHOP_SCRIPT",
+    "chapter": "M04",
+    "trigger": {
+      "type": "INTERACT_ACTOR",
+      "once": false
+    },
+    "steps": [
+      {
+        "op": "OPEN_WORKSHOP"
+      }
+    ]
+  }
+]

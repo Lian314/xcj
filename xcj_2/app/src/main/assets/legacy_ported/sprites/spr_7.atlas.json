@@ -1,0 +1,491 @@
+{
+    "legacySprId": 7,
+    "actionCount": 32,
+    "frameCount": 41,
+    "frames": [
+        {
+            "frameIndex": 0,
+            "width": 160,
+            "height": 238,
+            "anchorX": 80,
+            "anchorY": 238,
+            "fileName": "spr_7_f0.png"
+        },
+        {
+            "frameIndex": 1,
+            "width": 160,
+            "height": 238,
+            "anchorX": 80,
+            "anchorY": 238,
+            "fileName": "spr_7_f1.png"
+        },
+        {
+            "frameIndex": 2,
+            "width": 160,
+            "height": 134,
+            "anchorX": 80,
+            "anchorY": 134,
+            "fileName": "spr_7_f2.png"
+        },
+        {
+            "frameIndex": 3,
+            "width": 86,
+            "height": 138,
+            "anchorX": 42,
+            "anchorY": 138,
+            "fileName": "spr_7_f3.png"
+        },
+        {
+            "frameIndex": 4,
+            "width": 108,
+            "height": 136,
+            "anchorX": 54,
+            "anchorY": 136,
+            "fileName": "spr_7_f4.png"
+        },
+        {
+            "frameIndex": 5,
+            "width": 250,
+            "height": 136,
+            "anchorX": 126,
+            "anchorY": 136,
+            "fileName": "spr_7_f5.png"
+        },
+        {
+            "frameIndex": 6,
+            "width": 88,
+            "height": 158,
+            "anchorX": 42,
+            "anchorY": 158,
+            "fileName": "spr_7_f6.png"
+        },
+        {
+            "frameIndex": 7,
+            "width": 104,
+            "height": 168,
+            "anchorX": 42,
+            "anchorY": 168,
+            "fileName": "spr_7_f7.png"
+        },
+        {
+            "frameIndex": 8,
+            "width": 116,
+            "height": 178,
+            "anchorX": 44,
+            "anchorY": 178,
+            "fileName": "spr_7_f8.png"
+        },
+        {
+            "frameIndex": 9,
+            "width": 116,
+            "height": 178,
+            "anchorX": 44,
+            "anchorY": 178,
+            "fileName": "spr_7_f9.png"
+        },
+        {
+            "frameIndex": 10,
+            "width": 84,
+            "height": 198,
+            "anchorX": 42,
+            "anchorY": 198,
+            "fileName": "spr_7_f10.png"
+        },
+        {
+            "frameIndex": 11,
+            "width": 282,
+            "height": 148,
+            "anchorX": 140,
+            "anchorY": 148,
+            "fileName": "spr_7_f11.png"
+        },
+        {
+            "frameIndex": 12,
+            "width": 40,
+            "height": 184,
+            "anchorX": 20,
+            "anchorY": 184,
+            "fileName": "spr_7_f12.png"
+        },
+        {
+            "frameIndex": 13,
+            "width": 74,
+            "height": 180,
+            "anchorX": 24,
+            "anchorY": 180,
+            "fileName": "spr_7_f13.png"
+        },
+        {
+            "frameIndex": 14,
+            "width": 62,
+            "height": 182,
+            "anchorX": 32,
+            "anchorY": 182,
+            "fileName": "spr_7_f14.png"
+        },
+        {
+            "frameIndex": 15,
+            "width": 64,
+            "height": 142,
+            "anchorX": 32,
+            "anchorY": 142,
+            "fileName": "spr_7_f15.png"
+        },
+        {
+            "frameIndex": 16,
+            "width": 160,
+            "height": 136,
+            "anchorX": 80,
+            "anchorY": 136,
+            "fileName": "spr_7_f16.png"
+        },
+        {
+            "frameIndex": 17,
+            "width": 166,
+            "height": 164,
+            "anchorX": 80,
+            "anchorY": 164,
+            "fileName": "spr_7_f17.png"
+        },
+        {
+            "frameIndex": 18,
+            "width": 160,
+            "height": 176,
+            "anchorX": 80,
+            "anchorY": 176,
+            "fileName": "spr_7_f18.png"
+        },
+        {
+            "frameIndex": 19,
+            "width": 282,
+            "height": 148,
+            "anchorX": 140,
+            "anchorY": 148,
+            "fileName": "spr_7_f19.png"
+        },
+        {
+            "frameIndex": 20,
+            "width": 360,
+            "height": 304,
+            "anchorX": 180,
+            "anchorY": 304,
+            "fileName": "spr_7_f20.png"
+        },
+        {
+            "frameIndex": 21,
+            "width": 360,
+            "height": 304,
+            "anchorX": 180,
+            "anchorY": 304,
+            "fileName": "spr_7_f21.png"
+        },
+        {
+            "frameIndex": 22,
+            "width": 160,
+            "height": 178,
+            "anchorX": 80,
+            "anchorY": 178,
+            "fileName": "spr_7_f22.png"
+        },
+        {
+            "frameIndex": 23,
+            "width": 160,
+            "height": 178,
+            "anchorX": 80,
+            "anchorY": 178,
+            "fileName": "spr_7_f23.png"
+        },
+        {
+            "frameIndex": 24,
+            "width": 202,
+            "height": 90,
+            "anchorX": 76,
+            "anchorY": 72,
+            "fileName": "spr_7_f24.png"
+        },
+        {
+            "frameIndex": 25,
+            "width": 74,
+            "height": 180,
+            "anchorX": 48,
+            "anchorY": 180,
+            "fileName": "spr_7_f25.png"
+        },
+        {
+            "frameIndex": 26,
+            "width": 86,
+            "height": 138,
+            "anchorX": 42,
+            "anchorY": 138,
+            "fileName": "spr_7_f26.png"
+        },
+        {
+            "frameIndex": 27,
+            "width": 360,
+            "height": 304,
+            "anchorX": 168,
+            "anchorY": 304,
+            "fileName": "spr_7_f27.png"
+        },
+        {
+            "frameIndex": 28,
+            "width": 360,
+            "height": 304,
+            "anchorX": 150,
+            "anchorY": 304,
+            "fileName": "spr_7_f28.png"
+        },
+        {
+            "frameIndex": 29,
+            "width": 360,
+            "height": 304,
+            "anchorX": 120,
+            "anchorY": 304,
+            "fileName": "spr_7_f29.png"
+        },
+        {
+            "frameIndex": 30,
+            "width": 360,
+            "height": 304,
+            "anchorX": 90,
+            "anchorY": 304,
+            "fileName": "spr_7_f30.png"
+        },
+        {
+            "frameIndex": 31,
+            "width": 360,
+            "height": 304,
+            "anchorX": 60,
+            "anchorY": 304,
+            "fileName": "spr_7_f31.png"
+        },
+        {
+            "frameIndex": 32,
+            "width": 360,
+            "height": 304,
+            "anchorX": 30,
+            "anchorY": 304,
+            "fileName": "spr_7_f32.png"
+        },
+        {
+            "frameIndex": 33,
+            "width": 360,
+            "height": 304,
+            "anchorX": -2,
+            "anchorY": 304,
+            "fileName": "spr_7_f33.png"
+        },
+        {
+            "frameIndex": 34,
+            "width": 360,
+            "height": 304,
+            "anchorX": -30,
+            "anchorY": 304,
+            "fileName": "spr_7_f34.png"
+        },
+        {
+            "frameIndex": 35,
+            "width": 360,
+            "height": 304,
+            "anchorX": -48,
+            "anchorY": 304,
+            "fileName": "spr_7_f35.png"
+        },
+        {
+            "frameIndex": 36,
+            "width": 360,
+            "height": 304,
+            "anchorX": -70,
+            "anchorY": 304,
+            "fileName": "spr_7_f36.png"
+        },
+        {
+            "frameIndex": 37,
+            "width": 80,
+            "height": 178,
+            "anchorX": 0,
+            "anchorY": 178,
+            "fileName": "spr_7_f37.png"
+        },
+        {
+            "frameIndex": 38,
+            "width": 80,
+            "height": 178,
+            "anchorX": 0,
+            "anchorY": 178,
+            "fileName": "spr_7_f38.png"
+        },
+        {
+            "frameIndex": 39,
+            "width": 160,
+            "height": 134,
+            "anchorX": 80,
+            "anchorY": 134,
+            "fileName": "spr_7_f39.png"
+        },
+        {
+            "frameIndex": 40,
+            "width": 160,
+            "height": 58,
+            "anchorX": 74,
+            "anchorY": 176,
+            "fileName": "spr_7_f40.png"
+        }
+    ],
+    "actions": [
+        [
+            1,
+            0
+        ],
+        [
+            1,
+            1
+        ],
+        [
+            1,
+            2
+        ],
+        [
+            1,
+            3
+        ],
+        [
+            1,
+            4
+        ],
+        [
+            1,
+            5
+        ],
+        [
+            1,
+            24
+        ],
+        [
+            1,
+            6
+        ],
+        [
+            1,
+            7
+        ],
+        [
+            1,
+            8
+        ],
+        [
+            1,
+            9
+        ],
+        [
+            1,
+            10
+        ],
+        [
+            1,
+            11
+        ],
+        [
+            1,
+            19
+        ],
+        [
+            1,
+            12
+        ],
+        [
+            1,
+            13
+        ],
+        [
+            1,
+            14
+        ],
+        [
+            1,
+            15
+        ],
+        [
+            1,
+            16
+        ],
+        [
+            1,
+            17
+        ],
+        [
+            1,
+            18
+        ],
+        [
+            1,
+            20
+        ],
+        [
+            1,
+            21
+        ],
+        [
+            1,
+            22
+        ],
+        [
+            1,
+            23
+        ],
+        [
+            1,
+            25
+        ],
+        [
+            1,
+            26
+        ],
+        [
+            2,
+            20,
+            2,
+            27,
+            2,
+            28,
+            2,
+            29,
+            2,
+            30,
+            2,
+            31,
+            2,
+            32,
+            2,
+            33,
+            2,
+            34,
+            2,
+            35,
+            2,
+            36
+        ],
+        [
+            1,
+            36
+        ],
+        [
+            1,
+            39
+        ],
+        [
+            1,
+            40
+        ],
+        [
+            2,
+            4
+        ]
+    ],
+    "viewRect": [
+        -90,
+        -152,
+        305,
+        152
+    ]
+}

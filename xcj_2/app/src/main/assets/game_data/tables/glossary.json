@@ -1,0 +1,218 @@
+[
+  {
+    "id": "GL_FANGRITU",
+    "title": "房日兔（兔大姐）",
+    "shortSummary": "东方苍龙七宿之一，主角在星辰界最早结契的毒舌星宿搭档，现世自封群主，沉迷胡萝卜能量饮料。",
+    "category": "星宿"
+  },
+  {
+    "id": "GL_SUOXINGSHI",
+    "title": "索星石",
+    "shortSummary": "感应、收服并召唤二十八星宿的古老星辰玉石，也是连通现世江海市与修仙界星辰界的信标。",
+    "category": "世界观"
+  },
+  {
+    "id": "GL_TIANSHU_OS",
+    "title": "《天书OS》",
+    "shortSummary": "归墟科技推广的玄学AI应用，号称帮你零试错规划人生，实为仙界格式化人类自由意志的同化网络。",
+    "category": "势力"
+  },
+  {
+    "id": "GL_STAR_RIFT",
+    "title": "星隙里界（星瞳视野）",
+    "shortSummary": "一键切换可见叠加在现代都市上的仙界古篆裂隙，藏有隐藏星桥、穿梭通道与57个星隙宝箱。",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_WUYAGUAN",
+    "title": "无崖观与青儿",
+    "shortSummary": "第一部星辰界中抚养叶婉青（青儿）长大的道观，师父与两位师兄最宠爱吃糖葫芦的小青儿。",
+    "category": "前情"
+  },
+  {
+    "id": "GL_XINGJUN",
+    "title": "星君胡惜雨",
+    "shortSummary": "前任星君苏星澜与九尾狐胡清凝之女，为反抗西王母威逼直接掀翻星辰大阵、把28星宿打包空投到现世！",
+    "category": "角色"
+  },
+  {
+    "id": "GL_XINGCHENJIE",
+    "title": "星辰界",
+    "shortSummary": "主角方天涯曾穿越过的古风修仙世界，与现代地球互为表里，因二十八星宿全部掉进现世而灵气震荡。",
+    "category": "世界观"
+  },
+  {
+    "id": "GL_GUIXU_CORP",
+    "title": "归墟科技",
+    "shortSummary": "江海市新崛起的神秘科技巨头，表面做AI大数据，暗地由西王母麾下青鸾神使凌霜华掌舵。",
+    "category": "势力"
+  },
+  {
+    "id": "GL_XIWANGMU",
+    "title": "西王母",
+    "shortSummary": "昆仑瑶池之主、两部连贯幕后黑手，扣押九尾狐王企图借《天书OS》强行锁死人类与星辰界的自由变量。",
+    "category": "势力"
+  },
+  {
+    "id": "GL_XIANDI",
+    "title": "仙帝（日月主宰）",
+    "shortSummary": "坐镇天星岩十万载的仙界至高存在，非单纯恶人，而是为抵御宇宙热寂灵枯而选择绝对秩序的孤独守门人。",
+    "category": "势力"
+  },
+  {
+    "id": "GL_FOUR_PALACES",
+    "title": "四象阵眼共鸣",
+    "shortSummary": "三名出战主角装备同宫星宿可激活青龙/白虎/朱雀/玄武阵眼，三宫混搭则激活周天星斗全属性+10%共鸣。",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_EAST_QINGLONG",
+    "title": "东方苍龙七宿",
+    "shortSummary": "角亢氐房心尾箕七宿，第一部经典回归星宿之一，现世各自在江海市干起了外卖、烧烤、盲盒和汉服副业。",
+    "category": "星宿"
+  },
+  {
+    "id": "GL_WEST_BAIHU",
+    "title": "西方白虎七宿",
+    "shortSummary": "奎娄胃昴毕觜参七宿，主打爆发、暴击与功能辅助，包括爱偷烤冷面的毕月乌和暴怒纠错读音的昴日鸡。",
+    "category": "星宿"
+  },
+  {
+    "id": "GL_SOUTH_ZHUQUE",
+    "title": "南方朱雀七宿",
+    "shortSummary": "井鬼柳星张翼轸七宿，本作全新实装的昔日天庭铁饭碗星宿，落地现世后经历了爆笑的价值观重塑。",
+    "category": "星宿"
+  },
+  {
+    "id": "GL_NORTH_XUANWU",
+    "title": "北方玄武七宿",
+    "shortSummary": "斗牛女虚危室壁七宿，本作全新实装的星宫守御天团，涵括黑客鼠、天庭法务和996觉醒老黄牛。",
+    "category": "星宿"
+  },
+  {
+    "id": "GL_SUXINGLAN",
+    "title": "前任星君·苏星澜",
+    "shortSummary": "1998年失踪的江海大学天体物理天才，苏见微亲大伯、胡惜雨亲父，写下初代星宿算法并留下人道零号密钥。",
+    "category": "前情"
+  },
+  {
+    "id": "GL_XUANMINGZI",
+    "title": "轩明子",
+    "shortSummary": "道德宗前代掌门，曾为守界背负骂名，与绝情谷主仇月岚许下来生桃花之约，残魂遭天庭扣押于鄷都。",
+    "category": "前情"
+  },
+  {
+    "id": "GL_HUQINGNING",
+    "title": "九尾狐·胡清凝",
+    "shortSummary": "胡惜雨的母亲、九尾狐王之女，当年与苏星澜相恋对抗天庭，如今在星辰界运筹帷幄并沉迷现世宫斗剧。",
+    "category": "角色"
+  },
+  {
+    "id": "GL_QIUYUELAN",
+    "title": "绝情谷主·仇月岚",
+    "shortSummary": "绝情谷当代掌门，虽名绝情却最重情义，甘愿随主角团闯荡信息化鄷都，只为圆与轩明子的百年桃花约。",
+    "category": "角色"
+  },
+  {
+    "id": "GL_MUYUNFENG",
+    "title": "慕云峰",
+    "shortSummary": "道德宗前任首徒，在第一部与主角化敌为友，如今携王若离跨界驰援，却因御剑闯红灯险些被交警扣分。",
+    "category": "角色"
+  },
+  {
+    "id": "GL_WANGRUOLI",
+    "title": "王若离",
+    "shortSummary": "绝情谷大师姐、慕云峰的红颜知己，比剑修适应现代快一百倍，在老城夜市开了家爆火的绝情草药奶茶铺。",
+    "category": "角色"
+  },
+  {
+    "id": "GL_LINGSHUANGHUA",
+    "title": "凌霜华（青鸾神使）",
+    "shortSummary": "归墟科技表面CEO、本体为青鸾神使，曾与苏星澜为旧交，因族人仙籍受西王母胁迫而被迫推行天书计划。",
+    "category": "角色"
+  },
+  {
+    "id": "GL_FENGDU",
+    "title": "信息化鄷都",
+    "shortSummary": "幽冥地府因吸纳了太多现世程序员与产品经理，全面上线LED叫号机与扫码领生椰拿铁味孟婆汤，唯独奈何桥仍堵车。",
+    "category": "世界观"
+  },
+  {
+    "id": "GL_TONGTIANTA",
+    "title": "逆行通天阁",
+    "shortSummary": "连通凡尘与南天门的五层古今融合高塔，本作废除第一部单向封死折磨设计，内设霓虹星轨电梯与随时回城锚点。",
+    "category": "世界观"
+  },
+  {
+    "id": "GL_YAOCHI",
+    "title": "昆仑瑶池",
+    "shortSummary": "西王母的权力中枢，连蟠桃园都改造成了标准化灵能冷链大棚，也是九尾狐王胡翌晨被囚禁之地。",
+    "category": "世界观"
+  },
+  {
+    "id": "GL_TIANXINGYAN",
+    "title": "天星岩与《天道之书》",
+    "shortSummary": "天界最顶端的星海祭坛，镌刻着三界因果算法的《天道之书》中枢所在，二十八星宿同耀之决战舞台。",
+    "category": "世界观"
+  },
+  {
+    "id": "GL_ZERO_KEY",
+    "title": "人道零号密钥",
+    "shortSummary": "苏星澜参悟三千年天道源码后留下的唯一底层漏洞补丁，集齐28星宿后启用可直面隐藏真凶《归寂之源》。",
+    "category": "世界观"
+  },
+  {
+    "id": "GL_XINGNIAN",
+    "title": "星灵小狐·星念",
+    "shortSummary": "沉睡在胡惜雨贴身暖玉铃铛中的未生小狐灵，承载着第一部骨肉情缘伏笔，喜欢现世的糖葫芦与海螺。",
+    "category": "角色"
+  },
+  {
+    "id": "GL_BREAK_SHIELD",
+    "title": "星隙护盾与破势",
+    "shortSummary": "强敌与BOSS拥有护盾层数，使用其弱点属性或破盾技能击碎护盾可触发【破势】，令其眩晕并受到1.5倍伤害！",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_COMBO_LINK",
+    "title": "星轨连携合击",
+    "shortSummary": "攻击与破盾积攒连携槽至100%即可发动双人/三人甚至28宿全员合击大招，无视护盾、逆转战局！",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_MANTRA",
+    "title": "星宿真言（符文）",
+    "shortSummary": "每位星宿升至Lv.1~4解锁4枚全局共享真言，每名主角可自由装配4枚，搭配出神速、定力、沉着等强力构筑。",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_WORKSHOP",
+    "title": "天机工坊（零等待）",
+    "shortSummary": "老城夜市据点的现代炼器炼丹工坊，彻底取消第一部现实数小时等待倒计时，强化+9、进阶与炼丹全即时出货！",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_HUMANITY_SPARK",
+    "title": "人道星火",
+    "shortSummary": "象征人类不完美却鲜活的自由意志、意外善意与热忱烟火气，影响主线辩道与真结局走向。",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_CELESTIAL_ORDER",
+    "title": "天道秩序",
+    "shortSummary": "象征绝对理性、效率优先与牺牲局部换取稳态的宿命观，过高且星宿未齐时可能步入孤星君宿命。",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_DUAL_HARMONY",
+    "title": "双姝同心度",
+    "shortSummary": "记录叶婉青与胡惜雨之间并肩破局、彼此托付的默契羁绊，打破俗套二选一，是迈向大团圆真结局的核心！",
+    "category": "玩法"
+  },
+  {
+    "id": "GL_LEGACY_2012",
+    "title": "2012年初代《星辰劫》",
+    "shortSummary": "陆知远电脑硬盘里珍藏的古董单机游戏，竟是苏星澜好友老陆用梦境星轨数据写出的两界共振天线。",
+    "category": "前情"
+  }
+]
