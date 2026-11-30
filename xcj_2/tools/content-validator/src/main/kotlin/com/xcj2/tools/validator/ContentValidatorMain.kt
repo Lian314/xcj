@@ -371,15 +371,18 @@ object ContentValidator {
         val requiredBackdrops = listOf(
             "art_generated/title_starfall_bg.jpg",
             "art_generated/bg_battle_urban.jpg",
+            "art_generated/bg_battle_night_market.jpg",
             "art_generated/bg_battle_rift.jpg",
+            "art_generated/bg_battle_cyber.jpg",
             "art_generated/bg_battle_celestial.jpg",
-            "art_generated/bg_ending_reunion.jpg"
+            "art_generated/bg_ending_reunion.jpg",
+            "art_generated/bg_ending_reunion_v2.jpg"
         )
         for (bd in requiredBackdrops) {
             val f = File(assetsRootDir, bd)
             if (!f.exists()) errors += "[LINT-11] Missing backdrop asset: ${f.path}"
         }
-        // Verify all 37 baked Part 1 HD maps + all generated Part 2 HD maps exist
+        // Verify all 37 baked Part 1 HD maps + all 10 generated Part 2 HD maps exist
         for (mapId in 0..36) {
             val webp = File(assetsRootDir, "maps_baked/legacy_map_${mapId}.webp")
             val png = File(assetsRootDir, "maps_baked/legacy_map_${mapId}.png")
@@ -394,7 +397,10 @@ object ContentValidator {
             "maps_generated/map_subway_rift.webp",
             "maps_generated/map_night_market.webp",
             "maps_generated/map_retro_park.webp",
-            "maps_generated/map_coastal_obs.webp"
+            "maps_generated/map_cyber_dc.webp",
+            "maps_generated/map_guixu_hq.webp",
+            "maps_generated/map_coastal_obs.webp",
+            "maps_generated/map_fengdu_cyber.webp"
         )
         for (gm in requiredGenMaps) {
             if (!File(assetsRootDir, gm).exists()) {

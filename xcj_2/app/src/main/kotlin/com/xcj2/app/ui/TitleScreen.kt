@@ -523,17 +523,17 @@ fun EndingCreditsScreen(vm: GameViewModel, state: GameUiState) {
                 "「白光掠过时，旧记忆与执念归零；也许在某条未知的支线里，星辰会重新亮起。」"
             )
             EndingId.E3_GINKGO_SUNSHINE -> Triple(
-                "art_generated/title_starfall_bg.jpg",
+                "art_generated/bg_ending_reunion_v2.jpg",
                 listOf("hero_fang", "hero_wanqing", "npc_suxinglan"),
                 "「银杏叶落满江海长街，糖葫芦还是当年无崖山那个甜味——明年中秋再聚。」"
             )
             EndingId.E4_WUYA_FIREWORKS -> Triple(
-                "art_generated/title_starfall_bg.jpg",
+                "art_generated/bg_battle_night_market.jpg",
                 listOf("hero_fang", "hero_xiyu", "npc_xingnian"),
                 "「无崖山巅桃花再开，没有天庭禁制与遗憾，人间烟火自此长明。」"
             )
             EndingId.E5_GODLESS_ERA -> Triple(
-                "art_generated/title_starfall_bg.jpg",
+                "art_generated/bg_battle_cyber.jpg",
                 listOf("hero_fang", "hero_lu", "hero_muyunfeng", "hero_su"),
                 "「天道碎裂，全民御剑考科目二！世界虽乱哄哄的，却比任何完美剧本都鲜活！」"
             )
@@ -543,12 +543,12 @@ fun EndingCreditsScreen(vm: GameViewModel, state: GameUiState) {
                 "「从38元穷学生到敲钟上市董事长——恋爱哪有带着28星宿合伙创业香！」"
             )
             EndingId.E7_PEACH_BLOSSOM_REUNION -> Triple(
-                "art_generated/bg_ending_reunion.jpg",
+                "art_generated/bg_ending_reunion_v2.jpg",
                 listOf("hero_fang", "hero_wanqing", "hero_xiyu", "npc_xingnian"),
                 "「废除强封恶法，双姝携手共赴毕业季——第一部的所有意难平，今朝彻底圆满！」"
             )
             EndingId.E8_UNSCRIPTED_ERA -> Triple(
-                "art_generated/bg_ending_reunion.jpg",
+                "art_generated/bg_ending_reunion_v2.jpg",
                 listOf("hero_fang", "hero_wanqing", "hero_xiyu", "hero_lu", "hero_muyunfeng", "hero_su"),
                 "「也许每一个不完美的现世，都藏着属于自己的星辰劫。八大结局，大侠这次可曾无憾？」"
             )

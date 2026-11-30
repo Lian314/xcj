@@ -30,9 +30,12 @@ object AssetPortraitResolver {
                     "npc_xingnian.png",
                     "title_starfall_bg.jpg",
                     "bg_battle_urban.jpg",
+                    "bg_battle_night_market.jpg",
                     "bg_battle_rift.jpg",
+                    "bg_battle_cyber.jpg",
                     "bg_battle_celestial.jpg",
-                    "bg_ending_reunion.jpg"
+                    "bg_ending_reunion.jpg",
+                    "bg_ending_reunion_v2.jpg"
                 )
             ) {
                 return key
@@ -184,7 +187,9 @@ object AssetPortraitResolver {
      */
     fun resolveBattleBackdrop(sceneId: String?, isRift: Boolean, isBoss: Boolean): String = when {
         sceneId in setOf("S12", "S13", "S14", "S15") -> "art_generated/bg_battle_celestial.jpg"
-        sceneId in setOf("S02", "S05", "S06", "S11") || isRift -> "art_generated/bg_battle_rift.jpg"
+        sceneId in setOf("S05", "S06", "S11") -> "art_generated/bg_battle_cyber.jpg"
+        sceneId == "S02" || isRift -> "art_generated/bg_battle_rift.jpg"
+        sceneId in setOf("S01", "S03") -> "art_generated/bg_battle_night_market.jpg"
         sceneId in setOf("S07", "S08", "S09", "S10") && isBoss -> "art_generated/bg_battle_celestial.jpg"
         else -> "art_generated/bg_battle_urban.jpg"
     }

@@ -238,7 +238,7 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         if (ts.startsWith("legacy_map_")) {
             return "maps_baked/${ts}.webp"
         }
-        // Prefer bespoke generated Part 2 HD hand-painted maps for S00..S04 modern scenes!
+        // Prefer bespoke generated Part 2 HD hand-painted maps for all modern & late-game Part 2 realms!
         when (ts) {
             "campus_modern" -> return when {
                 r.roomId.endsWith("R01") -> "maps_generated/map_campus_dorm.webp"
@@ -260,24 +260,23 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
                 r.roomId.endsWith("R03") -> "maps_baked/legacy_map_4.webp"
                 else -> "maps_generated/map_retro_park.webp"
             }
+            "cyber_dc" -> return when {
+                r.roomId.endsWith("R03") -> "maps_baked/legacy_map_36.webp"
+                else -> "maps_generated/map_cyber_dc.webp"
+            }
+            "guixu_hq" -> return when {
+                r.roomId.endsWith("R03") -> "maps_baked/legacy_map_22.webp" // 66层生态花园中庭
+                r.roomId.endsWith("R05") -> "maps_generated/map_cyber_dc.webp" // 星能反应堆核心
+                else -> "maps_generated/map_guixu_hq.webp"
+            }
             "coastal_obs" -> return "maps_generated/map_coastal_obs.webp"
+            "fengdu_cyber" -> return when {
+                r.roomId.endsWith("R05") || r.roomId.endsWith("R06") -> "maps_baked/legacy_map_33.webp"
+                else -> "maps_generated/map_fengdu_cyber.webp"
+            }
         }
         val legacyMapId = when (ts) {
-            "cyber_dc" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R05")) 36 else 34
-            "guixu_hq" -> when {
-                r.roomId.endsWith("R01") -> 11  // 总部一楼大厅
-                r.roomId.endsWith("R03") -> 22  // 66层生态花园中庭
-                r.roomId.endsWith("R04") -> 10  // 88层总裁办公室
-                r.roomId.endsWith("R05") -> 36  // 星能反应堆核心
-                else -> 9                       // 42层KPI办公大堂
-            }
             "star_rift" -> 34
-            "coastal_obs" -> if (r.roomId.endsWith("R04") || r.roomId.endsWith("R02")) 31 else 28
-            "fengdu_cyber" -> when {
-                r.roomId.endsWith("R03") || r.roomId.endsWith("R04") -> 32
-                r.roomId.endsWith("R05") || r.roomId.endsWith("R06") -> 33
-                else -> 30
-            }
             "heaven_celestial" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R06")) 36 else 22
             "tianxingyan_final" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R04")) 36 else 34
             else -> 14

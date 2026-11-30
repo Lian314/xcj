@@ -280,9 +280,27 @@ class CoreDataTest {
             assertTrue(File(assetsDir, p1).exists(), "Missing XingXiu portrait $p1")
             assertTrue(File(assetsDir, p2!!).exists(), "Missing XingXiu modernPortrait $p2")
         }
-        listOf("S00", "S02", "S15").forEach { sc ->
+        val seenBackdrops = mutableSetOf<String>()
+        listOf("S00", "S01", "S02", "S03", "S05", "S06", "S11", "S15").forEach { sc ->
             val bg = AssetPortraitResolver.resolveBattleBackdrop(sc, isRift = sc == "S02", isBoss = sc == "S15")
             assertTrue(File(assetsDir, bg).exists(), "Missing backdrop $bg")
+            seenBackdrops += bg
+        }
+        assertEquals(5, seenBackdrops.size, "Campaign scenes must resolve across all 5 themed battle backdrops: $seenBackdrops")
+        assertTrue(File(assetsDir, "art_generated/bg_ending_reunion_v2.jpg").exists(), "Missing bg_ending_reunion_v2.jpg")
+        listOf(
+            "map_campus_dorm.webp",
+            "map_campus_modern.webp",
+            "map_city_modern.webp",
+            "map_subway_rift.webp",
+            "map_night_market.webp",
+            "map_retro_park.webp",
+            "map_cyber_dc.webp",
+            "map_guixu_hq.webp",
+            "map_coastal_obs.webp",
+            "map_fengdu_cyber.webp"
+        ).forEach { m ->
+            assertTrue(File(assetsDir, "maps_generated/$m").exists(), "Missing generated map maps_generated/$m")
         }
     }
 }
