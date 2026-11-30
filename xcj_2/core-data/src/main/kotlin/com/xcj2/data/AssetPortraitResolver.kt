@@ -24,6 +24,9 @@ object AssetPortraitResolver {
                     "hero_muyunfeng.png",
                     "hero_su.png",
                     "npc_xu.png",
+                    "npc_ling.png",
+                    "npc_suxinglan.png",
+                    "npc_guci.png",
                     "title_starfall_bg.jpg",
                     "bg_battle_urban.jpg",
                     "bg_battle_rift.jpg",
@@ -46,15 +49,15 @@ object AssetPortraitResolver {
 
             // Major NPCs, Antagonists & Supporting Cast -> Bespoke transparent PNG cutouts + matched Part 1 HD cutouts
             "npc_xu", "xu", "prof_xu" -> "art_generated/npc_xu.png"
-            "npc_ling", "ling", "lingshuanghua" -> "legacy_ported/sprites/spr_156_f0.png"
+            "npc_ling", "ling", "lingshuanghua" -> "art_generated/npc_ling.png"
+            "npc_suxinglan", "suxinglan" -> "art_generated/npc_suxinglan.png"
+            "npc_guci", "guci" -> "art_generated/npc_guci.png"
             "npc_emperor", "emperor", "xiandi" -> "legacy_ported/sprites/spr_151_f0.png"
-            "npc_suxinglan", "suxinglan" -> "legacy_ported/sprites/spr_153_f0.png"
             "npc_queen", "queen", "xiwangmu" -> "legacy_ported/sprites/spr_155_f0.png"
             "npc_qingning", "qingning", "huqingning" -> "legacy_ported/sprites/spr_154_f0.png"
             "npc_wangruoli", "wangruoli" -> "legacy_ported/sprites/spr_154_f0.png"
             "npc_qiuyuelan", "qiuyuelan" -> "legacy_ported/sprites/spr_156_f0.png"
             "npc_xuanmingzi", "xuanmingzi" -> "legacy_ported/sprites/spr_152_f0.png"
-            "npc_guci", "guci" -> "legacy_ported/sprites/spr_153_f0.png"
             "npc_laolu", "laolu" -> "legacy_ported/sprites/spr_152_f0.png"
             "foxking", "npc_foxking", "yanluo", "npc_yanluo" -> "legacy_ported/sprites/spr_151_f0.png"
             "npc_clerk", "clerk", "npc_lurenjia", "lurenjia" -> "legacy_ported/sprites/spr_153_f0.png"

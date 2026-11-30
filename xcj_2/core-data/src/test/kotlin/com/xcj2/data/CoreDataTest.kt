@@ -265,8 +265,11 @@ class CoreDataTest {
         }
         assertEquals(6, heroPaths.size, "All 6 playable heroes must have distinct portrait files")
         assertEquals("art_generated/hero_su.png", AssetPortraitResolver.resolvePortraitPath("hero_su"))
-        assertEquals("art_generated/npc_xu.png", AssetPortraitResolver.resolvePortraitPath("npc_xu"))
-        assertTrue(File(assetsDir, "art_generated/npc_xu.png").exists(), "Missing npc_xu.png")
+        listOf("npc_xu", "npc_ling", "npc_suxinglan", "npc_guci").forEach { npcKey ->
+            val expected = "art_generated/$npcKey.png"
+            assertEquals(expected, AssetPortraitResolver.resolvePortraitPath(npcKey))
+            assertTrue(File(assetsDir, expected).exists(), "Missing $expected")
+        }
 
         db.xingXiu.values.forEach { xx ->
             val p1 = AssetPortraitResolver.resolvePortraitPath("xx_${xx.id.lowercase()}")
