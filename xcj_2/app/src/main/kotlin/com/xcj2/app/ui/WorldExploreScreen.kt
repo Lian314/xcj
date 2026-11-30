@@ -1,14 +1,17 @@
 package com.xcj2.app.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -108,96 +111,121 @@ fun WorldExploreScreen(vm: GameViewModel, state: GameUiState) {
 
         // Part 1 Rule (`HeroControl.java:1067`): Hide ALL World HUD when Dialogue / Modals / Overlays are open!
         if (!hideWorldHud) {
-            // Top-Left: Antique Ink & Parchment Location Crest + Protagonist Avatar & HP/MP + Clean Objective
-            GuofengParchmentBox(
+            // Top-Left: Featherweight Boutique Obsidian-Silk Crest (leaves maximum viewport open to the 2D world!)
+            Row(
                 modifier = Modifier
                     .align(Alignment.TopStart)
                     .windowInsetsPadding(WindowInsets.safeDrawing)
-                    .padding(10.dp)
-                    .widthIn(max = 340.dp),
-                compact = true,
-                darkInk = true,
-                fillAlpha = 0.88f,
-                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp)
+                    .padding(start = 12.dp, top = 10.dp)
+                    .widthIn(max = 316.dp)
+                    .background(
+                        Brush.horizontalGradient(
+                            listOf(Color(0xD4140E0A), Color(0xB818120D), Color(0x4018120D))
+                        ),
+                        RoundedCornerShape(topStart = 26.dp, bottomStart = 26.dp, topEnd = 6.dp, bottomEnd = 6.dp)
+                    )
+                    .border(
+                        width = 0.8.dp,
+                        brush = Brush.horizontalGradient(
+                            listOf(Color(0xD8DFC285), Color(0x66C7A86B), Color.Transparent)
+                        ),
+                        shape = RoundedCornerShape(topStart = 26.dp, bottomStart = 26.dp, topEnd = 6.dp, bottomEnd = 6.dp)
+                    )
+                    .clickable { vm.openSystemMenu(0) }
+                    .padding(start = 4.dp, end = 16.dp, top = 4.dp, bottom = 4.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(9.dp)
             ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        PortraitAvatar(
-                            portraitKey = leadDef?.portraitKey ?: "hero_fang",
-                            fallbackLabel = leadDef?.name ?: "方天涯",
-                            modifier = Modifier.size(44.dp),
-                            circle = true
-                        )
-                        Spacer(Modifier.height(3.dp))
-                        GuofengStatBar(curHp, maxHp, GuofengBarKind.HP, modifier = Modifier.width(52.dp), height = 7.dp, showOrnateFrame = false)
-                        Spacer(Modifier.height(2.dp))
-                        GuofengStatBar(curMp, maxMp, GuofengBarKind.MP, modifier = Modifier.width(52.dp), height = 6.dp, showOrnateFrame = false)
-                    }
-                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                PortraitAvatar(
+                    portraitKey = leadDef?.portraitKey ?: "hero_fang",
+                    fallbackLabel = leadDef?.name ?: "方天涯",
+                    modifier = Modifier.size(44.dp),
+                    borderColor = Color(0xFFE5C885),
+                    circle = true
+                )
+                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
                         GuofengThickText(
                             text = "${room.sceneName} · ${room.roomName}",
-                            fontSize = 14.sp,
-                            color = GuofengColors.ImperialGold,
+                            fontSize = 13.sp,
+                            color = Color(0xFFFFEDC0),
                             maxLines = 1
                         )
+                    }
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        GuofengStatBar(curHp, maxHp, GuofengBarKind.HP, modifier = Modifier.width(68.dp), height = 6.dp, showOrnateFrame = false)
+                        GuofengStatBar(curMp, maxMp, GuofengBarKind.MP, modifier = Modifier.width(54.dp), height = 6.dp, showOrnateFrame = false)
                         Text(
-                            text = cleanObjective,
-                            color = Color(0xFFF6EDD6),
-                            fontSize = 11.sp,
-                            maxLines = 2
-                        )
-                        Text(
-                            text = "星宿 ${ws.xingXiuCount}/28 ｜ 银两 ${ws.gold} ｜ 星石 ${ws.starStone}",
-                            color = GuofengColors.JadeBright,
-                            fontSize = 10.sp
+                            text = "宿${ws.xingXiuCount}/28 · ${ws.gold}两",
+                            color = Color(0xFF8BEAD8),
+                            fontSize = 10.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            maxLines = 1
                         )
                     }
+                    Text(
+                        text = cleanObjective,
+                        color = Color(0xDDECE1C8),
+                        fontSize = 10.5.sp,
+                        maxLines = 1
+                    )
                 }
             }
 
-            // Top-Right: Sculpted Circular Corner Medallions (Part 1 HeroControl aesthetic)
+            // Top-Right: Unified Boutique Obsidian-Jade & Gold Medallions
             Row(
                 modifier = Modifier
                     .align(Alignment.TopEnd)
                     .windowInsetsPadding(WindowInsets.safeDrawing)
-                    .padding(10.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    .padding(end = 12.dp, top = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 GuofengMedallionButton(
-                    label = if (ws.riftModeActive) "星瞳·里" else "星瞳",
+                    label = if (ws.riftModeActive) "里界" else "星瞳",
+                    icon = GuofengHudIcon.EYE,
                     active = ws.riftModeActive,
+                    size = 44.dp,
                     onClick = { vm.toggleRiftMode() }
                 )
                 GuofengMedallionButton(
                     label = "星宿群",
+                    icon = GuofengHudIcon.CHAT,
                     badgeCount = unreadChats,
+                    size = 44.dp,
                     onClick = { vm.openPhoneChat() }
                 )
                 GuofengMedallionButton(
                     label = "传送",
+                    icon = GuofengHudIcon.COMPASS,
+                    size = 44.dp,
                     onClick = { vm.setShowFastTravel(true) }
                 )
                 GuofengMedallionButton(
                     label = "菜单",
-                    spriteAssetPath = "legacy_ported/sprites/spr_61_f3.png",
+                    icon = GuofengHudIcon.MENU,
                     accentCrimson = true,
+                    size = 44.dp,
                     onClick = { vm.openSystemMenu() }
                 )
             }
 
-            // Bottom-Left: Quick-Save Corner Medallion (`HeroControl.java:1080` + `spr_61_f2.png`)
+            // Bottom-Left: Quick-Save Boutique Seal Medallion
             Box(
                 modifier = Modifier
                     .align(Alignment.BottomStart)
                     .windowInsetsPadding(WindowInsets.safeDrawing)
-                    .padding(12.dp)
+                    .padding(start = 14.dp, bottom = 12.dp)
             ) {
                 GuofengMedallionButton(
                     label = "快存",
-                    spriteAssetPath = "legacy_ported/sprites/spr_61_f2.png",
+                    icon = GuofengHudIcon.SAVE,
+                    size = 44.dp,
                     onClick = { vm.saveToSlot("SLOT_1") }
                 )
             }
@@ -207,28 +235,32 @@ fun WorldExploreScreen(vm: GameViewModel, state: GameUiState) {
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
                     .windowInsetsPadding(WindowInsets.safeDrawing)
-                    .padding(12.dp),
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-                verticalAlignment = Alignment.CenterVertically
+                    .padding(end = 14.dp, bottom = 12.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                verticalAlignment = Alignment.Bottom
             ) {
                 if (nearInteractionLabel != null) {
                     GuofengMedallionButton(
                         label = nearInteractionLabel,
+                        icon = GuofengHudIcon.INTERACT,
                         accentCrimson = true,
-                        size = 58.dp,
+                        size = 52.dp,
                         onClick = { worldViewRef?.interactNearest() }
                     )
                 }
                 if (!room.isSafeZone) {
                     GuofengMedallionButton(
                         label = "巡敌",
+                        icon = GuofengHudIcon.BATTLE,
+                        size = 44.dp,
                         onClick = { vm.triggerWildEncounter() }
                     )
                 }
                 GuofengMedallionButton(
                     label = if (ws.swordFlightActive) "御剑中" else "御剑",
-                    spriteAssetPath = "legacy_ported/sprites/spr_61_f4.png",
+                    icon = GuofengHudIcon.SWORD,
                     active = ws.swordFlightActive,
+                    size = 44.dp,
                     onClick = { vm.toggleSwordFlight() }
                 )
             }

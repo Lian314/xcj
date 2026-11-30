@@ -138,27 +138,33 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         strokeWidth = 2.5f
     }
     private val labelPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = Color.rgb(245, 236, 212)
-        textSize = 17f
+        color = Color.rgb(252, 244, 224)
+        textSize = 14f
         textAlign = Paint.Align.CENTER
         isFakeBoldText = true
     }
     private val labelBgPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = Color.argb(215, 36, 22, 14)
+        color = Color.argb(175, 18, 13, 10)
     }
     private val labelBorderPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = Color.rgb(153, 129, 113)
+        color = Color.argb(175, 212, 180, 118)
         style = Paint.Style.STROKE
-        strokeWidth = 2f
+        strokeWidth = 1.2f
     }
     private val ringPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.STROKE
-        strokeWidth = 10f
+        strokeWidth = 8f
     }
     private val portalRingPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.STROKE
-        strokeWidth = 3f
+        strokeWidth = 2f
     }
+    private val portalDashPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        style = Paint.Style.STROKE
+        strokeWidth = 1.6f
+        pathEffect = DashPathEffect(floatArrayOf(8f, 6f), 0f)
+    }
+    private val ambientMotePaint = Paint(Paint.ANTI_ALIAS_FLAG)
     private val joyBasePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         color = Color.argb(90, 255, 255, 255)
         style = Paint.Style.STROKE
@@ -234,16 +240,42 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         }
         val legacyMapId = when (ts) {
             "campus_modern" -> when {
-                r.roomId.endsWith("R01") || r.roomId.endsWith("R03") -> 20
-                r.roomId.endsWith("R02") || r.roomId.endsWith("R04") -> 19
-                else -> 16
+                r.roomId.endsWith("R01") -> 5   // 男寝404室：温馨木质双桌卧室室内图
+                r.roomId.endsWith("R02") -> 8   // 第三教学楼：讲台排座大讲堂
+                r.roomId.endsWith("R03") -> 21  // 校园主大道：开阔青瓦石板书院广场
+                r.roomId.endsWith("R04") -> 29  // 人文学院花园：溪桥花庭园林
+                r.roomId.endsWith("R05") -> 11  // 图书馆古籍层：古雅大藏书殿
+                else -> 28                      // 校史馆操场：金秋庭院广场
             }
-            "city_modern" -> if (r.roomId.endsWith("R02") || r.roomId.endsWith("R04")) 25 else 24
-            "subway_rift" -> if (r.roomId.endsWith("R02") || r.roomId.endsWith("R04")) 6 else 4
-            "night_market" -> if (r.roomId.endsWith("R01") || r.roomId.endsWith("R03")) 25 else 27
-            "retro_park" -> if (r.roomId.endsWith("R02") || r.roomId.endsWith("R04")) 26 else 21
-            "cyber_dc" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R05")) 23 else 7
-            "guixu_hq" -> if (r.roomId.endsWith("R02") || r.roomId.endsWith("R04")) 10 else 9
+            "city_modern" -> when {
+                r.roomId.endsWith("R02") -> 12  // 24小时便利店：温馨木质商铺
+                r.roomId.endsWith("R03") -> 6   // 后巷猫咖：雅致茶座室内
+                r.roomId.endsWith("R04") -> 7   // 老街旧书城：静谧书房室内
+                r.roomId.endsWith("R05") -> 28  // 商业街十字口：金秋古街
+                else -> 24                      // 银杏路商业街：金秋银杏长街
+            }
+            "subway_rift" -> if (r.roomId.endsWith("R02") || r.roomId.endsWith("R04")) 36 else 34
+            "night_market" -> when {
+                r.roomId.endsWith("R02") -> 27  // 古玩盲盒巷：秋色集市小道
+                r.roomId.endsWith("R03") -> 6   // 编辑部室内
+                r.roomId.endsWith("R04") -> 7   // 路人甲剧本杀店
+                r.roomId.endsWith("R05") -> 24  // 奶茶院烤炉
+                else -> 28                      // 老城夜市主街
+            }
+            "retro_park" -> when {
+                r.roomId.endsWith("R01") -> 12  // 装机改装店
+                r.roomId.endsWith("R02") -> 6   // 怀旧网吧大厅
+                r.roomId.endsWith("R03") -> 4   // 1998旧机房
+                else -> 21                      // 软件园中庭
+            }
+            "cyber_dc" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R05")) 36 else 34
+            "guixu_hq" -> when {
+                r.roomId.endsWith("R01") -> 11  // 总部一楼大厅
+                r.roomId.endsWith("R03") -> 22  // 66层生态花园中庭
+                r.roomId.endsWith("R04") -> 10  // 88层总裁办公室
+                r.roomId.endsWith("R05") -> 36  // 星能反应堆核心
+                else -> 9                       // 42层KPI办公大堂
+            }
             "star_rift" -> 34
             "coastal_obs" -> if (r.roomId.endsWith("R04") || r.roomId.endsWith("R02")) 31 else 28
             "fengdu_cyber" -> when {
@@ -251,8 +283,8 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
                 r.roomId.endsWith("R05") || r.roomId.endsWith("R06") -> 33
                 else -> 30
             }
-            "heaven_celestial" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R06")) 35 else 22
-            "tianxingyan_final" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R04")) 35 else 34
+            "heaven_celestial" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R06")) 36 else 22
+            "tianxingyan_final" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R04")) 36 else 34
             else -> 14
         }
         return "maps_baked/legacy_map_${legacyMapId}.webp"
@@ -655,16 +687,27 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         val mapPxH = r.height * TILE_SIZE
         val bakedBmp = currentBakedMapBitmap
         if (bakedBmp != null && !bakedBmp.isRecycled) {
-            tmpSrcRect.set(0, 0, bakedBmp.width, bakedBmp.height)
+            // Aspect-preserving center-crop so beds, desks, paving stones & trees NEVER squish or stretch!
+            val bmpW = bakedBmp.width.toFloat()
+            val bmpH = bakedBmp.height.toFloat()
+            val dstAspect = mapPxW / mapPxH.coerceAtLeast(1f)
+            val srcAspect = bmpW / bmpH.coerceAtLeast(1f)
+            if (srcAspect > dstAspect) {
+                val cropW = (bmpH * dstAspect).toInt().coerceIn(1, bakedBmp.width)
+                val xOff = (bakedBmp.width - cropW) / 2
+                tmpSrcRect.set(xOff, 0, xOff + cropW, bakedBmp.height)
+            } else {
+                val cropH = (bmpW / dstAspect).toInt().coerceIn(1, bakedBmp.height)
+                val yOff = (bakedBmp.height - cropH) / 2
+                tmpSrcRect.set(0, yOff, bakedBmp.width, yOff + cropH)
+            }
             tmpRect.set(-camX, -camY, mapPxW - camX, mapPxH - camY)
             canvas.drawBitmap(bakedBmp, tmpSrcRect, tmpRect, spritePaint)
+            // Keep daytime maps bright & crystal-clean; only apply subtle atmosphere in Rift / Fengdu / Celestial
             val tintAlphaColor = when {
-                isRiftLayer -> Color.argb(115, 22, 14, 72)
-                r.sceneId in setOf("S00", "S01") -> Color.argb(26, 30, 56, 98)
-                r.sceneId in setOf("S02", "S05", "S06") -> Color.argb(40, 16, 30, 74)
-                r.sceneId == "S03" -> Color.argb(24, 210, 118, 42)
-                r.sceneId == "S11" -> Color.argb(56, 28, 16, 62)
-                r.sceneId in setOf("S12", "S13", "S14", "S15") -> Color.argb(22, 245, 200, 110)
+                isRiftLayer -> Color.argb(102, 18, 12, 66)
+                r.sceneId == "S11" -> Color.argb(44, 24, 14, 54)
+                r.sceneId in setOf("S12", "S13", "S14", "S15") -> Color.argb(16, 250, 212, 125)
                 else -> Color.TRANSPARENT
             }
             if (tintAlphaColor != Color.TRANSPARENT) {
@@ -699,20 +742,34 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
             }
         }
 
-        // Doors / Animated Star-Gate Portals
+        // Doors / Refined Golden-Jade Star-Gate Floor Runes
         for (i in r.doors.indices) {
             val door = r.doors[i]
             if (door.requireRift && !isRiftLayer) continue
             val sx = door.x * TILE_SIZE + TILE_SIZE * 0.5f - camX
             val sy = door.y * TILE_SIZE + TILE_SIZE * 0.5f - camY
-            val pulse = 3.5f * sin(animTimeSec * 4.2f)
-            actorPaint.color = if (door.requireRift) Color.argb(120, 175, 85, 255) else Color.argb(110, 52, 224, 210)
-            canvas.drawCircle(sx, sy, 23f + pulse, actorPaint)
-            portalRingPaint.color = if (door.requireRift) Color.rgb(210, 145, 255) else Color.rgb(100, 245, 235)
-            canvas.drawCircle(sx, sy, 18f - pulse * 0.4f, portalRingPaint)
-            actorPaint.color = Color.rgb(255, 238, 175)
-            canvas.drawCircle(sx, sy, 6f, actorPaint)
-            drawTag(canvas, sx, sy - 30f, doorLabels[door.id] ?: door.targetRoomId)
+            val pulse = 2.2f * sin(animTimeSec * 3.4f)
+            // Soft elliptical ground sigil
+            actorPaint.color = if (door.requireRift) Color.argb(62, 175, 110, 255) else Color.argb(58, 246, 210, 110)
+            tmpRect.set(sx - 24f - pulse, sy - 12f - pulse * 0.5f, sx + 24f + pulse, sy + 16f + pulse * 0.5f)
+            canvas.drawOval(tmpRect, actorPaint)
+            // Rotating delicate dashed outer rune ring
+            canvas.save()
+            canvas.translate(sx, sy + 2f)
+            canvas.scale(1f, 0.56f)
+            canvas.rotate(animTimeSec * 32f)
+            portalDashPaint.color = if (door.requireRift) Color.argb(200, 214, 156, 255) else Color.argb(210, 246, 214, 128)
+            canvas.drawCircle(0f, 0f, 22f, portalDashPaint)
+            canvas.restore()
+            // Subtle floating golden starlight diamond
+            val floatY = sy - 8f + 3f * sin(animTimeSec * 4.2f + i)
+            actorPaint.color = if (door.requireRift) Color.argb(225, 224, 185, 255) else Color.argb(235, 255, 236, 170)
+            canvas.save()
+            canvas.translate(sx, floatY)
+            canvas.rotate(45f)
+            canvas.drawRect(-4.5f, -4.5f, 4.5f, 4.5f, actorPaint)
+            canvas.restore()
+            drawTag(canvas, sx, sy - 24f, doorLabels[door.id] ?: door.targetRoomId)
         }
 
         // Detailed Layered Treasure Chests
@@ -722,7 +779,8 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
             if (ch.tier == "RIFT" && !isRiftLayer) continue
             val sx = ch.x * TILE_SIZE + TILE_SIZE * 0.5f - camX
             val sy = ch.y * TILE_SIZE + TILE_SIZE * 0.5f - camY
-            drawChest(canvas, ch, sx, sy)
+            val nearPlayer = hypot((ch.x * TILE_SIZE - playerX).toDouble(), (ch.y * TILE_SIZE - playerY).toDouble()) <= TILE_SIZE * 3.2
+            drawChest(canvas, ch, sx, sy, showLabel = nearPlayer || ch.tier != "NORMAL")
         }
 
         // Zero-allocation Y-sorted draw: NPCs above player -> Followers -> Player -> NPCs below player
@@ -740,6 +798,20 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
             if (sy > psy) drawNpc(canvas, npc, npc.x * TILE_SIZE + TILE_SIZE * 0.5f - camX, sy, i)
         }
         drawQuestTrackerArrow(canvas, psx, psy, playerX, playerY)
+
+        // Subtle zero-allocation ambient drifting light motes / sunlit dust particles
+        for (m in 0 until 16) {
+            val phase = (animTimeSec * (0.045f + (m % 4) * 0.012f) + m * 0.173f) % 1f
+            val mx = ((m * 97.3f + phase * 180f + 24f * sin(animTimeSec * 1.4f + m)) % logicalW + logicalW) % logicalW
+            val my = ((1f - phase) * logicalH + 14f * cos(animTimeSec * 1.1f + m * 0.7f)) % logicalH
+            val alpha = (sin(phase * PI).toFloat() * (if (isRiftLayer) 145f else 95f)).toInt().coerceIn(0, 180)
+            ambientMotePaint.color = if (isRiftLayer) {
+                Color.argb(alpha, 130, 245, 255)
+            } else {
+                Color.argb(alpha, 255, 232, 168)
+            }
+            canvas.drawCircle(mx, my, if (m % 3 == 0) 2.8f else 1.9f, ambientMotePaint)
+        }
     }
 
     private fun drawFollowersAndPlayer(canvas: Canvas, psx: Float, psy: Float, camX: Float, camY: Float) {
@@ -817,60 +889,65 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         canvas.restore()
     }
 
-    private fun drawChest(canvas: Canvas, ch: ChestDefinition, sx: Float, sy: Float) {
+    private fun drawChest(canvas: Canvas, ch: ChestDefinition, sx: Float, sy: Float, showLabel: Boolean = true) {
         val bob = if (ch.tier == "RIFT") 2.5f * sin(animTimeSec * 4.5f) else 0f
         // Ground shadow
-        tmpRect.set(sx - 22f, sy + 10f, sx + 22f, sy + 22f)
+        tmpRect.set(sx - 20f, sy + 9f, sx + 20f, sy + 20f)
         canvas.drawOval(tmpRect, shadowPaint)
 
-        // Subtle aura for RARE & RIFT chests
-        if (ch.tier == "RIFT" || ch.tier == "RARE") {
-            actorPaint.color = if (ch.tier == "RIFT") Color.argb(75, 185, 95, 255) else Color.argb(65, 255, 206, 72)
-            canvas.drawCircle(sx, sy + bob, 26f + 2f * sin(animTimeSec * 5f), actorPaint)
+        // Warm glint aura
+        val auraAlpha = (42 + 22 * sin(animTimeSec * 3.8f)).toInt().coerceIn(20, 80)
+        actorPaint.color = when (ch.tier) {
+            "RIFT" -> Color.argb(auraAlpha + 15, 185, 110, 255)
+            "RARE" -> Color.argb(auraAlpha + 15, 255, 212, 86)
+            else -> Color.argb(auraAlpha, 245, 200, 108)
         }
+        canvas.drawCircle(sx, sy + bob, 22f, actorPaint)
 
         // Chest body
         val bodyColor = when (ch.tier) {
-            "RIFT" -> Color.rgb(92, 42, 162)
-            "RARE" -> Color.rgb(176, 114, 24)
-            else -> Color.rgb(138, 86, 42)
+            "RIFT" -> Color.rgb(86, 40, 152)
+            "RARE" -> Color.rgb(168, 108, 22)
+            else -> Color.rgb(122, 74, 36)
         }
         val lidColor = when (ch.tier) {
-            "RIFT" -> Color.rgb(148, 84, 232)
-            "RARE" -> Color.rgb(245, 188, 56)
-            else -> Color.rgb(186, 122, 62)
+            "RIFT" -> Color.rgb(142, 80, 224)
+            "RARE" -> Color.rgb(238, 182, 52)
+            else -> Color.rgb(168, 108, 52)
         }
         val trimColor = when (ch.tier) {
-            "RIFT" -> Color.rgb(88, 242, 235)
-            "RARE" -> Color.rgb(255, 236, 148)
-            else -> Color.rgb(235, 186, 94)
+            "RIFT" -> Color.rgb(120, 242, 238)
+            "RARE" -> Color.rgb(255, 238, 156)
+            else -> Color.rgb(232, 192, 110)
         }
-        tmpRect.set(sx - 20f, sy - 12f + bob, sx + 20f, sy + 14f + bob)
+        tmpRect.set(sx - 18f, sy - 10f + bob, sx + 18f, sy + 12f + bob)
         actorPaint.color = bodyColor
-        canvas.drawRoundRect(tmpRect, 6f, 6f, actorPaint)
+        canvas.drawRoundRect(tmpRect, 5f, 5f, actorPaint)
 
         // Chest curved top lid
-        tmpRect2.set(sx - 21f, sy - 17f + bob, sx + 21f, sy - 1f + bob)
+        tmpRect2.set(sx - 19f, sy - 15f + bob, sx + 19f, sy - 1f + bob)
         actorPaint.color = lidColor
-        canvas.drawRoundRect(tmpRect2, 7f, 7f, actorPaint)
+        canvas.drawRoundRect(tmpRect2, 6f, 6f, actorPaint)
 
         // Metallic trim border & clasp
         chestTrimPaint.color = trimColor
-        canvas.drawRoundRect(tmpRect, 6f, 6f, chestTrimPaint)
+        canvas.drawRoundRect(tmpRect, 5f, 5f, chestTrimPaint)
         actorPaint.color = trimColor
-        tmpRect2.set(sx - 4f, sy - 5f + bob, sx + 4f, sy + 4f + bob)
+        tmpRect2.set(sx - 3.5f, sy - 4f + bob, sx + 3.5f, sy + 4f + bob)
         canvas.drawRoundRect(tmpRect2, 2f, 2f, actorPaint)
 
-        drawTag(
-            canvas,
-            sx,
-            sy - 24f + bob,
-            when (ch.tier) {
-                "RIFT" -> "星隙宝箱"
-                "RARE" -> "秘藏宝箱"
-                else -> "宝箱"
-            }
-        )
+        if (showLabel) {
+            drawTag(
+                canvas,
+                sx,
+                sy - 21f + bob,
+                when (ch.tier) {
+                    "RIFT" -> "星隙宝箱"
+                    "RARE" -> "秘藏宝箱"
+                    else -> "宝箱"
+                }
+            )
+        }
     }
 
     private fun drawNpc(canvas: Canvas, npc: NpcPlacement, sx: Float, sy: Float, index: Int) {
@@ -977,10 +1054,10 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
     }
 
     private fun drawTag(canvas: Canvas, cx: Float, baselineY: Float, text: String) {
-        val w = labelPaint.measureText(text) + 18f
-        tmpRect.set(cx - w / 2f, baselineY - 20f, cx + w / 2f, baselineY + 6f)
-        canvas.drawRoundRect(tmpRect, 5f, 5f, labelBgPaint)
-        canvas.drawRoundRect(tmpRect, 5f, 5f, labelBorderPaint)
+        val w = labelPaint.measureText(text) + 16f
+        tmpRect.set(cx - w / 2f, baselineY - 16f, cx + w / 2f, baselineY + 5f)
+        canvas.drawRoundRect(tmpRect, 10f, 10f, labelBgPaint)
+        canvas.drawRoundRect(tmpRect, 10f, 10f, labelBorderPaint)
         canvas.drawText(text, cx, baselineY, labelPaint)
     }
 

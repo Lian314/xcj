@@ -2,22 +2,26 @@ package com.xcj2.app.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.*
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
@@ -26,6 +30,9 @@ import androidx.compose.ui.unit.sp
 import com.xcj2.app.GameUiState
 import com.xcj2.app.GameViewModel
 import com.xcj2.model.EndingId
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
 
 @Composable
 fun TitleScreen(vm: GameViewModel, state: GameUiState) {
@@ -38,24 +45,32 @@ fun TitleScreen(vm: GameViewModel, state: GameUiState) {
     val arrowOffset by infTransition.animateFloat(
         initialValue = 0f,
         targetValue = 5f,
-        animationSpec = infiniteRepeatable(tween(750, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+        animationSpec = infiniteRepeatable(tween(780, easing = FastOutSlowInEasing), RepeatMode.Reverse),
         label = "arrowBob"
+    )
+    val petalPhase by infTransition.animateFloat(
+        initialValue = 0f,
+        targetValue = 1f,
+        animationSpec = infiniteRepeatable(tween(14000, easing = LinearEasing), RepeatMode.Restart),
+        label = "petalDrift"
     )
 
     val hasAnySave = state.saveSlots.isNotEmpty()
     val menuItems = remember(hasAnySave, state.saveSlots.size, state.metaProfile.unlockedEndings.size, state.bgmEnabled) {
         listOf(
-            "开始新程" to { vm.startNewGame() },
-            (if (hasAnySave) "读取存档（${state.saveSlots.size}）" else "读取存档（空）") to {
+            "开始新程" to { vm.audio.playSfx("sfx_2"); vm.startNewGame() },
+            (if (hasAnySave) "读取存档 · ${state.saveSlots.size}" else "读取存档") to {
+                vm.audio.playSfx("sfx_1")
                 showLoadSlotDialog = true
             },
-            "前情速通" to { vm.setShowRecap(true) },
-            "结局画廊（${state.metaProfile.unlockedEndings.size}/8）" to { vm.setShowEndingGallery(true) },
-            (if (state.bgmEnabled) "仙乐：开启" else "仙乐：静音") to { vm.toggleBgm() }
+            "前情速通" to { vm.audio.playSfx("sfx_1"); vm.setShowRecap(true) },
+            "结局画廊 · ${state.metaProfile.unlockedEndings.size}/8" to { vm.audio.playSfx("sfx_1"); vm.setShowEndingGallery(true) },
+            (if (state.bgmEnabled) "仙乐 · 开" else "仙乐 · 静") to { vm.audio.playSfx("sfx_1"); vm.toggleBgm() }
         )
     }
 
-    Box(modifier = Modifier.fillMaxSize()) {
+    Box(modifier = Modifier.fillMaxSize().background(Color(0xFFFDFDFB))) {
+        // 1. Pure, luminous Part 1 snow-white Xuan-paper ink-wash cover (ZERO muddy scrim!)
         if (bgBitmap != null) {
             Image(
                 bitmap = bgBitmap,
@@ -64,149 +79,202 @@ fun TitleScreen(vm: GameViewModel, state: GameUiState) {
                 modifier = Modifier.fillMaxSize()
             )
         }
-        // Subtle warm ink-wash edge framing preserving Part 1's bright celestial armillary + heroine cover
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(
-                    Brush.horizontalGradient(
-                        listOf(
-                            Color(0x2818100A),
-                            Color(0x1018100A),
-                            Color(0x1818100A)
-                        )
-                    )
-                )
-        )
 
+        // 2. Serene drifting peach-blossom petals & pale champagne starlight motes
+        Canvas(modifier = Modifier.fillMaxSize()) {
+            val w = size.width
+            val h = size.height
+            for (i in 0 until 14) {
+                val seed = i * 0.371f
+                val progress = (petalPhase + seed) % 1f
+                val x = ((i * 0.083f + progress * 0.24f + sin((progress * 2f * PI + i).toDouble()).toFloat() * 0.03f) % 1.05f) * w
+                val y = (progress * 1.15f - 0.08f) * h
+                val r = (2.6f + (i % 3) * 1.4f).dp.toPx()
+                val alpha = (sin(progress * PI).toFloat() * 0.45f).coerceIn(0f, 0.45f)
+                val col = if (i % 3 == 0) Color(0xFFE99BB0).copy(alpha = alpha)
+                else Color(0xFFD6B36A).copy(alpha = alpha * 0.85f)
+                drawOval(
+                    color = col,
+                    topLeft = Offset(x, y),
+                    size = androidx.compose.ui.geometry.Size(r * 1.6f, r * 0.85f)
+                )
+            }
+        }
+
+        // 3. Boutique Chinese Calligraphy Composition (generous whitespace + floating ink menu + unobstructed right heroine)
         Row(
             modifier = Modifier
                 .fillMaxSize()
                 .windowInsetsPadding(WindowInsets.safeDrawing)
-                .padding(horizontal = 28.dp, vertical = 18.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(18.dp)
+                .padding(start = 34.dp, end = 24.dp, top = 16.dp, bottom = 16.dp),
+            verticalAlignment = Alignment.CenterVertically
         ) {
-            // Left: Authentic Part 1 Black-Ink Calligraphy Logo (`img_33.png`) + Crimson Seal「贰 · 星落凡尘」
+            // Left: Pure Part 1 Vertical Ink Logo (`img_33.png`) + Carved Vermilion Seal「贰」+ Vertical Ink Subtitle
             Row(
-                modifier = Modifier.weight(1.05f),
+                modifier = Modifier.weight(0.92f),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(14.dp)
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 if (logoBitmap != null) {
                     Image(
                         bitmap = logoBitmap,
                         contentDescription = "星辰劫",
                         contentScale = ContentScale.Fit,
-                        modifier = Modifier.height(235.dp)
+                        modifier = Modifier.height(250.dp)
                     )
                 }
-                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                Column(
+                    modifier = Modifier.padding(top = 56.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    // Authentic carved vermilion seal stamp 「贰」
+                    Box(
+                        modifier = Modifier
+                            .size(30.dp)
+                            .background(Color(0xFF9F221A), RoundedCornerShape(3.dp))
+                            .border(1.dp, Color(0xFFEAD4B5), RoundedCornerShape(3.dp)),
+                        contentAlignment = Alignment.Center
                     ) {
-                        Box(
-                            modifier = Modifier
-                                .background(GuofengColors.CrimsonSeal, RoundedCornerShape(3.dp))
-                                .border(1.5.dp, GuofengColors.ImperialGold, RoundedCornerShape(3.dp))
-                                .padding(horizontal = 10.dp, vertical = 4.dp)
-                        ) {
-                            GuofengThickText("贰 · 星落凡尘", fontSize = 18.sp, color = GuofengColors.ImperialGold)
-                        }
                         Text(
-                            text = "正统续篇",
-                            fontSize = 13.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = GuofengColors.InkDark
+                            text = "贰",
+                            color = Color(0xFFFAF3E4),
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.ExtraBold
                         )
                     }
-                    Text(
-                        text = "「天道给你写好了最优解，但人类偏要选那个带 Bug 的选项。」",
-                        fontSize = 13.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = GuofengColors.InkDark
-                    )
-                    Text(
-                        text = "十八章主线 · 廿八星宿全归位 · 六人三换御剑行 · 八大宿命结局",
-                        fontSize = 11.sp,
-                        fontWeight = FontWeight.SemiBold,
-                        color = GuofengColors.CrimsonSeal
-                    )
+                    // Vertical ink calligraphy subtitle 「星落凡尘」
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(3.dp)
+                    ) {
+                        listOf("星", "落", "凡", "尘").forEach { ch ->
+                            Text(
+                                text = ch,
+                                color = Color(0xFF2B221D),
+                                fontSize = 15.sp,
+                                fontWeight = FontWeight.Bold
+                            )
+                        }
+                    }
                 }
             }
 
-            // Center: Floating Calligraphy Navigation flanked by Part 1 Gold Arrows (`img_17.png`), leaving the heroine on the right unobstructed!
+            // Center: Floating Pure Ink-Wash Calligraphy Menu (ZERO grey rectangles!)
             Column(
-                modifier = Modifier.width(270.dp),
+                modifier = Modifier.width(236.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(8.dp)
+                verticalArrangement = Arrangement.spacedBy(4.dp)
             ) {
                 menuItems.forEachIndexed { idx, (label, action) ->
-                    val enabled = true
                     val isFocused = idx == focusedIndex
-                    Row(
+                    val interaction = remember { MutableInteractionSource() }
+                    val pressed by interaction.collectIsPressedAsState()
+                    val itemScale by animateFloatAsState(if (pressed) 0.95f else 1f, label = "titleItemScale_$idx")
+
+                    Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(44.dp)
-                            .alpha(if (enabled) 1f else 0.48f)
-                            .clickable(enabled = enabled) {
+                            .height(42.dp)
+                            .graphicsLayer(scaleX = itemScale, scaleY = itemScale)
+                            .clickable(interactionSource = interaction, indication = null) {
                                 focusedIndex = idx
                                 action()
                             },
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.Center
+                        contentAlignment = Alignment.Center
                     ) {
                         if (isFocused) {
-                            CroppedAssetImage(
-                                assetPath = "xcj1_hd/img_17.png",
-                                srcX = 66,
-                                srcY = 0,
-                                srcW = 66,
-                                srcH = 72,
-                                contentDescription = null,
-                                modifier = Modifier.size(22.dp).offset(x = (-arrowOffset).dp)
+                            // Subtle misty vermilion-gold brush ribbon behind active calligraphy item
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(34.dp)
+                                    .background(
+                                        Brush.horizontalGradient(
+                                            listOf(
+                                                Color.Transparent,
+                                                Color(0x249E2219),
+                                                Color(0x32B83225),
+                                                Color(0x249E2219),
+                                                Color.Transparent
+                                            )
+                                        )
+                                    )
                             )
-                            Spacer(Modifier.width(6.dp))
-                        } else {
-                            Spacer(Modifier.width(28.dp))
+                            // Delicate fading gold ink-rule beneath active item
+                            Box(
+                                modifier = Modifier
+                                    .align(Alignment.BottomCenter)
+                                    .fillMaxWidth(0.76f)
+                                    .height(1.dp)
+                                    .background(
+                                        Brush.horizontalGradient(
+                                            listOf(
+                                                Color.Transparent,
+                                                Color(0xCCAA2D22),
+                                                Color(0xE8C89B3C),
+                                                Color(0xCCAA2D22),
+                                                Color.Transparent
+                                            )
+                                        )
+                                    )
+                            )
                         }
-
-                        GuofengMenuStrip(
-                            label = label,
-                            selected = isFocused,
-                            onClick = {
-                                if (enabled) {
-                                    focusedIndex = idx
-                                    action()
-                                }
-                            },
-                            modifier = Modifier.weight(1f),
-                            height = 42.dp,
-                            fontSize = 15.sp
-                        )
-
-                        if (isFocused) {
-                            Spacer(Modifier.width(6.dp))
-                            CroppedAssetImage(
-                                assetPath = "xcj1_hd/img_17.png",
-                                srcX = 0,
-                                srcY = 0,
-                                srcW = 66,
-                                srcH = 72,
-                                contentDescription = null,
-                                modifier = Modifier.size(22.dp).offset(x = arrowOffset.dp)
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.Center
+                        ) {
+                            if (isFocused) {
+                                CroppedAssetImage(
+                                    assetPath = "xcj1_hd/img_17.png",
+                                    srcX = 66,
+                                    srcY = 0,
+                                    srcW = 66,
+                                    srcH = 72,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(18.dp).offset(x = (-arrowOffset).dp)
+                                )
+                                Spacer(Modifier.width(10.dp))
+                            }
+                            Text(
+                                text = label,
+                                color = if (isFocused) Color(0xFF8F1C14) else Color(0xFF3A312C),
+                                fontSize = if (isFocused) 18.sp else 16.sp,
+                                fontWeight = if (isFocused) FontWeight.ExtraBold else FontWeight.SemiBold,
+                                letterSpacing = 2.sp
                             )
-                        } else {
-                            Spacer(Modifier.width(28.dp))
+                            if (isFocused) {
+                                Spacer(Modifier.width(10.dp))
+                                CroppedAssetImage(
+                                    assetPath = "xcj1_hd/img_17.png",
+                                    srcX = 0,
+                                    srcY = 0,
+                                    srcW = 66,
+                                    srcH = 72,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(18.dp).offset(x = arrowOffset.dp)
+                                )
+                            }
                         }
                     }
                 }
             }
 
-            // Leave right edge clear for Part 1 cover heroine illustration
-            Spacer(Modifier.weight(0.55f))
+            // Right: Leave generous breathing space for Part 1 cover heroine illustration
+            Spacer(Modifier.weight(0.78f))
         }
+
+        // Whisper-quiet bottom-left ink colophon
+        Text(
+            text = "正统续篇 · 十八章主线 · 廿八星宿 · 八大结局",
+            color = Color(0x995B4F45),
+            fontSize = 10.sp,
+            letterSpacing = 1.sp,
+            modifier = Modifier
+                .align(Alignment.BottomStart)
+                .windowInsetsPadding(WindowInsets.safeDrawing)
+                .padding(start = 26.dp, bottom = 10.dp)
+        )
 
         // Recap Overlay (`GuofengParchmentBox` + `GuofengReturnButton` + `GuofengConfirmButton`)
         if (state.showRecapModal) {

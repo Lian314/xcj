@@ -186,14 +186,19 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                 .padding(horizontal = 12.dp, vertical = 6.dp),
             verticalArrangement = Arrangement.SpaceBetween
         ) {
-            // 2. Top Timeline + Turn/Aura/Log Strip
+            // 2. Top Timeline + Turn/Aura/Controls Sleek Obsidian-Silk Ribbon
             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                GuofengParchmentBox(
-                    compact = true,
-                    darkInk = true,
-                    fillAlpha = 0.86f,
-                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 5.dp),
-                    modifier = Modifier.fillMaxWidth()
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(
+                            Brush.horizontalGradient(
+                                listOf(Color(0xCC140E0A), Color(0xD81B140E), Color(0xCC140E0A))
+                            ),
+                            RoundedCornerShape(6.dp)
+                        )
+                        .border(0.8.dp, Color(0xAAC7A86B), RoundedCornerShape(6.dp))
+                        .padding(horizontal = 10.dp, vertical = 5.dp)
                 ) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -367,17 +372,17 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                 }
                             }
 
-                            // Crisp Enemy Name & Stat Crest
+                            // Sleek Enemy Name & Stat Silk Crest
                             Column(
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .background(Color(0xBF22160F), RoundedCornerShape(3.dp))
+                                    .background(Color(0xC816100C), RoundedCornerShape(5.dp))
                                     .border(
-                                        width = if (selected) 1.5.dp else 1.dp,
-                                        color = if (enemy.isStaggered) GuofengColors.ImperialGold else if (selected) GuofengColors.CrimsonGlow else GuofengColors.BevelHighlight,
-                                        shape = RoundedCornerShape(3.dp)
+                                        width = if (selected) 1.3.dp else 0.8.dp,
+                                        color = if (enemy.isStaggered) GuofengColors.ImperialGold else if (selected) GuofengColors.CrimsonGlow else Color(0x99C7A86B),
+                                        shape = RoundedCornerShape(5.dp)
                                     )
-                                    .padding(horizontal = 6.dp, vertical = 4.dp),
+                                    .padding(horizontal = 7.dp, vertical = 4.dp),
                                 horizontalAlignment = Alignment.CenterHorizontally,
                                 verticalArrangement = Arrangement.spacedBy(2.dp)
                             ) {

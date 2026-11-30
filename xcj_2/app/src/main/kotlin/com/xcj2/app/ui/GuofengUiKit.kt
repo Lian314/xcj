@@ -27,6 +27,10 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
@@ -347,7 +351,7 @@ fun GuofengScrollBanner(
 }
 
 /**
- * Real `xcj1_hd/img_428.png` carved ink-gray strip + crimson selection glow.
+ * Boutique Guofeng ink-lacquer & champagne-gold selection strip (replaces flat grey img_428 box).
  */
 @Composable
 fun GuofengMenuStrip(
@@ -358,53 +362,71 @@ fun GuofengMenuStrip(
     height: Dp = 44.dp,
     fontSize: TextUnit = 15.sp
 ) {
-    val unsel = rememberCroppedAssetBitmap("xcj1_hd/img_428.png", 0, 16, 280, 80)
-    val sel = rememberCroppedAssetBitmap("xcj1_hd/img_428.png", 280, 0, 312, 112)
+    val interaction = remember { MutableInteractionSource() }
+    val pressed by interaction.collectIsPressedAsState()
+    val scale by animateFloatAsState(if (pressed) 0.97f else 1f, label = "stripScale")
+
+    val bgBrush = if (selected) {
+        Brush.horizontalGradient(
+            listOf(Color(0xE86E1812), Color(0xF594251B), Color(0xE86E1812))
+        )
+    } else {
+        Brush.horizontalGradient(
+            listOf(Color(0xD8211812), Color(0xE62E2219), Color(0xD8211812))
+        )
+    }
+    val rimColor = if (selected) GuofengColors.ImperialGold else Color(0xB8B89A6A)
+    val ornamentColor = if (selected) Color(0xFFFFEAB0) else Color(0x99C7AC7E)
+
     Box(
         modifier = modifier
             .height(height)
-            .clickable(onClick = onClick),
+            .graphicsLayer(scaleX = scale, scaleY = scale)
+            .clip(RoundedCornerShape(4.dp))
+            .background(bgBrush)
+            .border(1.dp, rimColor, RoundedCornerShape(4.dp))
+            .drawBehind {
+                val inset = 3.dp.toPx()
+                // Top subtle silk specular sheen
+                drawRect(
+                    brush = Brush.verticalGradient(
+                        listOf(Color(0x28FFF6DC), Color.Transparent),
+                        startY = 0f,
+                        endY = size.height * 0.48f
+                    )
+                )
+                // Inner delicate hairline rule
+                drawRect(
+                    color = ornamentColor.copy(alpha = 0.45f),
+                    topLeft = Offset(inset, inset),
+                    size = Size((size.width - inset * 2f).coerceAtLeast(1f), (size.height - inset * 2f).coerceAtLeast(1f)),
+                    style = Stroke(width = 0.7.dp.toPx())
+                )
+                // Left & right miniature diamond jade-gold end ornaments
+                val r = 3.2.dp.toPx()
+                val cy = size.height * 0.5f
+                listOf(inset + 6.dp.toPx(), size.width - inset - 6.dp.toPx()).forEach { cx ->
+                    val diamond = Path().apply {
+                        moveTo(cx, cy - r)
+                        lineTo(cx + r, cy)
+                        lineTo(cx, cy + r)
+                        lineTo(cx - r, cy)
+                        close()
+                    }
+                    drawPath(diamond, color = ornamentColor)
+                }
+            }
+            .clickable(interactionSource = interaction, indication = null, onClick = onClick),
         contentAlignment = Alignment.Center
     ) {
-        // Rich dark ink/crimson lacquer interior fill behind the carved img_428 border (img_428 center is transparent!)
-        Box(
-            Modifier
-                .matchParentSize()
-                .padding(horizontal = 4.dp, vertical = 3.dp)
-                .background(
-                    if (selected) Color(0xD85A1712) else Color(0xC8241D18),
-                    RoundedCornerShape(3.dp)
-                )
-        )
-        if (unsel != null) {
-            Image(
-                bitmap = unsel,
-                contentDescription = label,
-                modifier = Modifier.matchParentSize().padding(horizontal = 2.dp, vertical = 2.dp),
-                contentScale = ContentScale.FillBounds
-            )
-        }
-        if (selected && sel != null) {
-            Image(
-                bitmap = sel,
-                contentDescription = null,
-                modifier = Modifier.matchParentSize(),
-                contentScale = ContentScale.FillBounds
-            )
-        } else if (unsel == null) {
-            Box(
-                Modifier
-                    .matchParentSize()
-                    .border(1.5.dp, if (selected) GuofengColors.ImperialGold else GuofengColors.BevelHighlight)
-            )
-        }
         GuofengThickText(
             text = label,
             fontSize = fontSize,
-            color = if (selected) GuofengColors.ImperialGold else Color(0xFFF3EAD3),
-            outlineColor = GuofengColors.InkDark,
+            color = if (selected) Color(0xFFFFF4CC) else Color(0xFFF3E8CE),
+            outlineColor = Color(0xCC120A06),
+            fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold,
             maxLines = 1,
-            modifier = Modifier.padding(horizontal = 12.dp)
+            modifier = Modifier.padding(horizontal = 20.dp)
         )
     }
 }
@@ -412,7 +434,7 @@ fun GuofengMenuStrip(
 enum class GuofengBarKind { HP, MP, SP }
 
 /**
- * Ornate Part 1 HP/MP/SP bar using `xcj1_hd/img_16.png` & Part 1's 5-band gradient bevel (`heroProColor`).
+ * Sleek boutique HP/MP/SP bar with luminous multi-band lacquer gradient and crisp specular highlight.
  */
 @Composable
 fun GuofengStatBar(
@@ -425,41 +447,41 @@ fun GuofengStatBar(
     showNumbers: Boolean = false
 ) {
     val ratio = if (max <= 0) 0f else (current.toFloat() / max.toFloat()).coerceIn(0f, 1f)
-    val frameBmp = if (showOrnateFrame) rememberAssetBitmap("xcj1_hd/img_16.png") else null
-    val bands = when (kind) {
-        GuofengBarKind.HP -> listOf(Color(0xFF610000), Color(0xFFAA1614), Color(0xFFEB5248), Color(0xFFB81B18), Color(0xFF4F0000))
-        GuofengBarKind.MP -> listOf(Color(0xFF0A2454), Color(0xFF1758A8), Color(0xFF56B0FA), Color(0xFF1A5FB4), Color(0xFF071D44))
-        GuofengBarKind.SP -> listOf(Color(0xFF4E3405), Color(0xFFB38012), Color(0xFFF6D55C), Color(0xFFC28E1A), Color(0xFF442C04))
+    val gradColors = when (kind) {
+        GuofengBarKind.HP -> listOf(Color(0xFFEA5348), Color(0xFFB81C18), Color(0xFF720E0B))
+        GuofengBarKind.MP -> listOf(Color(0xFF54B6FB), Color(0xFF1A62B8), Color(0xFF0E326C))
+        GuofengBarKind.SP -> listOf(Color(0xFFFFE074), Color(0xFFD69A1D), Color(0xFF835809))
     }
 
     Box(
         modifier = modifier
             .height(height)
-            .background(Color(0xFF1B120C), RoundedCornerShape(3.dp))
-            .border(1.dp, GuofengColors.BevelHighlight, RoundedCornerShape(3.dp)),
+            .clip(RoundedCornerShape(height / 2))
+            .background(Color(0xCC16100C))
+            .border(
+                width = if (showOrnateFrame) 1.dp else 0.75.dp,
+                color = if (showOrnateFrame) Color(0xCCC4A56B) else Color(0x889F865E),
+                shape = RoundedCornerShape(height / 2)
+            ),
         contentAlignment = Alignment.Center
     ) {
-        Canvas(modifier = Modifier.fillMaxSize().padding(1.5.dp)) {
+        Canvas(modifier = Modifier.fillMaxSize().padding(1.2.dp)) {
             val fillW = size.width * ratio
             if (fillW > 1f) {
-                val bandH = size.height / bands.size
-                bands.forEachIndexed { i, col ->
-                    drawRect(
-                        color = col,
-                        topLeft = Offset(0f, i * bandH),
-                        size = Size(fillW, bandH + 0.5f)
-                    )
-                }
+                drawRoundRect(
+                    brush = Brush.verticalGradient(gradColors),
+                    topLeft = Offset.Zero,
+                    size = Size(fillW, size.height),
+                    cornerRadius = androidx.compose.ui.geometry.CornerRadius(size.height / 2f, size.height / 2f)
+                )
+                // Glossy top micro-highlight
+                drawRoundRect(
+                    color = Color(0x38FFFFFF),
+                    topLeft = Offset(1f, 0.5f),
+                    size = Size((fillW - 2f).coerceAtLeast(0f), size.height * 0.38f),
+                    cornerRadius = androidx.compose.ui.geometry.CornerRadius(size.height / 2f, size.height / 2f)
+                )
             }
-        }
-        if (frameBmp != null) {
-            Image(
-                bitmap = frameBmp,
-                contentDescription = null,
-                modifier = Modifier.matchParentSize(),
-                contentScale = ContentScale.FillBounds,
-                alpha = 0.55f
-            )
         }
         if (showNumbers) {
             val numFont = when {
@@ -470,7 +492,7 @@ fun GuofengStatBar(
             GuofengThickText(
                 text = "$current/$max",
                 fontSize = numFont,
-                color = Color.White,
+                color = Color(0xFFFFFBF0),
                 maxLines = 1
             )
         }
@@ -478,146 +500,238 @@ fun GuofengStatBar(
 }
 
 /**
- * Crisp outlined Chinese typography replicating `CWADraw.drawThickString()`.
+ * Crisp boutique Chinese typography using hardware-accelerated soft drop shadow (never chunky 4-copy blur).
  */
 @Composable
 fun GuofengThickText(
     text: String,
     fontSize: TextUnit,
     color: Color = Color(0xFFFBF3DC),
-    outlineColor: Color = Color(0xFF1D120B),
+    outlineColor: Color = Color(0xE0140C07),
     modifier: Modifier = Modifier,
     fontWeight: FontWeight = FontWeight.Bold,
     textAlign: TextAlign = TextAlign.Start,
     maxLines: Int = Int.MAX_VALUE
 ) {
-    val style = TextStyle(
-        fontSize = fontSize,
-        fontWeight = fontWeight,
-        textAlign = textAlign
-    )
-    Box(modifier = modifier) {
-        val offsets = arrayOf(-1.1f to 0f, 1.1f to 0f, 0f to -1.1f, 0f to 1.1f)
-        offsets.forEach { (ox, oy) ->
-            Text(
-                text = text,
+    Text(
+        text = text,
+        color = color,
+        style = TextStyle(
+            fontSize = fontSize,
+            fontWeight = fontWeight,
+            textAlign = textAlign,
+            shadow = Shadow(
                 color = outlineColor,
-                style = style,
-                maxLines = maxLines,
-                overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.offset(x = ox.dp, y = oy.dp)
+                offset = Offset(0f, 1.2f),
+                blurRadius = if (fontSize.value >= 16f) 4.0f else 2.6f
             )
-        }
-        Text(
-            text = text,
-            color = color,
-            style = style,
-            maxLines = maxLines,
-            overflow = TextOverflow.Ellipsis
-        )
-    }
+        ),
+        maxLines = maxLines,
+        overflow = TextOverflow.Ellipsis,
+        modifier = modifier
+    )
+}
+
+enum class GuofengHudIcon {
+    EYE, CHAT, COMPASS, MENU, SAVE, SWORD, BATTLE, INTERACT
 }
 
 /**
- * Sculpted circular corner medallion button matching Part 1's `HeroControl.java` corner HUD buttons.
+ * Unified boutique obsidian-jade & champagne-gold circular HUD medallion with crisp custom vector line art.
  */
 @Composable
 fun GuofengMedallionButton(
     label: String,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
+    icon: GuofengHudIcon? = null,
     spriteAssetPath: String? = null,
     active: Boolean = false,
     badgeCount: Int = 0,
     accentCrimson: Boolean = false,
-    size: Dp = 54.dp
+    size: Dp = 48.dp
 ) {
-    val spriteBmp = spriteAssetPath?.let { rememberAssetBitmap(it) }
     val interaction = remember { MutableInteractionSource() }
     val pressed by interaction.collectIsPressedAsState()
-    val scale by animateFloatAsState(if (pressed) 0.91f else 1f, label = "medScale")
+    val scale by animateFloatAsState(if (pressed) 0.90f else 1f, label = "medScale")
 
-    Box(
+    val rimColor = when {
+        active -> GuofengColors.JadeBright
+        accentCrimson -> GuofengColors.ImperialGold
+        else -> Color(0xD8D7BA82)
+    }
+    val iconColor = when {
+        active -> Color(0xFF9DFDF1)
+        accentCrimson -> Color(0xFFFFF0C4)
+        else -> Color(0xFFF6E7C1)
+    }
+    val discBrush = when {
+        active -> Brush.radialGradient(listOf(Color(0xEB226B68), Color(0xF00E2E33)))
+        accentCrimson -> Brush.radialGradient(listOf(Color(0xF0A92A20), Color(0xF55C120D)))
+        else -> Brush.radialGradient(listOf(Color(0xE02D231B), Color(0xEB15100C)))
+    }
+
+    Column(
         modifier = modifier
-            .size(size)
             .graphicsLayer(scaleX = scale, scaleY = scale)
             .clickable(interactionSource = interaction, indication = null, onClick = onClick),
-        contentAlignment = Alignment.Center
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(2.dp)
     ) {
-        val rimOuter = when {
-            active -> GuofengColors.JadeBright
-            accentCrimson -> GuofengColors.ImperialGold
-            else -> GuofengColors.BevelHighlight
-        }
-        val discBrush = when {
-            active -> Brush.radialGradient(listOf(Color(0xFF286968), Color(0xFF122E34)))
-            accentCrimson -> Brush.radialGradient(listOf(Color(0xFFB33224), Color(0xFF621710)))
-            else -> Brush.radialGradient(listOf(Color(0xFF443121), Color(0xFF21160E)))
-        }
         Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(discBrush, CircleShape)
-                .border(2.dp, GuofengColors.BevelOuter, CircleShape)
-                .padding(2.dp)
-                .border(1.5.dp, rimOuter, CircleShape),
+            modifier = Modifier.size(size),
             contentAlignment = Alignment.Center
         ) {
-            if (spriteBmp != null) {
-                Image(
-                    bitmap = spriteBmp,
-                    contentDescription = label,
-                    modifier = Modifier.fillMaxSize(0.86f),
-                    contentScale = ContentScale.Fit
-                )
-            } else {
-                GuofengThickText(
-                    text = label,
-                    fontSize = if (label.length >= 3) 10.sp else 12.sp,
-                    color = if (active) GuofengColors.JadeBright else Color(0xFFFAF0D4),
-                    maxLines = 1
-                )
-            }
-        }
-        if (spriteBmp != null) {
             Box(
                 modifier = Modifier
-                    .align(Alignment.BottomCenter)
-                    .offset(y = 5.dp)
-                    .background(Color(0xE020140D), RoundedCornerShape(3.dp))
-                    .border(1.dp, rimOuter, RoundedCornerShape(3.dp))
-                    .padding(horizontal = 5.dp, vertical = 1.dp)
-            ) {
-                GuofengThickText(
-                    text = label,
-                    fontSize = 9.sp,
-                    color = if (active) GuofengColors.JadeBright else Color(0xFFFAF0D4),
-                    maxLines = 1
-                )
-            }
-        }
-        if (badgeCount > 0) {
-            Box(
-                modifier = Modifier
-                    .align(Alignment.TopEnd)
-                    .size(18.dp)
-                    .background(GuofengColors.CrimsonGlow, CircleShape)
-                    .border(1.dp, Color.White, CircleShape),
+                    .fillMaxSize()
+                    .background(discBrush, CircleShape)
+                    .border(1.3.dp, rimColor, CircleShape)
+                    .padding(3.dp)
+                    .border(0.6.dp, rimColor.copy(alpha = 0.45f), CircleShape),
                 contentAlignment = Alignment.Center
             ) {
-                Text(
-                    text = if (badgeCount > 9) "9+" else "$badgeCount",
-                    color = Color.White,
-                    fontSize = 9.sp,
-                    fontWeight = FontWeight.Bold
-                )
+                if (icon != null) {
+                    Canvas(modifier = Modifier.fillMaxSize(0.56f)) {
+                        val sw = 1.9.dp.toPx()
+                        val stroke = Stroke(width = sw, cap = StrokeCap.Round, join = StrokeJoin.Round)
+                        val w = this.size.width
+                        val h = this.size.height
+                        val cx = w * 0.5f
+                        val cy = h * 0.5f
+                        when (icon) {
+                            GuofengHudIcon.EYE -> {
+                                val p = Path().apply {
+                                    moveTo(w * 0.06f, cy)
+                                    quadraticTo(cx, h * 0.10f, w * 0.94f, cy)
+                                    quadraticTo(cx, h * 0.90f, w * 0.06f, cy)
+                                    close()
+                                }
+                                drawPath(p, color = iconColor, style = stroke)
+                                drawCircle(iconColor, radius = w * 0.16f, center = Offset(cx, cy), style = stroke)
+                                drawCircle(iconColor, radius = w * 0.06f, center = Offset(cx, cy))
+                            }
+                            GuofengHudIcon.CHAT -> {
+                                val p = Path().apply {
+                                    moveTo(w * 0.12f, h * 0.18f)
+                                    lineTo(w * 0.88f, h * 0.18f)
+                                    lineTo(w * 0.88f, h * 0.68f)
+                                    lineTo(w * 0.46f, h * 0.68f)
+                                    lineTo(w * 0.24f, h * 0.88f)
+                                    lineTo(w * 0.28f, h * 0.68f)
+                                    lineTo(w * 0.12f, h * 0.68f)
+                                    close()
+                                }
+                                drawPath(p, color = iconColor, style = stroke)
+                                drawLine(iconColor, Offset(w * 0.28f, h * 0.38f), Offset(w * 0.72f, h * 0.38f), sw * 0.85f, StrokeCap.Round)
+                                drawLine(iconColor, Offset(w * 0.28f, h * 0.52f), Offset(w * 0.58f, h * 0.52f), sw * 0.85f, StrokeCap.Round)
+                            }
+                            GuofengHudIcon.COMPASS -> {
+                                drawCircle(iconColor, radius = w * 0.42f, center = Offset(cx, cy), style = stroke)
+                                val needle = Path().apply {
+                                    moveTo(cx, h * 0.16f)
+                                    lineTo(cx + w * 0.12f, cy)
+                                    lineTo(cx, h * 0.84f)
+                                    lineTo(cx - w * 0.12f, cy)
+                                    close()
+                                }
+                                drawPath(needle, color = iconColor, style = stroke)
+                                drawCircle(iconColor, radius = w * 0.06f, center = Offset(cx, cy))
+                            }
+                            GuofengHudIcon.MENU -> {
+                                // Stylized Chinese lattice / scroll emblem
+                                drawRoundRect(
+                                    color = iconColor,
+                                    topLeft = Offset(w * 0.14f, h * 0.14f),
+                                    size = Size(w * 0.72f, h * 0.72f),
+                                    cornerRadius = androidx.compose.ui.geometry.CornerRadius(3.dp.toPx()),
+                                    style = stroke
+                                )
+                                drawLine(iconColor, Offset(w * 0.30f, h * 0.35f), Offset(w * 0.70f, h * 0.35f), sw, StrokeCap.Round)
+                                drawLine(iconColor, Offset(w * 0.30f, h * 0.50f), Offset(w * 0.70f, h * 0.50f), sw, StrokeCap.Round)
+                                drawLine(iconColor, Offset(w * 0.30f, h * 0.65f), Offset(w * 0.58f, h * 0.65f), sw, StrokeCap.Round)
+                            }
+                            GuofengHudIcon.SAVE -> {
+                                // Antique scroll seal / bookmark save glyph
+                                val p = Path().apply {
+                                    moveTo(w * 0.22f, h * 0.14f)
+                                    lineTo(w * 0.78f, h * 0.14f)
+                                    lineTo(w * 0.78f, h * 0.88f)
+                                    lineTo(cx, h * 0.68f)
+                                    lineTo(w * 0.22f, h * 0.88f)
+                                    close()
+                                }
+                                drawPath(p, color = iconColor, style = stroke)
+                                drawCircle(iconColor, radius = w * 0.09f, center = Offset(cx, h * 0.40f))
+                            }
+                            GuofengHudIcon.SWORD -> {
+                                // Diagonal flying sword blade + hilt + wind trail
+                                drawLine(iconColor, Offset(w * 0.86f, h * 0.14f), Offset(w * 0.24f, h * 0.76f), sw * 1.15f, StrokeCap.Round)
+                                drawLine(iconColor, Offset(w * 0.22f, h * 0.54f), Offset(w * 0.46f, h * 0.78f), sw, StrokeCap.Round)
+                                drawLine(iconColor, Offset(w * 0.14f, h * 0.86f), Offset(w * 0.28f, h * 0.72f), sw * 1.1f, StrokeCap.Round)
+                                drawLine(iconColor.copy(alpha = 0.6f), Offset(w * 0.16f, h * 0.36f), Offset(w * 0.44f, h * 0.18f), sw * 0.75f, StrokeCap.Round)
+                            }
+                            GuofengHudIcon.BATTLE -> {
+                                // Crossed twin blades
+                                drawLine(iconColor, Offset(w * 0.18f, h * 0.18f), Offset(w * 0.82f, h * 0.82f), sw * 1.05f, StrokeCap.Round)
+                                drawLine(iconColor, Offset(w * 0.82f, h * 0.18f), Offset(w * 0.18f, h * 0.82f), sw * 1.05f, StrokeCap.Round)
+                                drawLine(iconColor, Offset(w * 0.16f, h * 0.68f), Offset(w * 0.32f, h * 0.84f), sw * 0.9f, StrokeCap.Round)
+                                drawLine(iconColor, Offset(w * 0.84f, h * 0.68f), Offset(w * 0.68f, h * 0.84f), sw * 0.9f, StrokeCap.Round)
+                            }
+                            GuofengHudIcon.INTERACT -> {
+                                // Sparkling four-point star interact emblem
+                                val star = Path().apply {
+                                    moveTo(cx, h * 0.08f)
+                                    quadraticTo(cx, cy, w * 0.92f, cy)
+                                    quadraticTo(cx, cy, cx, h * 0.92f)
+                                    quadraticTo(cx, cy, w * 0.08f, cy)
+                                    quadraticTo(cx, cy, cx, h * 0.08f)
+                                    close()
+                                }
+                                drawPath(star, color = iconColor)
+                            }
+                        }
+                    }
+                } else {
+                    GuofengThickText(
+                        text = label.take(2),
+                        fontSize = 12.sp,
+                        color = iconColor,
+                        maxLines = 1
+                    )
+                }
+            }
+            if (badgeCount > 0) {
+                Box(
+                    modifier = Modifier
+                        .align(Alignment.TopEnd)
+                        .size(17.dp)
+                        .background(GuofengColors.CrimsonGlow, CircleShape)
+                        .border(1.dp, Color(0xFFFFF5DC), CircleShape),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = if (badgeCount > 9) "9+" else "$badgeCount",
+                        color = Color.White,
+                        fontSize = 9.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
             }
         }
+        GuofengThickText(
+            text = label,
+            fontSize = 10.sp,
+            color = if (active) GuofengColors.JadeBright else Color(0xFFFBF2DC),
+            outlineColor = Color(0xEE100906),
+            fontWeight = FontWeight.SemiBold,
+            maxLines = 1
+        )
     }
 }
 
 /**
- * Carved antique wood/parchment action button (never Material3 pill!).
+ * Boutique Guofeng cinnabar-lacquer / ivory-parchment action button with hairline metallic trim & press animation.
  */
 @Composable
 fun GuofengParchmentButton(
@@ -626,28 +740,45 @@ fun GuofengParchmentButton(
     crimson: Boolean = false,
     enabled: Boolean = true,
     fontSize: TextUnit = 13.sp,
-    height: Dp = 38.dp,
+    height: Dp = 36.dp,
     onClick: () -> Unit
 ) {
-    val bgTop = if (crimson) Color(0xFFA93026) else Color(0xFFD9D1AD)
-    val bgBot = if (crimson) Color(0xFF6B1A14) else Color(0xFFB4A97E)
-    val borderColor = if (crimson) GuofengColors.ImperialGold else GuofengColors.BevelOuter
+    val interaction = remember { MutableInteractionSource() }
+    val pressed by interaction.collectIsPressedAsState()
+    val scale by animateFloatAsState(if (pressed && enabled) 0.95f else 1f, label = "btnScale")
+
+    val bgBrush = if (crimson) {
+        Brush.verticalGradient(listOf(Color(0xFFA82C23), Color(0xFF7B1A13), Color(0xFF5D110C)))
+    } else {
+        Brush.verticalGradient(listOf(Color(0xFFF3ECDA), Color(0xFFE3D7BA), Color(0xFFD2C39F)))
+    }
+    val outerBorder = if (crimson) Color(0xE8E8C374) else Color(0xCC6E5438)
     val textColor = when {
-        crimson -> Color(0xFFFFF1CE)
-        enabled -> GuofengColors.InkDark
-        else -> Color(0xFF5A4E3F)
+        crimson -> Color(0xFFFFF5D8)
+        enabled -> Color(0xFF23160E)
+        else -> Color(0xFF6A5C4B)
     }
 
     Box(
         modifier = modifier
             .height(height)
-            .alpha(if (enabled) 1f else 0.66f)
-            .background(Brush.verticalGradient(listOf(bgTop, bgBot)), RoundedCornerShape(3.dp))
-            .border(1.5.dp, borderColor, RoundedCornerShape(3.dp))
-            .padding(2.dp)
-            .border(1.dp, if (crimson) Color(0xFF47100B) else GuofengColors.BevelHighlight, RoundedCornerShape(2.dp))
-            .clickable(enabled = enabled, onClick = onClick)
-            .padding(horizontal = 12.dp),
+            .alpha(if (enabled) 1f else 0.58f)
+            .graphicsLayer(scaleX = scale, scaleY = scale)
+            .clip(RoundedCornerShape(4.dp))
+            .background(bgBrush)
+            .border(1.dp, outerBorder, RoundedCornerShape(4.dp))
+            .drawBehind {
+                // Delicate top specular highlight
+                drawRect(
+                    brush = Brush.verticalGradient(
+                        listOf(Color(if (crimson) 0x30FFECC0 else 0x55FFFFFF), Color.Transparent),
+                        startY = 0f,
+                        endY = size.height * 0.45f
+                    )
+                )
+            }
+            .clickable(enabled = enabled, interactionSource = interaction, indication = null, onClick = onClick)
+            .padding(horizontal = 14.dp),
         contentAlignment = Alignment.Center
     ) {
         if (crimson) {
