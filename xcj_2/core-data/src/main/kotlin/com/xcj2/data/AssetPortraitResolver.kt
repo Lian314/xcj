@@ -27,6 +27,7 @@ object AssetPortraitResolver {
                     "npc_ling.png",
                     "npc_suxinglan.png",
                     "npc_guci.png",
+                    "npc_xingnian.png",
                     "title_starfall_bg.jpg",
                     "bg_battle_urban.jpg",
                     "bg_battle_rift.jpg",
@@ -61,7 +62,7 @@ object AssetPortraitResolver {
             "npc_laolu", "laolu" -> "legacy_ported/sprites/spr_152_f0.png"
             "foxking", "npc_foxking", "yanluo", "npc_yanluo" -> "legacy_ported/sprites/spr_151_f0.png"
             "npc_clerk", "clerk", "npc_lurenjia", "lurenjia" -> "legacy_ported/sprites/spr_153_f0.png"
-            "npc_xingnian", "xingnian" -> "legacy_ported/sprites/spr_150_f0.png"
+            "npc_xingnian", "xingnian" -> "art_generated/npc_xingnian.png"
 
             // Classic 14 XingXiu (East Qinglong + West Baihu): XX00..XX13 -> legacy HD sprites
             "xx_xx00", "xx00", "xx_00", "fangritu" -> "legacy_ported/sprites/spr_157_f0.png"

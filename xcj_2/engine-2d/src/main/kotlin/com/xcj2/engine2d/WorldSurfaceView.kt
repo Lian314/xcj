@@ -238,36 +238,31 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         if (ts.startsWith("legacy_map_")) {
             return "maps_baked/${ts}.webp"
         }
+        // Prefer bespoke generated Part 2 HD hand-painted maps for S00..S04 modern scenes!
+        when (ts) {
+            "campus_modern" -> return when {
+                r.roomId.endsWith("R01") -> "maps_generated/map_campus_dorm.webp"
+                r.roomId.endsWith("R02") -> "maps_baked/legacy_map_8.webp"
+                else -> "maps_generated/map_campus_modern.webp"
+            }
+            "city_modern" -> return when {
+                r.roomId.endsWith("R02") -> "maps_baked/legacy_map_12.webp"
+                r.roomId.endsWith("R04") -> "maps_baked/legacy_map_7.webp"
+                else -> "maps_generated/map_city_modern.webp"
+            }
+            "subway_rift" -> return "maps_generated/map_subway_rift.webp"
+            "night_market" -> return when {
+                r.roomId.endsWith("R03") -> "maps_baked/legacy_map_6.webp"
+                r.roomId.endsWith("R04") -> "maps_baked/legacy_map_7.webp"
+                else -> "maps_generated/map_night_market.webp"
+            }
+            "retro_park" -> return when {
+                r.roomId.endsWith("R03") -> "maps_baked/legacy_map_4.webp"
+                else -> "maps_generated/map_retro_park.webp"
+            }
+            "coastal_obs" -> return "maps_generated/map_coastal_obs.webp"
+        }
         val legacyMapId = when (ts) {
-            "campus_modern" -> when {
-                r.roomId.endsWith("R01") -> 6   // 男寝404室：开阔透亮木地板三窗室内图（无中隔断遮挡）
-                r.roomId.endsWith("R02") -> 8   // 第三教学楼：讲台排座大讲堂
-                r.roomId.endsWith("R03") -> 21  // 校园主大道：开阔青瓦石板书院广场
-                r.roomId.endsWith("R04") -> 29  // 人文学院花园：溪桥花庭园林
-                r.roomId.endsWith("R05") -> 11  // 图书馆古籍层：古雅大藏书殿
-                else -> 28                      // 校史馆操场：金秋庭院广场
-            }
-            "city_modern" -> when {
-                r.roomId.endsWith("R02") -> 12  // 24小时便利店：温馨木质商铺
-                r.roomId.endsWith("R03") -> 6   // 后巷猫咖：雅致茶座室内
-                r.roomId.endsWith("R04") -> 7   // 老街旧书城：静谧书房室内
-                r.roomId.endsWith("R05") -> 28  // 商业街十字口：金秋古街
-                else -> 24                      // 银杏路商业街：金秋银杏长街
-            }
-            "subway_rift" -> if (r.roomId.endsWith("R02") || r.roomId.endsWith("R04")) 36 else 34
-            "night_market" -> when {
-                r.roomId.endsWith("R02") -> 27  // 古玩盲盒巷：秋色集市小道
-                r.roomId.endsWith("R03") -> 6   // 编辑部室内
-                r.roomId.endsWith("R04") -> 7   // 路人甲剧本杀店
-                r.roomId.endsWith("R05") -> 24  // 奶茶院烤炉
-                else -> 28                      // 老城夜市主街
-            }
-            "retro_park" -> when {
-                r.roomId.endsWith("R01") -> 12  // 装机改装店
-                r.roomId.endsWith("R02") -> 6   // 怀旧网吧大厅
-                r.roomId.endsWith("R03") -> 4   // 1998旧机房
-                else -> 21                      // 软件园中庭
-            }
             "cyber_dc" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R05")) 36 else 34
             "guixu_hq" -> when {
                 r.roomId.endsWith("R01") -> 11  // 总部一楼大厅

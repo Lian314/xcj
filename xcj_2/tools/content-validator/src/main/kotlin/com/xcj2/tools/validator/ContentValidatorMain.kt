@@ -379,12 +379,26 @@ object ContentValidator {
             val f = File(assetsRootDir, bd)
             if (!f.exists()) errors += "[LINT-11] Missing backdrop asset: ${f.path}"
         }
-        // Verify all 37 baked Part 1 HD maps exist in HD WebP (or PNG) format
+        // Verify all 37 baked Part 1 HD maps + all generated Part 2 HD maps exist
         for (mapId in 0..36) {
             val webp = File(assetsRootDir, "maps_baked/legacy_map_${mapId}.webp")
             val png = File(assetsRootDir, "maps_baked/legacy_map_${mapId}.png")
             if (!webp.exists() && !png.exists()) {
                 errors += "[LINT-11] Missing baked world map: maps_baked/legacy_map_${mapId}.webp"
+            }
+        }
+        val requiredGenMaps = listOf(
+            "maps_generated/map_campus_dorm.webp",
+            "maps_generated/map_campus_modern.webp",
+            "maps_generated/map_city_modern.webp",
+            "maps_generated/map_subway_rift.webp",
+            "maps_generated/map_night_market.webp",
+            "maps_generated/map_retro_park.webp",
+            "maps_generated/map_coastal_obs.webp"
+        )
+        for (gm in requiredGenMaps) {
+            if (!File(assetsRootDir, gm).exists()) {
+                errors += "[LINT-11] Missing generated Part 2 map: $gm"
             }
         }
 
