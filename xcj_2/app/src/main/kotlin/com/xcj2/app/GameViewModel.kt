@@ -45,6 +45,23 @@ data class DialogueState(
 
 data class BannerPopup(val title: String, val subtitle: String?)
 
+data class DialogueLogEntry(
+    val speaker: String,
+    val text: String,
+    val isNarrator: Boolean = false
+)
+
+data class BattlePopupEvent(
+    val id: Long,
+    val combatantId: CombatantId,
+    val text: String,
+    val isHeal: Boolean = false,
+    val isCrit: Boolean = false,
+    val isWeakness: Boolean = false,
+    val isBreak: Boolean = false,
+    val isMissOrImmune: Boolean = false
+)
+
 data class GameUiState(
     val isLoading: Boolean = true,
     val screenMode: GameScreenMode = GameScreenMode.TITLE,
@@ -52,10 +69,19 @@ data class GameUiState(
     val metaProfile: MetaProfile = MetaProfile(),
     val saveSlots: Map<String, SaveSlotSummary> = emptyMap(),
     val dialogue: DialogueState? = null,
+    val dialogueHistory: List<DialogueLogEntry> = emptyList(),
     val banner: BannerPopup? = null,
     val toastMessage: String? = null,
+    val camShakeToken: Long = 0L,
+    val shaderPulseToken: Long = 0L,
+    val initialMenuTabIndex: Int = 0,
     val activeBattle: BattleState? = null,
     val battleLog: List<String> = emptyList(),
+    val battleSpeed2x: Boolean = false,
+    val battleAutoMode: Boolean = false,
+    val battleFxToken: Long = 0L,
+    val latestBattlePopups: List<BattlePopupEvent> = emptyList(),
+    val struckCombatantIds: Set<CombatantId> = emptySet(),
     val activeShopId: String? = null,
     val selectedChatId: String? = null,
     val activeEnding: EndingId? = null,
@@ -87,6 +113,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
 
     private var scriptJob: Job? = null
     private var enemyTurnJob: Job? = null
+    private var autoBattleJob: Job? = null
     private var scriptRunning = false
 
     private fun cancelActiveFlows() {
@@ -94,6 +121,8 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         scriptJob = null
         enemyTurnJob?.cancel()
         enemyTurnJob = null
+        autoBattleJob?.cancel()
+        autoBattleJob = null
         dialogueAck?.cancel()
         dialogueAck = null
         choiceAck?.cancel()
@@ -142,7 +171,9 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
                 screenMode = GameScreenMode.WORLD_EXPLORE,
                 worldState = initWorld,
                 dialogue = null,
+                dialogueHistory = emptyList(),
                 activeBattle = null,
+                battleAutoMode = false,
                 activeEnding = null,
                 showRecapModal = false,
                 showEndingGallery = false
@@ -153,24 +184,26 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
 
     fun continueOrLoadSlot(slotId: String) {
         viewModelScope.launch {
-            val res = withContext(Dispatchers.IO) { saveRepo.loadWorld(slotId) }
-            if (res == null) {
+            val loaded = withContext(Dispatchers.IO) { saveRepo.loadWorldWithSummary(slotId) }
+            if (loaded == null) {
                 showToast("读档失败：槽位为空或校验损坏")
                 return@launch
             }
             cancelActiveFlows()
-            val (loadedWorld, usedBackup) = res
+            accumulatedPlaySec = loaded.playTimeSeconds.coerceAtLeast(0L)
             playStartEpochMs = System.currentTimeMillis()
             _uiState.update {
                 it.copy(
                     screenMode = GameScreenMode.WORLD_EXPLORE,
-                    worldState = loadedWorld,
+                    worldState = loaded.worldState,
                     dialogue = null,
-                    activeBattle = null
+                    dialogueHistory = emptyList(),
+                    activeBattle = null,
+                    battleAutoMode = false
                 )
             }
-            db.rooms[loadedWorld.currentRoomId]?.let { playBgmById(it.bgmId) }
-            showToast(if (usedBackup) "检测到主档异常，已自动从SHA-256完好备份恢复！" else "读档成功！")
+            db.rooms[loaded.worldState.currentRoomId]?.let { playBgmById(it.bgmId) }
+            showToast(if (loaded.usedBackup) "检测到主档异常，已自动从SHA-256完好备份恢复！" else "读档成功！")
         }
     }
 
@@ -226,6 +259,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             return
         }
         val nextAnchors = if (target.hasFastTravelAnchor) ws.unlockedAnchors + target.roomId else ws.unlockedAnchors
+        audio.playSfx("sfx_2")
         _uiState.update {
             it.copy(
                 worldState = ws.copy(
@@ -261,6 +295,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     fun fastTravelToRoom(roomId: String) {
         if (scriptRunning) return
         val target = db.rooms[roomId] ?: return
+        audio.playSfx("sfx_2")
         _uiState.update {
             it.copy(
                 showFastTravelModal = false,
@@ -273,6 +308,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             )
         }
         playBgmById(target.bgmId)
+        autoSaveSilent()
         showToast("星轨传送至：${target.sceneName} · ${target.roomName}")
         checkAutoEnterScripts(target.roomId)
     }
@@ -362,17 +398,34 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun advanceDialogue() {
+    fun advanceDialogue(silent: Boolean = false) {
         val ack = dialogueAck
         dialogueAck = null
-        ack?.complete(Unit)
+        if (ack != null) {
+            if (!silent) audio.playSfx("sfx_1")
+            ack.complete(Unit)
+        }
     }
 
     fun pickDialogueChoice(option: ChoiceOption) {
         val ack = choiceAck
         choiceAck = null
-        ack?.complete(option)
+        if (ack != null) {
+            audio.playSfx("sfx_2")
+            ack.complete(option)
+        }
     }
+
+    private fun stripRichTextForLog(raw: String): String =
+        RichTextParser.parse(raw).joinToString("") { span ->
+            when (span) {
+                is RichTextSpan.Plain -> span.text
+                is RichTextSpan.Emphasized -> span.text
+                is RichTextSpan.Thought -> span.text
+                is RichTextSpan.GlossaryTermRef -> "【${span.text}】"
+                is RichTextSpan.Shake -> span.text
+            }
+        }
 
     private val uiScriptHost = object : ScriptHost {
         override fun getWorldState(): WorldState = _uiState.value.worldState
@@ -384,17 +437,21 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         override suspend fun showSay(step: ScriptStep) {
             val ack = CompletableDeferred<Unit>()
             dialogueAck = ack
+            val spk = step.speaker.orEmpty()
+            val raw = step.text.orEmpty()
+            val entry = DialogueLogEntry(spk.ifBlank { "对话" }, stripRichTextForLog(raw), isNarrator = false)
             _uiState.update {
                 it.copy(
                     dialogue = DialogueState(
-                        speaker = step.speaker.orEmpty(),
+                        speaker = spk,
                         portraitKey = step.portrait,
                         emotion = step.emotion ?: "normal",
                         side = step.side ?: "LEFT",
-                        rawText = step.text.orEmpty(),
+                        rawText = raw,
                         isNarrator = false,
                         glossaryTags = step.glossaryTags
-                    )
+                    ),
+                    dialogueHistory = (it.dialogueHistory + entry).takeLast(120)
                 )
             }
             ack.await()
@@ -403,6 +460,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         override suspend fun showNarrator(text: String) {
             val ack = CompletableDeferred<Unit>()
             dialogueAck = ack
+            val entry = DialogueLogEntry("旁白", stripRichTextForLog(text), isNarrator = true)
             _uiState.update {
                 it.copy(
                     dialogue = DialogueState(
@@ -412,7 +470,8 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
                         side = "CENTER",
                         rawText = text,
                         isNarrator = true
-                    )
+                    ),
+                    dialogueHistory = (it.dialogueHistory + entry).takeLast(120)
                 )
             }
             ack.await()
@@ -467,7 +526,20 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             delay(durationMs.coerceIn(0L, 1200L))
         }
 
-        override suspend fun onCameraOrFx(step: ScriptStep) = Unit
+        override suspend fun onCameraOrFx(step: ScriptStep) {
+            when (step.op) {
+                "CAM_SHAKE" -> {
+                    audio.playSfx("sfx_4")
+                    _uiState.update { it.copy(camShakeToken = System.nanoTime()) }
+                    delay(340L)
+                }
+                "SHADER_PULSE" -> {
+                    audio.playSfx("sfx_2")
+                    _uiState.update { it.copy(shaderPulseToken = System.nanoTime()) }
+                    delay(400L)
+                }
+            }
+        }
 
         override suspend fun onAudio(step: ScriptStep) {
             when (step.op) {
@@ -502,7 +574,8 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         }
 
         override suspend fun openWorkshop() {
-            _uiState.update { it.copy(screenMode = GameScreenMode.SYSTEM_MENU) }
+            audio.playSfx("sfx_1")
+            _uiState.update { it.copy(initialMenuTabIndex = 5, screenMode = GameScreenMode.SYSTEM_MENU) }
         }
 
         override suspend fun notifyPhoneChat(chatId: String, mode: String) {
@@ -519,6 +592,26 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         return engine.isComboAvailable(battle, comboSkillId)
     }
 
+    fun toggleBattleSpeed() {
+        val next = !_uiState.value.battleSpeed2x
+        audio.playSfx("sfx_1")
+        _uiState.update { it.copy(battleSpeed2x = next) }
+        showToast(if (next) "战斗速度：2× 疾行" else "战斗速度：1× 标准")
+    }
+
+    fun toggleBattleAuto() {
+        val next = !_uiState.value.battleAutoMode
+        audio.playSfx("sfx_1")
+        _uiState.update { it.copy(battleAutoMode = next) }
+        showToast(if (next) "已开启【自动战斗】" else "已切回手动指挥")
+        if (next) {
+            scheduleAutoBattleIfNeeded()
+        } else {
+            autoBattleJob?.cancel()
+            autoBattleJob = null
+        }
+    }
+
     private fun startStandaloneBattle(
         battleId: String,
         enemyIds: List<String>,
@@ -527,6 +620,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     ) {
         val engine = battleEngine ?: return
         enemyTurnJob?.cancel()
+        autoBattleJob?.cancel()
         val ws = _uiState.value.worldState
         val initState = engine.createBattleFromWorld(
             battleId = battleId,
@@ -540,7 +634,9 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             it.copy(
                 screenMode = GameScreenMode.TURN_BATTLE,
                 activeBattle = initState,
-                battleLog = listOf("战斗开始！四象阵眼：${initState.aura.displayName}")
+                battleLog = listOf("战斗开始！四象阵眼：${initState.aura.displayName}"),
+                latestBattlePopups = emptyList(),
+                struckCombatantIds = emptySet()
             )
         }
         val assistRes = engine.runOpeningAutoAssists(initState)
@@ -549,6 +645,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         }
         if (_uiState.value.activeBattle?.outcome == BattleOutcome.ONGOING) {
             advanceEnemyTurnsIfNeeded()
+            scheduleAutoBattleIfNeeded()
         }
     }
 
@@ -563,7 +660,96 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         applyBattleStepResult(res)
         if (res.state.outcome == BattleOutcome.ONGOING) {
             advanceEnemyTurnsIfNeeded()
+            scheduleAutoBattleIfNeeded()
         }
+    }
+
+    private fun scheduleAutoBattleIfNeeded() {
+        val engine = battleEngine ?: return
+        if (!_uiState.value.battleAutoMode) return
+        if (autoBattleJob?.isActive == true || enemyTurnJob?.isActive == true) return
+        autoBattleJob = viewModelScope.launch {
+            while (_uiState.value.battleAutoMode) {
+                val cur = _uiState.value.activeBattle ?: break
+                if (cur.outcome != BattleOutcome.ONGOING) break
+                val actorId = cur.currentActorId() ?: break
+                val actor = cur.findCombatant(actorId) ?: break
+                if (!actor.isAlly) break
+                delay(if (_uiState.value.battleSpeed2x) 180L else 380L)
+                if (!_uiState.value.battleAutoMode) break
+                val latest = _uiState.value.activeBattle ?: break
+                if (latest.outcome != BattleOutcome.ONGOING || latest.currentActorId() != actorId) break
+                val chosen = chooseAutoAllyAction(latest, actor, engine)
+                val res = engine.executeAction(latest, actorId, chosen)
+                applyBattleStepResult(res)
+                if (res.state.outcome == BattleOutcome.ONGOING) {
+                    val nextId = res.state.currentActorId()
+                    val nextActor = nextId?.let { res.state.findCombatant(it) }
+                    if (nextActor != null && !nextActor.isAlly) {
+                        advanceEnemyTurnsIfNeeded()
+                        break
+                    }
+                }
+            }
+        }
+    }
+
+    private fun chooseAutoAllyAction(
+        battle: BattleState,
+        actor: BattleCombatant,
+        engine: BattleEngine
+    ): BattleAction {
+        val aliveEnemies = battle.enemies.filter { it.isAlive }
+        val targetEnemy = aliveEnemies.minByOrNull { it.currentHp } ?: return BattleAction.Defend
+        val woundedAlly = battle.activeAllies
+            .filter { it.isAlive && it.maxHp > 0 && it.currentHp * 100 / it.maxHp <= 40 }
+            .minByOrNull { it.currentHp.toFloat() / it.maxHp.coerceAtLeast(1) }
+
+        val knownSkills = actor.skillIds.mapNotNull { db.skills[it] }
+            .filter { it.mpCost <= actor.currentMp }
+
+        // 1. Emergency heal if any ally <= 40% HP
+        if (woundedAlly != null) {
+            val healSkill = knownSkills.firstOrNull {
+                it.category == SkillCategory.HEAL || it.healFormulaType != HealFormulaType.NONE
+            }
+            if (healSkill != null) {
+                return BattleAction.UseSkill(healSkill.id, woundedAlly.id)
+            }
+        }
+        // 2. Fire combo ultimate when combo gauge is full
+        if (battle.comboGauge >= 100) {
+            val readyCombo = db.skills.values.firstOrNull {
+                it.category == SkillCategory.COMBO && engine.isComboAvailable(battle, it.id)
+            }
+            if (readyCombo != null) {
+                val partners = battle.activeAllies.filter { it.isAlive && it.id != actor.id }.map { it.id }
+                return BattleAction.ComboUltimate(readyCombo.id, partners, targetEnemy.id)
+            }
+        }
+        // 3. Manual XingXiu summon when rage is ready
+        if (actor.canManualSummonXingXiu()) {
+            return BattleAction.SummonXingXiu(targetEnemy.id)
+        }
+        // 4. Exploit enemy weakness with affordable offensive skill if MP >= 25%
+        val offensiveSkills = knownSkills.filter {
+            it.category in setOf(SkillCategory.PHYSICAL, SkillCategory.MAGIC, SkillCategory.ULTIMATE) &&
+                it.coefPct > 0
+        }
+        if (actor.maxMp > 0 && actor.currentMp * 100 / actor.maxMp >= 25 && offensiveSkills.isNotEmpty()) {
+            val weaknessHit = offensiveSkills
+                .filter { it.element in targetEnemy.allWeaknesses }
+                .maxByOrNull { it.breakValue * 1000 + it.coefPct * it.hitCount }
+            if (weaknessHit != null) {
+                return BattleAction.UseSkill(weaknessHit.id, targetEnemy.id)
+            }
+            val strongest = offensiveSkills.maxByOrNull { it.coefPct * it.hitCount }
+            if (strongest != null && actor.currentMp * 100 / actor.maxMp >= 45) {
+                return BattleAction.UseSkill(strongest.id, targetEnemy.id)
+            }
+        }
+        // 5. Default crisp basic attack
+        return BattleAction.BasicAttack(targetEnemy.id)
     }
 
     private fun advanceEnemyTurnsIfNeeded() {
@@ -577,16 +763,27 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
                 val actorId = cur.currentActorId() ?: break
                 val actor = cur.findCombatant(actorId) ?: break
                 if (actor.isAlly) break
-                delay(420)
+                delay(if (_uiState.value.battleSpeed2x) 180L else 420L)
                 val latest = _uiState.value.activeBattle ?: break
                 if (latest.outcome != BattleOutcome.ONGOING) break
                 val res = engine.stepEnemyTurnIfApplicable(latest)
                 applyBattleStepResult(res)
             }
+            if (_uiState.value.activeBattle?.outcome == BattleOutcome.ONGOING) {
+                scheduleAutoBattleIfNeeded()
+            }
         }
     }
 
     private fun applyBattleStepResult(res: BattleStepResult) {
+        val popups = mutableListOf<BattlePopupEvent>()
+        val struck = mutableSetOf<CombatantId>()
+        var triggerShake = false
+        var playedHitSfx = false
+        var playedHealSfx = false
+        var playedBreakSfx = false
+        var seq = System.nanoTime()
+
         val lines = res.events.mapNotNull { ev ->
             when (ev) {
                 is BattleVisualEvent.Banner -> ev.text
@@ -594,9 +791,34 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
                 is BattleVisualEvent.Damage -> {
                     val tName = res.state.findCombatant(ev.targetId)?.name ?: ev.targetId.value
                     when {
-                        ev.isImmune -> "$tName 免疫了本次攻击！"
-                        ev.isMiss -> "$tName 闪避了攻击！"
+                        ev.isImmune -> {
+                            popups += BattlePopupEvent(++seq, ev.targetId, "免疫", isMissOrImmune = true)
+                            "$tName 免疫了本次攻击！"
+                        }
+                        ev.isMiss -> {
+                            popups += BattlePopupEvent(++seq, ev.targetId, "闪避", isMissOrImmune = true)
+                            "$tName 闪避了攻击！"
+                        }
                         else -> {
+                            struck += ev.targetId
+                            if (ev.isCrit || ev.isWeakness) triggerShake = true
+                            if (!playedHitSfx) {
+                                audio.playSfx(if (ev.isCrit || ev.isWeakness) "sfx_4" else "sfx_3")
+                                playedHitSfx = true
+                            }
+                            val prefix = when {
+                                ev.isCrit && ev.isWeakness -> "暴击弱点 "
+                                ev.isCrit -> "暴击 "
+                                ev.isWeakness -> "弱点 "
+                                else -> ""
+                            }
+                            popups += BattlePopupEvent(
+                                id = ++seq,
+                                combatantId = ev.targetId,
+                                text = "$prefix-${ev.amount}",
+                                isCrit = ev.isCrit,
+                                isWeakness = ev.isWeakness
+                            )
                             val tags = buildList {
                                 if (ev.isWeakness) add("弱点!")
                                 if (ev.isCrit) add("暴击!")
@@ -607,26 +829,54 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
                 }
                 is BattleVisualEvent.Heal -> {
                     val tName = res.state.findCombatant(ev.targetId)?.name ?: ev.targetId.value
+                    if (!playedHealSfx) {
+                        audio.playSfx("sfx_2")
+                        playedHealSfx = true
+                    }
+                    val healText = buildString {
+                        if (ev.revived) append("复活 ")
+                        if (ev.actualAmount > 0) append("+${ev.actualAmount}")
+                        else if (ev.mpAmount > 0) append("+${ev.mpAmount}真元")
+                    }.ifBlank { "+${ev.actualAmount}" }
+                    popups += BattlePopupEvent(++seq, ev.targetId, healText, isHeal = true)
                     if (ev.revived) "$tName 复活并回复 ${ev.actualAmount} HP！"
                     else "$tName 回复 ${ev.actualAmount} HP" + if (ev.mpAmount > 0) " / ${ev.mpAmount} MP" else ""
                 }
                 is BattleVisualEvent.ToughnessBreak -> {
-                    audio.playSfx("sfx_4")
+                    triggerShake = true
+                    if (!playedBreakSfx) {
+                        audio.playSfx("sfx_4")
+                        playedBreakSfx = true
+                    }
+                    popups += BattlePopupEvent(++seq, ev.targetId, "★ 破势 BREAK!", isBreak = true)
                     "★ 破势 BREAK！${ev.targetName} 护盾击碎，陷入眩晕且受伤×1.5！"
                 }
-                is BattleVisualEvent.SwapPerformed -> ev.entryNote
+                is BattleVisualEvent.SwapPerformed -> {
+                    audio.playSfx("sfx_1")
+                    ev.entryNote
+                }
                 is BattleVisualEvent.TelegraphAnnounced -> "⚠ 危险预告：准备释放【${ev.skillName}】，击破护盾可打断！"
-                is BattleVisualEvent.BattleEnded -> ev.summary
+                is BattleVisualEvent.BattleEnded -> {
+                    if (res.state.outcome == BattleOutcome.VICTORY) audio.playSfx("sfx_5")
+                    ev.summary
+                }
                 else -> null
             }
         }
+        val fxToken = System.nanoTime()
         _uiState.update {
             it.copy(
                 activeBattle = res.state,
-                battleLog = (it.battleLog + lines).takeLast(14)
+                battleLog = (it.battleLog + lines).takeLast(16),
+                battleFxToken = if (popups.isNotEmpty() || struck.isNotEmpty()) fxToken else it.battleFxToken,
+                latestBattlePopups = popups,
+                struckCombatantIds = struck,
+                camShakeToken = if (triggerShake) fxToken else it.camShakeToken
             )
         }
         if (res.state.outcome != BattleOutcome.ONGOING) {
+            autoBattleJob?.cancel()
+            autoBattleJob = null
             concludeBattle(res.state)
         }
     }
@@ -694,7 +944,19 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             }
             _uiState.update { it.copy(worldState = ws.copy(heroes = healed)) }
         }
-        _uiState.update { it.copy(activeBattle = null, screenMode = GameScreenMode.WORLD_EXPLORE) }
+        autoBattleJob?.cancel()
+        autoBattleJob = null
+        enemyTurnJob?.cancel()
+        enemyTurnJob = null
+        _uiState.update {
+            it.copy(
+                activeBattle = null,
+                battleAutoMode = false,
+                latestBattlePopups = emptyList(),
+                struckCombatantIds = emptySet(),
+                screenMode = GameScreenMode.WORLD_EXPLORE
+            )
+        }
         db.rooms[_uiState.value.worldState.currentRoomId]?.let { playBgmById(it.bgmId) }
         val def = battleResultDeferred
         battleResultDeferred = null
@@ -737,17 +999,20 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun openSystemMenu() {
-        _uiState.update { it.copy(screenMode = GameScreenMode.SYSTEM_MENU) }
+    fun openSystemMenu(tabIndex: Int = 0) {
+        audio.playSfx("sfx_1")
+        _uiState.update { it.copy(initialMenuTabIndex = tabIndex, screenMode = GameScreenMode.SYSTEM_MENU) }
     }
 
     fun closeOverlayToWorld() {
+        audio.playSfx("sfx_1")
         _uiState.update { it.copy(screenMode = GameScreenMode.WORLD_EXPLORE, activeShopId = null) }
     }
 
     fun equipXingXiu(heroId: String, xingXiuId: String?) {
         val ws = _uiState.value.worldState
         val hero = ws.heroes[heroId] ?: return
+        audio.playSfx("sfx_1")
         // Ensure uniqueness across heroes
         val cleared = ws.heroes.mapValues { (id, rt) ->
             if (id != heroId && xingXiuId != null && rt.equippedXingXiuId == xingXiuId) {
@@ -772,6 +1037,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             }
             hero.equippedMantras + mantraId
         }
+        audio.playSfx("sfx_1")
         _uiState.update {
             it.copy(worldState = ws.copy(heroes = ws.heroes + (heroId to hero.copy(equippedMantras = next))))
         }
@@ -780,6 +1046,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     fun feedXingXiuSnack(xingXiuId: String, itemId: String) {
         val res = XingXiuService.feedItem(_uiState.value.worldState, XingXiuId(xingXiuId), ItemId(itemId), db)
         if (res.success) {
+            audio.playSfx("sfx_5")
             _uiState.update { it.copy(worldState = res.newState) }
             showToast(res.quip ?: res.message)
         } else {
@@ -790,6 +1057,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     fun workshopEnhance(heroId: String) {
         when (val res = WorkshopEngine.enhanceHeroWeapon(_uiState.value.worldState, heroId, db)) {
             is WorkshopResult.Success -> {
+                audio.playSfx("sfx_5")
                 _uiState.update { it.copy(worldState = res.newState) }
                 showToast(res.message)
             }
@@ -800,6 +1068,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     fun workshopAscend(heroId: String) {
         when (val res = WorkshopEngine.ascendHeroWeapon(_uiState.value.worldState, heroId, db)) {
             is WorkshopResult.Success -> {
+                audio.playSfx("sfx_5")
                 _uiState.update { it.copy(worldState = res.newState) }
                 showToast(res.message)
             }
@@ -810,6 +1079,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     fun workshopCraft(recipeId: String) {
         when (val res = WorkshopEngine.craftRecipe(_uiState.value.worldState, recipeId, db)) {
             is WorkshopResult.Success -> {
+                audio.playSfx("sfx_5")
                 _uiState.update { it.copy(worldState = res.newState) }
                 showToast(res.message)
             }
@@ -820,6 +1090,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     fun workshopUpgrade() {
         when (val res = WorkshopEngine.upgradeWorkshop(_uiState.value.worldState)) {
             is WorkshopResult.Success -> {
+                audio.playSfx("sfx_5")
                 _uiState.update { it.copy(worldState = res.newState) }
                 showToast(res.message)
             }
@@ -838,7 +1109,12 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
             showToast("金钱不足（需要 $price）")
             return
         }
-        val name = db.consumables[itemId]?.name ?: db.materials[itemId]?.name ?: itemId
+        val name = db.consumables[itemId]?.name
+            ?: db.materials[itemId]?.name
+            ?: db.weapons[itemId]?.name
+            ?: db.armorPieces[itemId]?.name
+            ?: itemId
+        audio.playSfx("sfx_5")
         _uiState.update {
             it.copy(
                 worldState = ws.copy(
@@ -903,6 +1179,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     fun equipArmorPiece(heroId: String, pieceId: String) {
         when (val res = InventoryManager.equipArmorFromInventory(_uiState.value.worldState, heroId, pieceId, db)) {
             is WorkshopResult.Success -> {
+                audio.playSfx("sfx_1")
                 _uiState.update { it.copy(worldState = res.newState) }
                 showToast(res.message)
             }
@@ -913,6 +1190,7 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
     fun usePermStatPill(heroId: String, itemId: String) {
         when (val res = InventoryManager.usePermanentStatPill(_uiState.value.worldState, heroId, itemId, db)) {
             is WorkshopResult.Success -> {
+                audio.playSfx("sfx_5")
                 _uiState.update { it.copy(worldState = res.newState) }
                 autoSaveSilent()
                 showToast(res.message)
@@ -979,14 +1257,19 @@ class GameViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun returnToTitle() {
+    fun returnToTitle(saveFirst: Boolean = false) {
+        if (saveFirst && _uiState.value.screenMode == GameScreenMode.WORLD_EXPLORE) {
+            autoSaveSilent()
+        }
         cancelActiveFlows()
         _uiState.update {
             it.copy(
                 screenMode = GameScreenMode.TITLE,
                 activeEnding = null,
                 dialogue = null,
-                activeBattle = null
+                activeBattle = null,
+                battleAutoMode = false,
+                showFastTravelModal = false
             )
         }
         playBgmById("bgm_legacy_03_remembrance")

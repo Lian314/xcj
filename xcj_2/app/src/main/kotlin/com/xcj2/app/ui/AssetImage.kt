@@ -1,7 +1,9 @@
 package com.xcj2.app.ui
 
 import android.content.Context
+import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.util.LruCache
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -29,17 +31,45 @@ import com.xcj2.app.ui.theme.*
 import com.xcj2.data.AssetPortraitResolver
 
 object AssetBitmapCache {
-    private val cache = mutableMapOf<String, ImageBitmap?>()
+    // Memory-bounded thread-safe LRU cache (max 48 MB or 1/5 JVM heap) to eliminate OOM risk across long sessions
+    private val maxCacheKb: Int = run {
+        val heapKb = (Runtime.getRuntime().maxMemory() / 1024L).toInt()
+        (heapKb / 5).coerceIn(16 * 1024, 48 * 1024)
+    }
+    private val cache = object : LruCache<String, ImageBitmap>(maxCacheKb) {
+        override fun sizeOf(key: String, value: ImageBitmap): Int {
+            val bytesPerPixel = if (key.endsWith(".jpg", ignoreCase = true) || key.endsWith(".webp", ignoreCase = true)) 2 else 4
+            return ((value.width.toLong() * value.height.toLong() * bytesPerPixel) / 1024L).toInt().coerceAtLeast(1)
+        }
+    }
+    private val missingPaths = java.util.Collections.synchronizedSet(mutableSetOf<String>())
 
     fun load(context: Context, assetPath: String): ImageBitmap? {
-        if (assetPath in cache) return cache[assetPath]
+        cache.get(assetPath)?.let { return it }
+        if (assetPath in missingPaths) return null
+        val isOpaqueBackdrop = assetPath.endsWith(".jpg", ignoreCase = true) ||
+            assetPath.endsWith(".jpeg", ignoreCase = true) ||
+            assetPath.endsWith(".webp", ignoreCase = true)
         val bmp = runCatching {
+            val opts = BitmapFactory.Options().apply {
+                // Opaque backdrops decode to RGB_565 (half RAM footprint); transparent PNG portraits stay ARGB_8888
+                inPreferredConfig = if (isOpaqueBackdrop) Bitmap.Config.RGB_565 else Bitmap.Config.ARGB_8888
+            }
             context.assets.open(assetPath).use { stream ->
-                BitmapFactory.decodeStream(stream)?.asImageBitmap()
+                BitmapFactory.decodeStream(stream, null, opts)?.asImageBitmap()
             }
         }.getOrNull()
-        cache[assetPath] = bmp
+        if (bmp != null) {
+            cache.put(assetPath, bmp)
+        } else {
+            missingPaths.add(assetPath)
+        }
         return bmp
+    }
+
+    fun clear() {
+        cache.evictAll()
+        missingPaths.clear()
     }
 
     fun resolvePortraitPath(portraitKey: String?): String? =

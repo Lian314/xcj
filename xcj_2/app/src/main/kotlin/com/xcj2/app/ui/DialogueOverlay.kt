@@ -8,6 +8,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
@@ -24,6 +26,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.xcj2.app.DialogueLogEntry
 import com.xcj2.app.DialogueState
 import com.xcj2.model.ChoiceOption
 import com.xcj2.model.GlossaryTerm
@@ -34,11 +37,23 @@ import kotlinx.coroutines.delay
 @Composable
 fun DialogueOverlay(
     dialogue: DialogueState,
+    history: List<DialogueLogEntry>,
     glossary: Map<String, GlossaryTerm>,
-    onAdvance: () -> Unit,
+    onAdvance: (silent: Boolean) -> Unit,
     onSelectChoice: (ChoiceOption) -> Unit
 ) {
     var activeTerm by remember(dialogue) { mutableStateOf<GlossaryTerm?>(null) }
+    var showLogModal by remember { mutableStateOf(false) }
+    var autoPlay by remember { mutableStateOf(false) }
+    var skipFast by remember { mutableStateOf(false) }
+
+    // Automatically disengage fast-skip when reaching a meaningful player Choice
+    LaunchedEffect(dialogue.choices.isNotEmpty()) {
+        if (dialogue.choices.isNotEmpty()) {
+            skipFast = false
+        }
+    }
+
     val spans = remember(dialogue.rawText) { RichTextParser.parse(dialogue.rawText) }
     val referencedTermIds = remember(dialogue) {
         (dialogue.glossaryTags + spans.filterIsInstance<RichTextSpan.GlossaryTermRef>().map { it.termId }).distinct()
@@ -68,11 +83,37 @@ fun DialogueOverlay(
 
     val totalChars = fullAnnotated.text.length
     var visibleChars by remember(dialogue) { mutableIntStateOf(0) }
-    LaunchedEffect(dialogue) {
-        visibleChars = 0
-        while (visibleChars < totalChars) {
-            delay(18L)
-            visibleChars = (visibleChars + 2).coerceAtMost(totalChars)
+    val latestOnAdvance by rememberUpdatedState(onAdvance)
+    val latestTotalChars by rememberUpdatedState(totalChars)
+
+    LaunchedEffect(dialogue, skipFast) {
+        if (skipFast) {
+            visibleChars = totalChars
+        } else {
+            visibleChars = 0
+            while (visibleChars < totalChars) {
+                delay(18L)
+                visibleChars = (visibleChars + 2).coerceAtMost(totalChars)
+            }
+        }
+    }
+
+    // Auto-Play & Fast-Skip engine (pauses automatically on choices, glossary, or history log)
+    LaunchedEffect(dialogue, autoPlay, skipFast, showLogModal, activeTerm) {
+        if (dialogue.choices.isNotEmpty() || showLogModal || activeTerm != null) return@LaunchedEffect
+        if (skipFast) {
+            delay(65L)
+            latestOnAdvance(true)
+        } else if (autoPlay) {
+            // Wait until typewriter finishes + comfortable reading time proportional to length
+            while (visibleChars < latestTotalChars) {
+                delay(40L)
+            }
+            val readDelayMs = (900L + latestTotalChars * 28L).coerceIn(1100L, 2600L)
+            delay(readDelayMs)
+            if (autoPlay && !showLogModal && activeTerm == null && dialogue.choices.isEmpty()) {
+                latestOnAdvance(true)
+            }
         }
     }
 
@@ -89,20 +130,19 @@ fun DialogueOverlay(
         label = "triAlpha"
     )
 
-    val latestOnAdvance by rememberUpdatedState(onAdvance)
-    val latestTotalChars by rememberUpdatedState(totalChars)
-
     Box(
         modifier = Modifier
             .fillMaxSize()
             .background(Color(0x5A0A0604))
-            .pointerInput(dialogue, activeTerm) {
-                if (dialogue.choices.isEmpty() && activeTerm == null) {
+            .pointerInput(dialogue, activeTerm, showLogModal) {
+                if (dialogue.choices.isEmpty() && activeTerm == null && !showLogModal) {
                     detectTapGestures {
-                        if (visibleChars < latestTotalChars) {
+                        if (skipFast) {
+                            skipFast = false
+                        } else if (visibleChars < latestTotalChars) {
                             visibleChars = latestTotalChars
                         } else {
-                            latestOnAdvance()
+                            latestOnAdvance(false)
                         }
                     }
                 }
@@ -110,6 +150,36 @@ fun DialogueOverlay(
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .padding(horizontal = 24.dp, vertical = 10.dp)
     ) {
+        // Top-Left Antique Dialogue Controls: 回顾 (Log) / 自动 (Auto) / 快进 (Skip)
+        Row(
+            modifier = Modifier.align(Alignment.TopStart).padding(top = 4.dp),
+            horizontalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            DialogueUtilChip(
+                label = "回顾",
+                active = showLogModal,
+                onClick = { showLogModal = !showLogModal }
+            )
+            if (dialogue.choices.isEmpty()) {
+                DialogueUtilChip(
+                    label = if (autoPlay) "自动中" else "自动",
+                    active = autoPlay,
+                    onClick = {
+                        autoPlay = !autoPlay
+                        if (autoPlay) skipFast = false
+                    }
+                )
+                DialogueUtilChip(
+                    label = if (skipFast) "快进中" else "快进",
+                    active = skipFast,
+                    crimson = true,
+                    onClick = {
+                        skipFast = !skipFast
+                        if (skipFast) autoPlay = false
+                    }
+                )
+            }
+        }
         // Antique Jade-Seal Glossary Chips (Top-Right)
         if (referencedTermIds.isNotEmpty()) {
             Row(
@@ -290,5 +360,107 @@ fun DialogueOverlay(
                 }
             }
         }
+
+        // Dialogue History Log Modal (`回顾`)
+        if (showLogModal) {
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .background(Color(0x990D0805))
+                    .clickable(enabled = true) {},
+                contentAlignment = Alignment.Center
+            ) {
+                GuofengParchmentBox(
+                    modifier = Modifier.fillMaxWidth(0.76f).fillMaxHeight(0.84f),
+                    contentPadding = PaddingValues(18.dp)
+                ) {
+                    Column(
+                        modifier = Modifier.fillMaxSize(),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            GuofengThickText(
+                                text = "剧情对话回顾（共 ${history.size} 句）",
+                                fontSize = 15.sp,
+                                color = GuofengColors.ImperialGold
+                            )
+                            GuofengReturnButton(onClick = { showLogModal = false }, size = 34.dp)
+                        }
+                        if (history.isEmpty()) {
+                            Text(
+                                text = "暂无对话记录。",
+                                color = GuofengColors.InkMuted,
+                                fontSize = 13.sp
+                            )
+                        } else {
+                            LazyColumn(
+                                modifier = Modifier.weight(1f).fillMaxWidth(),
+                                reverseLayout = true,
+                                verticalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                items(history.asReversed()) { entry ->
+                                    Column(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .background(Color(0x22261B12), RoundedCornerShape(3.dp))
+                                            .border(1.dp, GuofengColors.BevelHighlight.copy(alpha = 0.45f), RoundedCornerShape(3.dp))
+                                            .padding(horizontal = 10.dp, vertical = 6.dp)
+                                    ) {
+                                        Text(
+                                            text = entry.speaker,
+                                            color = if (entry.isNarrator) Color(0xFF145E56) else GuofengColors.CrimsonSeal,
+                                            fontWeight = FontWeight.ExtraBold,
+                                            fontSize = 12.sp
+                                        )
+                                        Text(
+                                            text = entry.text,
+                                            color = GuofengColors.InkDark,
+                                            fontSize = 13.sp,
+                                            lineHeight = 19.sp
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DialogueUtilChip(
+    label: String,
+    active: Boolean,
+    crimson: Boolean = false,
+    onClick: () -> Unit
+) {
+    val bg = when {
+        active && crimson -> GuofengColors.CrimsonSeal
+        active -> Color(0xFF8A5D18)
+        else -> Color(0xE0261B12)
+    }
+    val border = when {
+        active && crimson -> GuofengColors.CrimsonGlow
+        active -> GuofengColors.ImperialGold
+        else -> GuofengColors.BevelHighlight
+    }
+    Box(
+        modifier = Modifier
+            .background(bg, RoundedCornerShape(3.dp))
+            .border(1.5.dp, border, RoundedCornerShape(3.dp))
+            .clickable(onClick = onClick)
+            .padding(horizontal = 10.dp, vertical = 4.dp)
+    ) {
+        GuofengThickText(
+            text = label,
+            fontSize = 11.sp,
+            color = if (active) Color(0xFFFFF8DF) else GuofengColors.ImperialGold
+        )
     }
 }

@@ -63,7 +63,9 @@ private fun saveSlotLabel(slotId: String): String = when (slotId) {
 
 @Composable
 fun SystemMenuScreen(vm: GameViewModel, state: GameUiState) {
-    var tab by remember { mutableStateOf(Part1MenuTab.STATUS) }
+    var tab by remember(state.initialMenuTabIndex) {
+        mutableStateOf(Part1MenuTab.entries.getOrElse(state.initialMenuTabIndex) { Part1MenuTab.STATUS })
+    }
     val ws = state.worldState
     val aura = remember(ws.ownedXingXiu) { XingXiuService.evaluateFourSymbolAura(ws, vm.db) }
     val menuBg = rememberAssetBitmap("xcj1_hd/img_41.png")
@@ -107,7 +109,10 @@ fun SystemMenuScreen(vm: GameViewModel, state: GameUiState) {
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(42.dp)
-                            .clickable { tab = t },
+                            .clickable {
+                                vm.audio.playSfx("sfx_1")
+                                tab = t
+                            },
                         contentAlignment = Alignment.Center
                     ) {
                         if (plateBmp != null) {

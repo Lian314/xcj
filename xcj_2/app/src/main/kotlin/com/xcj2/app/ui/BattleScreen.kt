@@ -25,6 +25,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.xcj2.app.BattlePopupEvent
 import com.xcj2.app.GameUiState
 import com.xcj2.app.GameViewModel
 import com.xcj2.battle.*
@@ -33,15 +34,52 @@ import com.xcj2.model.CombatantId
 import com.xcj2.model.Element
 import com.xcj2.model.TargetScope
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 private enum class BattleSubPanel { MAIN, SKILLS, COMBOS, ITEMS, SWAP }
 
-private data class FloatingDelta(
-    val key: Long,
-    val combatantId: CombatantId,
-    val text: String,
-    val isHeal: Boolean
-)
+@Composable
+private fun FloatingBattlePopupTag(
+    popup: BattlePopupEvent,
+    speed2x: Boolean,
+    modifier: Modifier = Modifier
+) {
+    val riseDp = remember(popup.id) { Animatable(0f) }
+    val alphaAnim = remember(popup.id) { Animatable(1f) }
+    val scaleAnim = remember(popup.id) { Animatable(if (popup.isCrit || popup.isBreak) 1.38f else 1.12f) }
+    LaunchedEffect(popup.id) {
+        val dur = if (speed2x) 480 else 820
+        launch { riseDp.animateTo(-30f, tween(dur, easing = FastOutSlowInEasing)) }
+        launch { scaleAnim.animateTo(if (popup.isCrit || popup.isBreak) 1.12f else 1.0f, tween(180)) }
+        delay((dur * 0.55f).toLong())
+        alphaAnim.animateTo(0f, tween((dur * 0.45f).toInt()))
+    }
+    val textColor = when {
+        popup.isBreak -> GuofengColors.ImperialGold
+        popup.isHeal -> GuofengColors.JadeBright
+        popup.isMissOrImmune -> Color(0xFFD8D6D0)
+        popup.isCrit -> Color(0xFFFFD84D)
+        popup.isWeakness -> Color(0xFFFF9A3C)
+        else -> GuofengColors.CrimsonGlow
+    }
+    val fontSize = when {
+        popup.isBreak || popup.isCrit -> 19.sp
+        popup.isWeakness -> 17.sp
+        else -> 16.sp
+    }
+    GuofengThickText(
+        text = popup.text,
+        fontSize = fontSize,
+        color = textColor,
+        modifier = modifier
+            .offset(y = riseDp.value.dp)
+            .graphicsLayer {
+                alpha = alphaAnim.value
+                scaleX = scaleAnim.value
+                scaleY = scaleAnim.value
+            }
+    )
+}
 
 @Composable
 fun BattleScreen(vm: GameViewModel, state: GameUiState) {
@@ -76,29 +114,29 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
     var showFullLog by remember { mutableStateOf(false) }
     val timeline = remember(battle) { CombatCalculator.previewUpcomingTimeline(battle, 8) }
 
-    // Floating damage/heal popup tracking
-    val prevHpMap = remember(battle.battleId) { mutableStateMapOf<CombatantId, Int>() }
-    val popups = remember(battle.battleId) { mutableStateListOf<FloatingDelta>() }
-    LaunchedEffect(battle) {
-        val allCombatants = battle.enemies + battle.activeAllies
-        allCombatants.forEach { c ->
-            val old = prevHpMap[c.id]
-            if (old != null && old != c.currentHp) {
-                val delta = c.currentHp - old
-                val entry = FloatingDelta(
-                    key = System.nanoTime(),
-                    combatantId = c.id,
-                    text = if (delta < 0) "${delta}" else "+$delta",
-                    isHeal = delta > 0
-                )
-                popups += entry
+    // Auto-expiring animated floating damage/crit/heal/break popups + hit-recoil shake state
+    val activePopups = remember(battle.battleId) { mutableStateListOf<BattlePopupEvent>() }
+    val hitFlashIds = remember(battle.battleId) { mutableStateMapOf<CombatantId, Long>() }
+    val popupScope = rememberCoroutineScope()
+    LaunchedEffect(state.battleFxToken) {
+        if (state.battleFxToken == 0L) return@LaunchedEffect
+        val expireMs = if (state.battleSpeed2x) 520L else 880L
+        state.latestBattlePopups.forEach { ev ->
+            activePopups += ev
+            popupScope.launch {
+                delay(expireMs)
+                activePopups.removeAll { it.id == ev.id }
             }
-            prevHpMap[c.id] = c.currentHp
         }
-        if (popups.isNotEmpty()) {
-            delay(950L)
-            if (popups.size > 6) {
-                popups.removeRange(0, popups.size - 6)
+        val struckNow = state.struckCombatantIds
+        if (struckNow.isNotEmpty()) {
+            val token = state.battleFxToken
+            struckNow.forEach { cid -> hitFlashIds[cid] = token }
+            popupScope.launch {
+                delay(if (state.battleSpeed2x) 180L else 280L)
+                struckNow.forEach { cid ->
+                    if (hitFlashIds[cid] == token) hitFlashIds.remove(cid)
+                }
             }
         }
     }
@@ -194,12 +232,26 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                         Spacer(Modifier.width(8.dp))
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            horizontalArrangement = Arrangement.spacedBy(5.dp)
                         ) {
                             GuofengThickText(
                                 text = "第${battle.turnNumber}合 ｜ 连携 ${battle.comboGauge}% ｜ ${battle.aura.displayName}",
                                 fontSize = 11.sp,
                                 color = GuofengColors.JadeBright
+                            )
+                            GuofengParchmentButton(
+                                label = if (state.battleSpeed2x) "2×速" else "1×速",
+                                height = 24.dp,
+                                fontSize = 10.sp,
+                                crimson = state.battleSpeed2x,
+                                onClick = { vm.toggleBattleSpeed() }
+                            )
+                            GuofengParchmentButton(
+                                label = if (state.battleAutoMode) "自动中" else "自动",
+                                height = 24.dp,
+                                fontSize = 10.sp,
+                                crimson = state.battleAutoMode,
+                                onClick = { vm.toggleBattleAuto() }
                             )
                             GuofengParchmentButton(
                                 label = if (showFullLog) "收起战报" else "战报",
@@ -243,11 +295,17 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                     battle.enemies.forEachIndexed { idx, enemy ->
                         val selected = enemy.id == selectedEnemyId
                         val yStagger = if (idx % 2 == 1) (-6).dp else 6.dp
-                        val latestPopup = popups.lastOrNull { it.combatantId == enemy.id }
+                        val enemyPopups = activePopups.filter { it.combatantId == enemy.id }
+                        val isStruck = hitFlashIds.containsKey(enemy.id)
+                        val hitRecoilX by animateFloatAsState(
+                            targetValue = if (isStruck) -10f else 0f,
+                            animationSpec = tween(durationMillis = 90),
+                            label = "enemyRecoil_${enemy.id.value}"
+                        )
 
                         Column(
                             modifier = Modifier
-                                .offset(y = yStagger)
+                                .offset(x = hitRecoilX.dp, y = yStagger)
                                 .widthIn(min = 116.dp, max = 165.dp)
                                 .alpha(if (enemy.isAlive) 1f else 0.42f)
                                 .clickable(enabled = enemy.isAlive) { selectedEnemyId = enemy.id },
@@ -289,13 +347,23 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                         .size(if (battle.enemies.size == 1) 88.dp else 66.dp)
                                         .offset(y = (if (idx % 2 == 0) bobOffset else -bobOffset).dp)
                                 )
-                                if (latestPopup != null) {
-                                    GuofengThickText(
-                                        text = latestPopup.text,
-                                        fontSize = 18.sp,
-                                        color = if (latestPopup.isHeal) GuofengColors.JadeBright else GuofengColors.CrimsonGlow,
-                                        modifier = Modifier.align(Alignment.TopEnd).offset(y = (-8).dp)
+                                if (isStruck) {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(if (battle.enemies.size == 1) 84.dp else 64.dp)
+                                            .background(Color(0x66FF4422), CircleShape)
                                     )
+                                }
+                                enemyPopups.forEachIndexed { pIdx, pop ->
+                                    key(pop.id) {
+                                        FloatingBattlePopupTag(
+                                            popup = pop,
+                                            speed2x = state.battleSpeed2x,
+                                            modifier = Modifier
+                                                .align(Alignment.TopCenter)
+                                                .offset(y = (-6 - pIdx * 18).dp)
+                                        )
+                                    }
                                 }
                             }
 
@@ -379,11 +447,17 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                         }
                         val spritePath = remember(ally.heroId) { resolveHeroBattleSprite(ally.heroId) }
                         val bmp = rememberAssetBitmap(spritePath)
-                        val latestPopup = popups.lastOrNull { it.combatantId == ally.id }
+                        val allyPopups = activePopups.filter { it.combatantId == ally.id }
+                        val isStruck = hitFlashIds.containsKey(ally.id)
+                        val allyRecoilX by animateFloatAsState(
+                            targetValue = if (isStruck) 10f else 0f,
+                            animationSpec = tween(durationMillis = 90),
+                            label = "allyRecoil_${ally.id.value}"
+                        )
 
                         Column(
                             modifier = Modifier
-                                .offset(y = yStagger)
+                                .offset(x = allyRecoilX.dp, y = yStagger)
                                 .alpha(if (ally.isAlive) 1f else 0.4f)
                                 .clickable { selectedAllyId = ally.id },
                             horizontalAlignment = Alignment.CenterHorizontally
@@ -419,13 +493,23 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                         circle = true
                                     )
                                 }
-                                if (latestPopup != null) {
-                                    GuofengThickText(
-                                        text = latestPopup.text,
-                                        fontSize = 17.sp,
-                                        color = if (latestPopup.isHeal) GuofengColors.JadeBright else GuofengColors.CrimsonGlow,
-                                        modifier = Modifier.align(Alignment.TopStart)
+                                if (isStruck) {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(72.dp)
+                                            .background(Color(0x55FF3322), CircleShape)
                                     )
+                                }
+                                allyPopups.forEachIndexed { pIdx, pop ->
+                                    key(pop.id) {
+                                        FloatingBattlePopupTag(
+                                            popup = pop,
+                                            speed2x = state.battleSpeed2x,
+                                            modifier = Modifier
+                                                .align(Alignment.TopCenter)
+                                                .offset(y = (-6 - pIdx * 18).dp)
+                                        )
+                                    }
                                 }
                             }
                             if (isSel || isCur) {
@@ -590,6 +674,24 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                 fontSize = 14.sp,
                                 color = GuofengColors.ImperialGold
                             )
+                        } else if (state.battleAutoMode) {
+                            Column(
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                GuofengThickText(
+                                    text = "自动演武中（${playerActor.name} 行动）",
+                                    fontSize = 13.sp,
+                                    color = GuofengColors.ImperialGold
+                                )
+                                GuofengParchmentButton(
+                                    label = "切回手动指挥",
+                                    height = 30.dp,
+                                    fontSize = 11.sp,
+                                    crimson = true,
+                                    onClick = { vm.toggleBattleAuto() }
+                                )
+                            }
                         } else if (subPanel == BattleSubPanel.MAIN) {
                             Row(
                                 modifier = Modifier.fillMaxSize(),

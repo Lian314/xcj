@@ -97,8 +97,9 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
     private var questTargetTileX: Int? = null
     private var questTargetTileY: Int? = null
 
-    // Star-Rift ripple transition state
+    // Star-Rift ripple transition & room fade-in state
     private var riftTransitionProgress = 1f
+    private var roomFadeAlpha = 0f
     private var animTimeSec = 0f
 
     // Cached Bitmaps loaded lazily once per asset path (never allocated per frame!)
@@ -194,7 +195,10 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
     }
 
     private fun loadCachedBitmap(assetPath: String): Bitmap? {
-        if (spriteBitmapCache.containsKey(assetPath)) return spriteBitmapCache[assetPath]
+        if (spriteBitmapCache.containsKey(assetPath)) {
+            val cached = spriteBitmapCache[assetPath]
+            if (cached == null || !cached.isRecycled) return cached
+        }
         val bmp = runCatching {
             context.assets.open(assetPath).use { stream ->
                 BitmapFactory.decodeStream(stream)
@@ -204,10 +208,29 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         return bmp
     }
 
+    private fun decodeBakedMapBitmap(assetPath: String): Bitmap? {
+        val opts = BitmapFactory.Options().apply {
+            // Baked world maps are opaque; RGB_565 cuts decoded GPU/RAM footprint in half!
+            inPreferredConfig = Bitmap.Config.RGB_565
+        }
+        val candidates = if (assetPath.endsWith(".webp", ignoreCase = true)) {
+            listOf(assetPath, assetPath.removeSuffix(".webp") + ".png")
+        } else {
+            listOf(assetPath)
+        }
+        for (p in candidates) {
+            val bmp = runCatching {
+                context.assets.open(p).use { stream -> BitmapFactory.decodeStream(stream, null, opts) }
+            }.getOrNull()
+            if (bmp != null) return bmp
+        }
+        return null
+    }
+
     private fun resolveBakedMapAssetPath(r: RoomDefinition): String {
         val ts = r.tilesetSource.lowercase()
         if (ts.startsWith("legacy_map_")) {
-            return "maps_baked/${ts}.png"
+            return "maps_baked/${ts}.webp"
         }
         val legacyMapId = when (ts) {
             "campus_modern" -> when {
@@ -232,7 +255,7 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
             "tianxingyan_final" -> if (r.roomId.endsWith("R03") || r.roomId.endsWith("R04")) 35 else 34
             else -> 14
         }
-        return "maps_baked/legacy_map_${legacyMapId}.png"
+        return "maps_baked/legacy_map_${legacyMapId}.webp"
     }
 
     private fun resolveHeroWalkFrames(heroOrSpriteId: String): Array<String> {
@@ -319,10 +342,15 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
             }
             val bakedPath = resolveBakedMapAssetPath(newRoom)
             if (bakedPath != currentBakedMapPath) {
+                val oldBmp = currentBakedMapBitmap
                 currentBakedMapPath = bakedPath
-                currentBakedMapBitmap = runCatching {
-                    context.assets.open(bakedPath).use { stream -> BitmapFactory.decodeStream(stream) }
-                }.getOrNull()
+                currentBakedMapBitmap = decodeBakedMapBitmap(bakedPath)
+                if (oldBmp != null && oldBmp !== currentBakedMapBitmap && !oldBmp.isRecycled) {
+                    oldBmp.recycle()
+                }
+            }
+            if (hadRoom) {
+                roomFadeAlpha = 1f
             }
             // Pre-warm NPC sprites for this room outside renderFrame
             for (npc in newRoom.npcs) {
@@ -441,6 +469,9 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         animTimeSec += dt
         if (riftTransitionProgress < 1f) {
             riftTransitionProgress = (riftTransitionProgress + (dt * 1000f / RIFT_TRANSITION_MS)).coerceAtMost(1f)
+        }
+        if (roomFadeAlpha > 0f) {
+            roomFadeAlpha = (roomFadeAlpha - (dt / 0.28f)).coerceAtLeast(0f)
         }
         val r = room ?: return
         prevPlayerPxX = playerPxX
@@ -592,6 +623,11 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
                 canvas.drawCircle(cx, cy, 26f, joyKnobPaint)
             }
 
+            if (roomFadeAlpha > 0.01f) {
+                bgPaint.color = Color.argb((roomFadeAlpha * 235f).toInt().coerceIn(0, 255), 14, 10, 8)
+                canvas.drawRect(0f, 0f, logicalW, logicalH, bgPaint)
+            }
+
             canvas.restore()
         } finally {
             try {
@@ -618,7 +654,7 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         val mapPxW = r.width * TILE_SIZE
         val mapPxH = r.height * TILE_SIZE
         val bakedBmp = currentBakedMapBitmap
-        if (bakedBmp != null) {
+        if (bakedBmp != null && !bakedBmp.isRecycled) {
             tmpSrcRect.set(0, 0, bakedBmp.width, bakedBmp.height)
             tmpRect.set(-camX, -camY, mapPxW - camX, mapPxH - camY)
             canvas.drawBitmap(bakedBmp, tmpSrcRect, tmpRect, spritePaint)
@@ -1096,5 +1132,18 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
     override fun surfaceDestroyed(holder: SurfaceHolder) {
         surfaceReady = false
         loop.stop()
+    }
+
+    override fun onDetachedFromWindow() {
+        super.onDetachedFromWindow()
+        surfaceReady = false
+        loop.stop()
+        currentBakedMapBitmap?.let { if (!it.isRecycled) it.recycle() }
+        currentBakedMapBitmap = null
+        currentBakedMapPath = null
+        spriteBitmapCache.values.forEach { bmp ->
+            if (bmp != null && !bmp.isRecycled) bmp.recycle()
+        }
+        spriteBitmapCache.clear()
     }
 }

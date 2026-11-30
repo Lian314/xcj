@@ -379,6 +379,14 @@ object ContentValidator {
             val f = File(assetsRootDir, bd)
             if (!f.exists()) errors += "[LINT-11] Missing backdrop asset: ${f.path}"
         }
+        // Verify all 37 baked Part 1 HD maps exist in HD WebP (or PNG) format
+        for (mapId in 0..36) {
+            val webp = File(assetsRootDir, "maps_baked/legacy_map_${mapId}.webp")
+            val png = File(assetsRootDir, "maps_baked/legacy_map_${mapId}.png")
+            if (!webp.exists() && !png.exists()) {
+                errors += "[LINT-11] Missing baked world map: maps_baked/legacy_map_${mapId}.webp"
+            }
+        }
 
         // LINT-12: All 8 dedicated ending epilogues, phone chats >= 24, glossary >= 30
         for (eNum in 1..8) {

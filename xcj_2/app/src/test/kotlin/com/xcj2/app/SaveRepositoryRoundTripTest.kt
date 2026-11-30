@@ -57,6 +57,12 @@ class SaveRepositoryRoundTripTest {
         val importOk = repo.importSlotJson("SLOT_2", exported!!)
         assertTrue(importOk, "Importing valid SHA-256 JSON must succeed")
 
+        val loadedWithSummary = repo.loadWorldWithSummary("SLOT_2")
+        assertNotNull(loadedWithSummary)
+        assertEquals(original, loadedWithSummary!!.worldState)
+        assertEquals(3600L, loadedWithSummary.playTimeSeconds, "Loaded save must preserve accumulated playTimeSeconds")
+        assertFalse(loadedWithSummary.usedBackup, "Freshly imported intact slot should not need backup fallback")
+
         val loaded = repo.loadWorld("SLOT_2")
         assertNotNull(loaded)
         assertEquals(original, loaded!!.first)

@@ -64,6 +64,12 @@ abstract class Xcj2Database : RoomDatabase() {
     }
 }
 
+data class LoadedSave(
+    val worldState: WorldState,
+    val usedBackup: Boolean,
+    val playTimeSeconds: Long
+)
+
 class SaveRepository(private val dao: SaveDao) {
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
 
@@ -91,13 +97,20 @@ class SaveRepository(private val dao: SaveDao) {
         return env.summary
     }
 
-    suspend fun loadWorld(slotId: String): Pair<WorldState, Boolean>? {
+    suspend fun loadWorldWithSummary(slotId: String): LoadedSave? {
         val entity = dao.getSlot(slotId) ?: return null
         return when (val decoded = SaveCodec.decodeWithBackupFallback(entity.envelopeJson, entity.backupEnvelopeJson)) {
-            is SaveCodec.DecodeOutcome.Success -> decoded.payload.worldState to decoded.usedBackup
+            is SaveCodec.DecodeOutcome.Success -> LoadedSave(
+                worldState = decoded.payload.worldState,
+                usedBackup = decoded.usedBackup,
+                playTimeSeconds = decoded.envelope.summary.playTimeSeconds
+            )
             is SaveCodec.DecodeOutcome.Corrupted -> null
         }
     }
+
+    suspend fun loadWorld(slotId: String): Pair<WorldState, Boolean>? =
+        loadWorldWithSummary(slotId)?.let { it.worldState to it.usedBackup }
 
     suspend fun listSlotSummaries(): Map<String, SaveSlotSummary> {
         val out = linkedMapOf<String, SaveSlotSummary>()
