@@ -255,17 +255,26 @@ class CoreDataTest {
     @Test
     fun `portrait and backdrop resolver covers 100 percent of heroes, 28 XingXiu, NPCs, and battle assets`() {
         val assetsDir = File("../app/src/main/assets")
+        val heroPaths = mutableSetOf<String>()
         db.heroes.values.forEach { h ->
             val p = AssetPortraitResolver.resolvePortraitPath(h.portraitKey)
             assertNotNull(p, "Hero ${h.id} portraitKey must resolve")
-            assertTrue(File(assetsDir, p!!).exists(), "Missing hero portrait file: $p")
+            assertTrue(p!!.endsWith(".png"), "Hero ${h.id} portrait must be transparent PNG: $p")
+            assertTrue(File(assetsDir, p).exists(), "Missing hero portrait file: $p")
+            heroPaths += p
         }
+        assertEquals(6, heroPaths.size, "All 6 playable heroes must have distinct portrait files")
+        assertEquals("art_generated/hero_su.png", AssetPortraitResolver.resolvePortraitPath("hero_su"))
+        assertEquals("art_generated/npc_xu.png", AssetPortraitResolver.resolvePortraitPath("npc_xu"))
+        assertTrue(File(assetsDir, "art_generated/npc_xu.png").exists(), "Missing npc_xu.png")
+
         db.xingXiu.values.forEach { xx ->
             val p1 = AssetPortraitResolver.resolvePortraitPath("xx_${xx.id.lowercase()}")
             val p2 = AssetPortraitResolver.resolvePortraitPath(xx.modernPortrait)
             assertNotNull(p1)
             assertNotNull(p2)
-            assertTrue(File(assetsDir, p1!!).exists(), "Missing XingXiu portrait $p1")
+            assertTrue(p1!!.endsWith(".png"), "XingXiu ${xx.id} portrait must be PNG: $p1")
+            assertTrue(File(assetsDir, p1).exists(), "Missing XingXiu portrait $p1")
             assertTrue(File(assetsDir, p2!!).exists(), "Missing XingXiu modernPortrait $p2")
         }
         listOf("S00", "S02", "S15").forEach { sc ->

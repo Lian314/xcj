@@ -22,6 +22,8 @@ object AssetPortraitResolver {
             if (fileName in setOf(
                     "hero_lu.png",
                     "hero_muyunfeng.png",
+                    "hero_su.png",
+                    "npc_xu.png",
                     "title_starfall_bg.jpg",
                     "bg_battle_urban.jpg",
                     "bg_battle_rift.jpg",
@@ -34,26 +36,27 @@ object AssetPortraitResolver {
         }
         val normalized = key.removePrefix("art_generated/").substringBefore(".")
         return when (normalized.lowercase()) {
-            // 6 Playable Heroes: Part 1 Transparent HD Bust Cutouts + Transparent PNG Cutouts for Part 2 Heroes
+            // 6 Playable Heroes: 100% distinct transparent RGBA PNG cutouts (3 Part 1 HD + 3 Part 2 AI cutouts)
             "hero_fang", "fang" -> "legacy_ported/sprites/spr_139_f0.png"
             "hero_wanqing", "wanqing" -> "legacy_ported/sprites/spr_149_f0.png"
             "hero_xiyu", "xiyu" -> "legacy_ported/sprites/spr_148_f0.png"
             "hero_lu", "lu" -> "art_generated/hero_lu.png"
             "hero_muyunfeng", "muyunfeng" -> "art_generated/hero_muyunfeng.png"
-            "hero_su", "su" -> "legacy_ported/sprites/spr_154_f0.png"
+            "hero_su", "su" -> "art_generated/hero_su.png"
 
-            // Major NPCs, Antagonists & Supporting Cast -> Part 1 Transparent HD Bust Cutouts
+            // Major NPCs, Antagonists & Supporting Cast -> Bespoke transparent PNG cutouts + matched Part 1 HD cutouts
+            "npc_xu", "xu", "prof_xu" -> "art_generated/npc_xu.png"
             "npc_ling", "ling", "lingshuanghua" -> "legacy_ported/sprites/spr_156_f0.png"
             "npc_emperor", "emperor", "xiandi" -> "legacy_ported/sprites/spr_151_f0.png"
-            "npc_suxinglan", "suxinglan" -> "legacy_ported/sprites/spr_154_f0.png"
-            "npc_xu", "xu", "prof_xu" -> "legacy_ported/sprites/spr_152_f0.png"
+            "npc_suxinglan", "suxinglan" -> "legacy_ported/sprites/spr_153_f0.png"
             "npc_queen", "queen", "xiwangmu" -> "legacy_ported/sprites/spr_155_f0.png"
-            "npc_qingning", "qingning", "huqingning" -> "legacy_ported/sprites/spr_150_f0.png"
+            "npc_qingning", "qingning", "huqingning" -> "legacy_ported/sprites/spr_154_f0.png"
             "npc_wangruoli", "wangruoli" -> "legacy_ported/sprites/spr_154_f0.png"
             "npc_qiuyuelan", "qiuyuelan" -> "legacy_ported/sprites/spr_156_f0.png"
             "npc_xuanmingzi", "xuanmingzi" -> "legacy_ported/sprites/spr_152_f0.png"
             "npc_guci", "guci" -> "legacy_ported/sprites/spr_153_f0.png"
-            "npc_laolu", "laolu", "foxking", "npc_foxking", "yanluo", "npc_yanluo" -> "legacy_ported/sprites/spr_151_f0.png"
+            "npc_laolu", "laolu" -> "legacy_ported/sprites/spr_152_f0.png"
+            "foxking", "npc_foxking", "yanluo", "npc_yanluo" -> "legacy_ported/sprites/spr_151_f0.png"
             "npc_clerk", "clerk", "npc_lurenjia", "lurenjia" -> "legacy_ported/sprites/spr_153_f0.png"
             "npc_xingnian", "xingnian" -> "legacy_ported/sprites/spr_150_f0.png"
 

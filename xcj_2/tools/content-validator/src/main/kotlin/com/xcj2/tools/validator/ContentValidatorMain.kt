@@ -350,8 +350,20 @@ object ContentValidator {
                 val f = File(assetsRootDir, resolved)
                 if (!f.exists() || !f.isFile) {
                     errors += "[LINT-11] Portrait key '$pKey' resolved to missing file: ${f.path}"
+                } else if (!resolved.endsWith(".png", ignoreCase = true)) {
+                    errors += "[LINT-11] Portrait key '$pKey' must resolve to a transparent PNG, got: $resolved"
                 } else {
-                    verifiedPortraits++
+                    val header = f.inputStream().use { s -> ByteArray(4).also { s.read(it) } }
+                    val isPngMagic = header.size == 4 &&
+                        header[0] == 0x89.toByte() &&
+                        header[1] == 0x50.toByte() &&
+                        header[2] == 0x4E.toByte() &&
+                        header[3] == 0x47.toByte()
+                    if (!isPngMagic) {
+                        errors += "[LINT-11] Portrait file '${f.path}' is not a valid PNG binary!"
+                    } else {
+                        verifiedPortraits++
+                    }
                 }
             }
         }
