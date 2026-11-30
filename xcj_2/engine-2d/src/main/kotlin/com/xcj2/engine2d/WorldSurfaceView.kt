@@ -240,7 +240,7 @@ class WorldSurfaceView(context: Context) : SurfaceView(context), SurfaceHolder.C
         }
         val legacyMapId = when (ts) {
             "campus_modern" -> when {
-                r.roomId.endsWith("R01") -> 5   // 男寝404室：温馨木质双桌卧室室内图
+                r.roomId.endsWith("R01") -> 6   // 男寝404室：开阔透亮木地板三窗室内图（无中隔断遮挡）
                 r.roomId.endsWith("R02") -> 8   // 第三教学楼：讲台排座大讲堂
                 r.roomId.endsWith("R03") -> 21  // 校园主大道：开阔青瓦石板书院广场
                 r.roomId.endsWith("R04") -> 29  // 人文学院花园：溪桥花庭园林

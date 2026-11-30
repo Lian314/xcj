@@ -441,26 +441,26 @@ private fun DialogueUtilChip(
     onClick: () -> Unit
 ) {
     val bg = when {
-        active && crimson -> GuofengColors.CrimsonSeal
-        active -> Color(0xFF8A5D18)
-        else -> Color(0xE0261B12)
+        active && crimson -> Color(0xE68F1E16)
+        active -> Color(0xE67D5618)
+        else -> Color(0xC816100C)
     }
     val border = when {
-        active && crimson -> GuofengColors.CrimsonGlow
+        active && crimson -> Color(0xFFF0C676)
         active -> GuofengColors.ImperialGold
-        else -> GuofengColors.BevelHighlight
+        else -> Color(0x99C7A86B)
     }
     Box(
         modifier = Modifier
-            .background(bg, RoundedCornerShape(3.dp))
-            .border(1.5.dp, border, RoundedCornerShape(3.dp))
+            .background(bg, RoundedCornerShape(14.dp))
+            .border(0.85.dp, border, RoundedCornerShape(14.dp))
             .clickable(onClick = onClick)
-            .padding(horizontal = 10.dp, vertical = 4.dp)
+            .padding(horizontal = 12.dp, vertical = 4.dp)
     ) {
         GuofengThickText(
             text = label,
             fontSize = 11.sp,
-            color = if (active) Color(0xFFFFF8DF) else GuofengColors.ImperialGold
+            color = if (active) Color(0xFFFFF8DF) else Color(0xFFF2E6C8)
         )
     }
 }

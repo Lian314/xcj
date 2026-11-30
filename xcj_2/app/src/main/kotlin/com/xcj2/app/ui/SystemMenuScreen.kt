@@ -166,9 +166,9 @@ fun SystemMenuScreen(vm: GameViewModel, state: GameUiState) {
                 // Part 1 Bottom Money & StarStone Display (`MenuUI.drawMoney`)
                 Row(
                     modifier = Modifier
-                        .background(Color(0xD8E8E2D0), RoundedCornerShape(3.dp))
-                        .border(1.dp, GuofengColors.BevelMid, RoundedCornerShape(3.dp))
-                        .padding(horizontal = 12.dp, vertical = 3.dp),
+                        .background(Color(0xE8F2ECD9), RoundedCornerShape(4.dp))
+                        .border(0.9.dp, Color(0xBB8B6F47), RoundedCornerShape(4.dp))
+                        .padding(horizontal = 14.dp, vertical = 4.dp),
                     horizontalArrangement = Arrangement.spacedBy(14.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
@@ -234,10 +234,11 @@ private fun StatusTab(vm: GameViewModel, state: GameUiState) {
                             selectedIdx = (selectedIdx - 1 + unlockedHeroes.size) % unlockedHeroes.size
                         }
                     )
-                    GuofengThickText(
-                        text = "${if (isActive) "[出战]" else "[替补]"} ${def.name} · ${heroRt.level}级",
+                    Text(
+                        text = "${if (isActive) "【出战】" else "【替补】"} ${def.name} · Lv.${heroRt.level}",
                         fontSize = 16.sp,
-                        color = if (isActive) GuofengColors.ImperialGold else Color(0xFFF5EBD2)
+                        fontWeight = FontWeight.ExtraBold,
+                        color = if (isActive) Color(0xFF8F1E16) else Color(0xFF2B211A)
                     )
                     CroppedAssetImage(
                         assetPath = "xcj1_hd/img_17.png",

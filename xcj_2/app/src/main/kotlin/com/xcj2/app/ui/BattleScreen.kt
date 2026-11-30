@@ -571,14 +571,18 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
                     verticalAlignment = Alignment.Bottom
                 ) {
-                    // Left: Part 1 `proBG[0]` Hero Status Strip
+                    // Left: Part 1 `proBG[0]` Hero Status Strip — render spr_59_f10's ornate golden lattice silhouette natively!
                     Box(
                         modifier = Modifier
                             .weight(1.28f)
-                            .height(112.dp)
-                            .background(Color(0xD622160E), RoundedCornerShape(4.dp))
-                            .border(2.dp, GuofengColors.BevelOuter, RoundedCornerShape(4.dp))
-                            .border(1.dp, GuofengColors.BevelHighlight, RoundedCornerShape(4.dp))
+                            .height(114.dp)
+                            .then(
+                                if (barPanelBmp == null) {
+                                    Modifier
+                                        .background(Color(0xD416100C), RoundedCornerShape(6.dp))
+                                        .border(1.dp, Color(0xAAC7A86B), RoundedCornerShape(6.dp))
+                                } else Modifier
+                            )
                     ) {
                         if (barPanelBmp != null) {
                             Image(
@@ -586,11 +590,18 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                 contentDescription = null,
                                 contentScale = ContentScale.FillBounds,
                                 modifier = Modifier.matchParentSize(),
-                                alpha = 0.72f
+                                alpha = 0.96f
                             )
                         }
                         Row(
-                            modifier = Modifier.fillMaxSize().padding(horizontal = 8.dp, vertical = 6.dp),
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(
+                                    start = if (barPanelBmp != null) 22.dp else 8.dp,
+                                    end = if (barPanelBmp != null) 22.dp else 8.dp,
+                                    top = 9.dp,
+                                    bottom = 10.dp
+                                ),
                             horizontalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
                             battle.activeAllies.forEach { ally ->
@@ -601,17 +612,17 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                         .weight(1f)
                                         .fillMaxHeight()
                                         .background(
-                                            if (isAct) Color(0x885C3A16) else Color(0x6617100B),
-                                            RoundedCornerShape(3.dp)
+                                            if (isAct) Color(0x885C3A16) else Color(0x55120D0A),
+                                            RoundedCornerShape(4.dp)
                                         )
                                         .border(
-                                            width = if (isAct || isSelAlly) 1.5.dp else 1.dp,
+                                            width = if (isAct || isSelAlly) 1.2.dp else 0.7.dp,
                                             color = when {
                                                 isAct -> GuofengColors.ImperialGold
                                                 isSelAlly -> GuofengColors.JadeBright
-                                                else -> GuofengColors.BevelHighlight.copy(alpha = 0.45f)
+                                                else -> Color(0x66C7A86B)
                                             },
-                                            shape = RoundedCornerShape(3.dp)
+                                            shape = RoundedCornerShape(4.dp)
                                         )
                                         .clickable { selectedAllyId = ally.id }
                                         .padding(5.dp),
@@ -621,8 +632,8 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                     PortraitAvatar(
                                         portraitKey = ally.heroId?.let { "hero_$it" },
                                         fallbackLabel = ally.name,
-                                        modifier = Modifier.size(44.dp),
-                                        borderColor = if (isAct) GuofengColors.ImperialGold else GuofengColors.BevelHighlight,
+                                        modifier = Modifier.size(42.dp),
+                                        borderColor = if (isAct) GuofengColors.ImperialGold else Color(0xCCC7A86B),
                                         circle = true
                                     )
                                     Column(
@@ -646,12 +657,12 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                                 fontWeight = FontWeight.Bold
                                             )
                                         }
-                                        GuofengStatBar(ally.currentHp, ally.maxHp, GuofengBarKind.HP, height = 13.dp, showNumbers = true, modifier = Modifier.fillMaxWidth())
-                                        GuofengStatBar(ally.currentMp, ally.maxMp, GuofengBarKind.MP, height = 11.dp, showNumbers = true, modifier = Modifier.fillMaxWidth())
+                                        GuofengStatBar(ally.currentHp, ally.maxHp, GuofengBarKind.HP, height = 12.dp, showNumbers = true, modifier = Modifier.fillMaxWidth())
+                                        GuofengStatBar(ally.currentMp, ally.maxMp, GuofengBarKind.MP, height = 10.dp, showNumbers = true, modifier = Modifier.fillMaxWidth())
                                         val xxName = ally.equippedXingXiuId?.let { vm.db.xingXiu[it]?.name } ?: "未装星宿"
                                         Text(
                                             text = xxName,
-                                            color = GuofengColors.ImperialGold,
+                                            color = Color(0xFFF5D88B),
                                             fontSize = 9.sp,
                                             maxLines = 1
                                         )
@@ -661,18 +672,25 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                         }
                     }
 
-                    // Right: Part 1 Sculpted Radial Command Wheel (`spr_59_f5`) & Wood-Grid Subpanels
+                    // Right: Floating Part 1 Sculpted Radial Command Wheel (`spr_59_f4`, NO ugly box!) or Sleek Silk Subpanel
+                    val playerActor = if (isPlayerTurn) currentActor else null
+                    val floatingWheelMode = playerActor != null && !state.battleAutoMode && subPanel == BattleSubPanel.MAIN
                     Box(
                         modifier = Modifier
-                            .weight(0.98f)
-                            .heightIn(min = 112.dp, max = 148.dp)
-                            .background(Color(0xDC22160F), RoundedCornerShape(4.dp))
-                            .border(2.dp, GuofengColors.BevelOuter, RoundedCornerShape(4.dp))
-                            .border(1.dp, GuofengColors.BevelHighlight, RoundedCornerShape(4.dp))
-                            .padding(6.dp),
+                            .weight(0.96f)
+                            .heightIn(min = 114.dp, max = 144.dp)
+                            .then(
+                                if (floatingWheelMode) {
+                                    Modifier.padding(horizontal = 4.dp)
+                                } else {
+                                    Modifier
+                                        .background(Color(0xD816100C), RoundedCornerShape(6.dp))
+                                        .border(0.9.dp, Color(0xAAC7A86B), RoundedCornerShape(6.dp))
+                                        .padding(8.dp)
+                                }
+                            ),
                         contentAlignment = Alignment.Center
                     ) {
-                        val playerActor = if (isPlayerTurn) currentActor else null
                         if (playerActor == null) {
                             GuofengThickText(
                                 text = "敌方演武中……",
@@ -703,9 +721,9 @@ fun BattleScreen(vm: GameViewModel, state: GameUiState) {
                                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
-                                // Left side of command deck: Sculpted Part 1 Radial Command Wheel (`spr_59_f5.png`: Top=破/合, Left=技, Center=攻, Right=物, Bottom=星)
+                                // Floating Part 1 Radial Command Wheel (`spr_59_f4.png`: Top=破, Left=技, Center=攻, Right=物, Bottom=星)
                                 Box(
-                                    modifier = Modifier.size(128.dp),
+                                    modifier = Modifier.size(136.dp),
                                     contentAlignment = Alignment.Center
                                 ) {
                                     if (wheelBmp != null) {
