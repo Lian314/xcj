@@ -1235,9 +1235,27 @@ fun ShopScreen(vm: GameViewModel, state: GameUiState) {
                 items(shop.stockItemIds) { itemId ->
                     val cons = vm.db.consumables[itemId]
                     val mat = vm.db.materials[itemId]
-                    val name = cons?.name ?: mat?.name ?: itemId
-                    val desc = cons?.description ?: mat?.description ?: ""
-                    val price = cons?.buyPrice ?: mat?.buyPrice ?: 100
+                    val wpn = vm.db.weapons[itemId]
+                    val arm = vm.db.armorPieces[itemId]
+                    val name = cons?.name ?: mat?.name ?: wpn?.name ?: arm?.name ?: itemId
+                    val desc = when {
+                        cons != null -> cons.description
+                        mat != null -> mat.description
+                        wpn != null -> "【${wpn.weaponType.displayName} · T${wpn.tier}】需 Lv.${wpn.reqLevel}｜+9 附带神通 ${vm.db.statusEffects[wpn.plus9StatusId]?.name ?: wpn.plus9StatusId}"
+                        arm != null -> {
+                            val stats = buildList {
+                                if (arm.bonusHp > 0) add("气血+${arm.bonusHp}")
+                                if (arm.bonusMp > 0) add("真元+${arm.bonusMp}")
+                                if (arm.bonusPDef > 0) add("物防+${arm.bonusPDef}")
+                                if (arm.bonusMDef > 0) add("法防+${arm.bonusMDef}")
+                                if (arm.bonusSpd > 0) add("身法+${arm.bonusSpd}")
+                            }.joinToString(" ")
+                            "【${arm.slot.displayName}】需 Lv.${arm.reqLevel}｜$stats"
+                        }
+                        else -> ""
+                    }
+                    val price = cons?.buyPrice ?: mat?.buyPrice ?: wpn?.buyPrice ?: arm?.buyPrice ?: 100
+                    val ownedQty = state.worldState.inventory[itemId] ?: 0
                     GuofengScrollBanner(modifier = Modifier.fillMaxWidth()) {
                         Row(
                             modifier = Modifier.fillMaxWidth(),
@@ -1245,8 +1263,15 @@ fun ShopScreen(vm: GameViewModel, state: GameUiState) {
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Column(modifier = Modifier.weight(1f)) {
-                                Text("$name（$price 银两）", color = GuofengColors.InkDark, fontWeight = FontWeight.Bold, fontSize = 13.sp)
-                                Text(desc, color = GuofengColors.InkMid, fontSize = 11.sp)
+                                Text(
+                                    text = "$name（$price 银两）" + if (ownedQty > 0) "  ·  已持有×$ownedQty" else "",
+                                    color = GuofengColors.InkDark,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 13.sp
+                                )
+                                if (desc.isNotBlank()) {
+                                    Text(desc, color = GuofengColors.InkMid, fontSize = 11.sp)
+                                }
                             }
                             GuofengParchmentButton(
                                 label = "购入",

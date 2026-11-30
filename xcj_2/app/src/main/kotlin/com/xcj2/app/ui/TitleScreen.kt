@@ -1,5 +1,6 @@
 package com.xcj2.app.ui
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -45,14 +46,8 @@ fun TitleScreen(vm: GameViewModel, state: GameUiState) {
     val menuItems = remember(hasAnySave, state.saveSlots.size, state.metaProfile.unlockedEndings.size, state.bgmEnabled) {
         listOf(
             "开始新程" to { vm.startNewGame() },
-            (if (hasAnySave) "读取存档（${state.saveSlots.size}）" else "继续旅程（无档）") to {
-                if (hasAnySave) {
-                    if (state.saveSlots.size == 1) {
-                        vm.continueOrLoadSlot(state.saveSlots.keys.first())
-                    } else {
-                        showLoadSlotDialog = true
-                    }
-                }
+            (if (hasAnySave) "读取存档（${state.saveSlots.size}）" else "读取存档（空）") to {
+                showLoadSlotDialog = true
             },
             "前情速通" to { vm.setShowRecap(true) },
             "结局画廊（${state.metaProfile.unlockedEndings.size}/8）" to { vm.setShowEndingGallery(true) },
@@ -148,7 +143,7 @@ fun TitleScreen(vm: GameViewModel, state: GameUiState) {
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 menuItems.forEachIndexed { idx, (label, action) ->
-                    val enabled = !(idx == 1 && !hasAnySave)
+                    val enabled = true
                     val isFocused = idx == focusedIndex
                     Row(
                         modifier = Modifier
@@ -325,74 +320,118 @@ fun TitleScreen(vm: GameViewModel, state: GameUiState) {
             }
         }
 
-        // Load Save Slot Overlay (`img_41.png` + `img_701.png` Scroll Banners + Borderless Standing Portrait + `GuofengReturnButton`)
+        // Load Save Slot Overlay: faithful Part 1 archive layout (`cover_wide.png` + translucent center veil + centered `img_701.png` banners + top-right `img_12.png` return button)
         if (showLoadSlotDialog) {
-            val slots = remember(state.saveSlots) { state.saveSlots.values.sortedByDescending { it.savedAtEpochMs } }
-            val scrollBg = rememberAssetBitmap("xcj1_hd/img_41.png")
+            BackHandler { showLoadSlotDialog = false }
+            val slotIds = remember(state.saveSlots) {
+                val base = listOf("AUTO", "SLOT_1", "SLOT_2", "SLOT_3")
+                val extras = state.saveSlots.keys.filter { it !in base }.sorted()
+                base + extras
+            }
             Box(
                 modifier = Modifier
                     .fillMaxSize()
-                    .background(Color(0xD0120C08))
                     .clickable(enabled = true) {},
                 contentAlignment = Alignment.Center
             ) {
-                if (scrollBg != null) {
-                    Image(bitmap = scrollBg, contentDescription = null, contentScale = ContentScale.FillBounds, modifier = Modifier.fillMaxSize())
+                if (bgBitmap != null) {
+                    Image(
+                        bitmap = bgBitmap,
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize()
+                    )
                 }
-                Row(
+                // Part 1 translucent grey-ink center veil leaving left armillary & right heroine clear
+                Box(
                     modifier = Modifier
-                        .fillMaxSize()
+                        .fillMaxWidth(0.76f)
+                        .fillMaxHeight()
+                        .background(Color(0x8A4E5054))
+                )
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth(0.60f)
+                        .fillMaxHeight()
                         .windowInsetsPadding(WindowInsets.safeDrawing)
-                        .padding(start = 52.dp, end = 16.dp, top = 16.dp, bottom = 16.dp),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp),
-                    verticalAlignment = Alignment.CenterVertically
+                        .padding(vertical = 24.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center
                 ) {
-                    Column(modifier = Modifier.weight(1.35f).fillMaxHeight(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Text("读取旧梦存档", fontSize = 18.sp, fontWeight = FontWeight.ExtraBold, color = GuofengColors.CrimsonSeal)
-                        LazyColumn(
-                            modifier = Modifier.weight(1f),
-                            verticalArrangement = Arrangement.spacedBy(8.dp)
-                        ) {
-                            itemsIndexed(slots) { idx, meta ->
-                                GuofengScrollBanner(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    onClick = {
+                    LazyColumn(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        items(slotIds) { slotId ->
+                            val meta = state.saveSlots[slotId]
+                            val titleLabel = when (slotId) {
+                                "AUTO" -> "自动存档"
+                                "SLOT_1" -> "存档一"
+                                "SLOT_2" -> "存档二"
+                                "SLOT_3" -> "存档三"
+                                else -> "存档 ${slotId.removePrefix("SLOT_")}"
+                            }
+                            GuofengScrollBanner(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .heightIn(min = 68.dp)
+                                    .border(1.5.dp, Color(0xCC20242A)),
+                                contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp),
+                                onClick = if (meta != null) {
+                                    {
+                                        vm.audio.playSfx("sfx_2")
                                         showLoadSlotDialog = false
-                                        vm.continueOrLoadSlot(meta.slotId)
+                                        vm.continueOrLoadSlot(slotId)
                                     }
+                                } else null
+                            ) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.SpaceBetween,
+                                    verticalAlignment = Alignment.CenterVertically
                                 ) {
-                                    Row(
-                                        modifier = Modifier.fillMaxWidth(),
-                                        horizontalArrangement = Arrangement.SpaceBetween,
-                                        verticalAlignment = Alignment.CenterVertically
-                                    ) {
-                                        Column(modifier = Modifier.weight(1f)) {
+                                    Column(modifier = Modifier.weight(1f)) {
+                                        Text(
+                                            text = if (meta != null) "$titleLabel · ${meta.roomName}" else "$titleLabel（空）",
+                                            color = if (meta != null) GuofengColors.InkDark else GuofengColors.InkMuted,
+                                            fontWeight = FontWeight.Bold,
+                                            fontSize = 15.sp
+                                        )
+                                        if (meta != null) {
+                                            val mins = (meta.playTimeSeconds / 60L).coerceAtLeast(0L)
+                                            val hrs = mins / 60L
+                                            val remMin = mins % 60L
+                                            val timeText = if (hrs > 0) "${hrs}时${remMin}分" else "${remMin}分钟"
                                             Text(
-                                                text = "画卷 ${idx + 1} · ${meta.roomName}",
-                                                color = GuofengColors.InkDark,
-                                                fontWeight = FontWeight.Bold,
-                                                fontSize = 14.sp
-                                            )
-                                            Text(
-                                                text = "等级 ${meta.leadHeroLevel} ｜ 星宿 ${meta.xingXiuCount}/28",
+                                                text = "等级 ${meta.leadHeroLevel} ｜ 星宿 ${meta.xingXiuCount}/28 ｜ 历时 $timeText",
                                                 color = GuofengColors.InkMid,
                                                 fontSize = 12.sp
                                             )
                                         }
-                                        Text("启卷 ▶", color = GuofengColors.CrimsonSeal, fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                                    }
+                                    if (meta != null) {
+                                        Text(
+                                            text = "启卷 ▶",
+                                            color = GuofengColors.CrimsonSeal,
+                                            fontWeight = FontWeight.ExtraBold,
+                                            fontSize = 13.sp
+                                        )
                                     }
                                 }
                             }
                         }
                     }
-                    Box(modifier = Modifier.weight(0.65f).fillMaxHeight(), contentAlignment = Alignment.BottomEnd) {
-                        StandingPortraitImage(portraitKey = "hero_wanqing", fallbackLabel = "叶婉青", modifier = Modifier.fillMaxSize())
-                    }
                 }
                 GuofengReturnButton(
-                    onClick = { showLoadSlotDialog = false },
-                    size = 44.dp,
-                    modifier = Modifier.align(Alignment.TopEnd).windowInsetsPadding(WindowInsets.safeDrawing).padding(12.dp)
+                    onClick = {
+                        vm.audio.playSfx("sfx_1")
+                        showLoadSlotDialog = false
+                    },
+                    size = 48.dp,
+                    modifier = Modifier
+                        .align(Alignment.TopEnd)
+                        .windowInsetsPadding(WindowInsets.safeDrawing)
+                        .padding(14.dp)
                 )
             }
         }
