@@ -28,6 +28,13 @@ object AssetPortraitResolver {
                     "npc_suxinglan.png",
                     "npc_guci.png",
                     "npc_xingnian.png",
+                    "xx_xx14.png",
+                    "xx_xx15.png",
+                    "xx_xx16.png",
+                    "xx_xx17.png",
+                    "xx_xx18.png",
+                    "xx_xx19.png",
+                    "xx_xx20.png",
                     "title_starfall_bg.jpg",
                     "bg_battle_urban.jpg",
                     "bg_battle_night_market.jpg",
@@ -83,14 +90,14 @@ object AssetPortraitResolver {
             "xx_xx12", "xx12", "xx_12", "weituzhi" -> "legacy_ported/sprites/spr_169_f0.png"
             "xx_xx13", "xx13", "xx_13", "jiaomujiao" -> "legacy_ported/sprites/spr_170_f0.png"
 
-            // New 14 XingXiu (South Zhuque + North Xuanwu): XX14..XX27 -> Part 1 HD guardian/beast sprites
-            "xx_xx14", "xx14", "xx_14", "weiyueyan" -> "legacy_ported/sprites/spr_92_f0.png"
-            "xx_xx15", "xx15", "xx_15", "jingmuan" -> "legacy_ported/sprites/spr_96_f0.png"
-            "xx_xx16", "xx16", "xx_16", "shihuozhu" -> "legacy_ported/sprites/spr_120_f0.png"
-            "xx_xx17", "xx17", "xx_17", "yihuoshe" -> "legacy_ported/sprites/spr_93_f0.png"
-            "xx_xx18", "xx18", "xx_18", "doumuxie" -> "legacy_ported/sprites/spr_107_f0.png"
-            "xx_xx19", "xx19", "xx_19", "xingrima" -> "legacy_ported/sprites/spr_106_f0.png"
-            "xx_xx20", "xx20", "xx_20", "zhangyuelu" -> "legacy_ported/sprites/spr_91_f0.png"
+            // New 14 XingXiu (South Zhuque + North Xuanwu): XX14..XX20 bespoke transparent PNG cutouts, XX21..XX27 Part 1 HD sprites
+            "xx_xx14", "xx14", "xx_14", "weiyueyan" -> "art_generated/xx_xx14.png"
+            "xx_xx15", "xx15", "xx_15", "jingmuan" -> "art_generated/xx_xx15.png"
+            "xx_xx16", "xx16", "xx_16", "shihuozhu" -> "art_generated/xx_xx16.png"
+            "xx_xx17", "xx17", "xx_17", "yihuoshe" -> "art_generated/xx_xx17.png"
+            "xx_xx18", "xx18", "xx_18", "doumuxie" -> "art_generated/xx_xx18.png"
+            "xx_xx19", "xx19", "xx_19", "xingrima" -> "art_generated/xx_xx19.png"
+            "xx_xx20", "xx20", "xx_20", "zhangyuelu" -> "art_generated/xx_xx20.png"
             "xx_xx21", "xx21", "xx_21", "xurishu" -> "legacy_ported/sprites/spr_98_f0.png"
             "xx_xx22", "xx22", "xx_22", "bishuiyu" -> "legacy_ported/sprites/spr_121_f0.png"
             "xx_xx23", "xx23", "xx_23", "liutuzhang" -> "legacy_ported/sprites/spr_113_f0.png"

@@ -270,6 +270,12 @@ class CoreDataTest {
             assertEquals(expected, AssetPortraitResolver.resolvePortraitPath(npcKey))
             assertTrue(File(assetsDir, expected).exists(), "Missing $expected")
         }
+        (14..20).forEach { idx ->
+            val key = "xx_xx$idx"
+            val expected = "art_generated/$key.png"
+            assertEquals(expected, AssetPortraitResolver.resolvePortraitPath(key))
+            assertTrue(File(assetsDir, expected).exists(), "Missing bespoke XingXiu portrait $expected")
+        }
 
         db.xingXiu.values.forEach { xx ->
             val p1 = AssetPortraitResolver.resolvePortraitPath("xx_${xx.id.lowercase()}")
