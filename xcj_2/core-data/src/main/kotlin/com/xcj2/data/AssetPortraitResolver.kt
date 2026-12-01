@@ -35,6 +35,8 @@ object AssetPortraitResolver {
                     "xx_xx18.png",
                     "xx_xx19.png",
                     "xx_xx20.png",
+                    "xx_xx21.png",
+                    "xx_xx22.png",
                     "title_starfall_bg.jpg",
                     "bg_battle_urban.jpg",
                     "bg_battle_night_market.jpg",
@@ -90,7 +92,7 @@ object AssetPortraitResolver {
             "xx_xx12", "xx12", "xx_12", "weituzhi" -> "legacy_ported/sprites/spr_169_f0.png"
             "xx_xx13", "xx13", "xx_13", "jiaomujiao" -> "legacy_ported/sprites/spr_170_f0.png"
 
-            // New 14 XingXiu (South Zhuque + North Xuanwu): XX14..XX20 bespoke transparent PNG cutouts, XX21..XX27 Part 1 HD sprites
+            // New 14 XingXiu (South Zhuque + North Xuanwu): XX14..XX22 bespoke transparent PNG cutouts, XX23..XX27 Part 1 HD sprites
             "xx_xx14", "xx14", "xx_14", "weiyueyan" -> "art_generated/xx_xx14.png"
             "xx_xx15", "xx15", "xx_15", "jingmuan" -> "art_generated/xx_xx15.png"
             "xx_xx16", "xx16", "xx_16", "shihuozhu" -> "art_generated/xx_xx16.png"
@@ -98,8 +100,8 @@ object AssetPortraitResolver {
             "xx_xx18", "xx18", "xx_18", "doumuxie" -> "art_generated/xx_xx18.png"
             "xx_xx19", "xx19", "xx_19", "xingrima" -> "art_generated/xx_xx19.png"
             "xx_xx20", "xx20", "xx_20", "zhangyuelu" -> "art_generated/xx_xx20.png"
-            "xx_xx21", "xx21", "xx_21", "xurishu" -> "legacy_ported/sprites/spr_98_f0.png"
-            "xx_xx22", "xx22", "xx_22", "bishuiyu" -> "legacy_ported/sprites/spr_121_f0.png"
+            "xx_xx21", "xx21", "xx_21", "xurishu" -> "art_generated/xx_xx21.png"
+            "xx_xx22", "xx22", "xx_22", "bishuiyu" -> "art_generated/xx_xx22.png"
             "xx_xx23", "xx23", "xx_23", "liutuzhang" -> "legacy_ported/sprites/spr_113_f0.png"
             "xx_xx24", "xx24", "xx_24", "niujinniu" -> "legacy_ported/sprites/spr_95_f0.png"
             "xx_xx25", "xx25", "xx_25", "guijinyang" -> "legacy_ported/sprites/spr_118_f0.png"
