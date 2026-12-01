@@ -28,6 +28,10 @@ object AssetPortraitResolver {
                     "npc_suxinglan.png",
                     "npc_guci.png",
                     "npc_xingnian.png",
+                    "npc_wangruoli.png",
+                    "npc_laolu.png",
+                    "npc_yanluo.png",
+                    "npc_foxking.png",
                     "xx_xx14.png",
                     "xx_xx15.png",
                     "xx_xx16.png",
@@ -40,6 +44,8 @@ object AssetPortraitResolver {
                     "xx_xx23.png",
                     "xx_xx24.png",
                     "xx_xx25.png",
+                    "xx_xx26.png",
+                    "xx_xx27.png",
                     "title_starfall_bg.jpg",
                     "bg_battle_urban.jpg",
                     "bg_battle_night_market.jpg",
@@ -71,11 +77,12 @@ object AssetPortraitResolver {
             "npc_emperor", "emperor", "xiandi" -> "legacy_ported/sprites/spr_151_f0.png"
             "npc_queen", "queen", "xiwangmu" -> "legacy_ported/sprites/spr_155_f0.png"
             "npc_qingning", "qingning", "huqingning" -> "legacy_ported/sprites/spr_154_f0.png"
-            "npc_wangruoli", "wangruoli" -> "legacy_ported/sprites/spr_154_f0.png"
+            "npc_wangruoli", "wangruoli" -> "art_generated/npc_wangruoli.png"
             "npc_qiuyuelan", "qiuyuelan" -> "legacy_ported/sprites/spr_156_f0.png"
             "npc_xuanmingzi", "xuanmingzi" -> "legacy_ported/sprites/spr_152_f0.png"
-            "npc_laolu", "laolu" -> "legacy_ported/sprites/spr_152_f0.png"
-            "foxking", "npc_foxking", "yanluo", "npc_yanluo" -> "legacy_ported/sprites/spr_151_f0.png"
+            "npc_laolu", "laolu" -> "art_generated/npc_laolu.png"
+            "foxking", "npc_foxking" -> "art_generated/npc_foxking.png"
+            "yanluo", "npc_yanluo" -> "art_generated/npc_yanluo.png"
             "npc_clerk", "clerk", "npc_lurenjia", "lurenjia" -> "legacy_ported/sprites/spr_153_f0.png"
             "npc_xingnian", "xingnian" -> "art_generated/npc_xingnian.png"
 
@@ -95,7 +102,7 @@ object AssetPortraitResolver {
             "xx_xx12", "xx12", "xx_12", "weituzhi" -> "legacy_ported/sprites/spr_169_f0.png"
             "xx_xx13", "xx13", "xx_13", "jiaomujiao" -> "legacy_ported/sprites/spr_170_f0.png"
 
-            // New 14 XingXiu (South Zhuque + North Xuanwu): XX14..XX25 bespoke transparent PNG cutouts, XX26..XX27 Part 1 HD sprites
+            // New 14 XingXiu (South Zhuque + North Xuanwu): 100% bespoke transparent PNG cutouts (XX14..XX27)
             "xx_xx14", "xx14", "xx_14", "weiyueyan" -> "art_generated/xx_xx14.png"
             "xx_xx15", "xx15", "xx_15", "jingmuan" -> "art_generated/xx_xx15.png"
             "xx_xx16", "xx16", "xx_16", "shihuozhu" -> "art_generated/xx_xx16.png"
@@ -108,8 +115,8 @@ object AssetPortraitResolver {
             "xx_xx23", "xx23", "xx_23", "liutuzhang" -> "art_generated/xx_xx23.png"
             "xx_xx24", "xx24", "xx_24", "niujinniu" -> "art_generated/xx_xx24.png"
             "xx_xx25", "xx25", "xx_25", "guijinyang" -> "art_generated/xx_xx25.png"
-            "xx_xx26", "xx26", "xx_26", "nutufu" -> "legacy_ported/sprites/spr_102_f0.png"
-            "xx_xx27", "xx27", "xx_27", "zhenshuiyin" -> "legacy_ported/sprites/spr_94_f0.png"
+            "xx_xx26", "xx26", "xx_26", "nutufu" -> "art_generated/xx_xx26.png"
+            "xx_xx27", "xx27", "xx_27", "zhenshuiyin" -> "art_generated/xx_xx27.png"
 
             else -> null
         }

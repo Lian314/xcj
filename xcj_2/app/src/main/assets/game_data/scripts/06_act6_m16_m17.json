@@ -114,7 +114,7 @@
       {
         "op": "SAY",
         "speaker": "九尾狐王·胡翌晨",
-        "portrait": "npc_laolu",
+        "portrait": "npc_foxking",
         "emotion": "normal",
         "side": "RIGHT",
         "text": "惜雨、清凝……咳咳，你们不该来涉险的……可看到外孙女身旁有这么多鲜活重义的同伴，外祖父这把老骨头倒也值了！"
@@ -172,7 +172,7 @@
       {
         "op": "SAY",
         "speaker": "九尾狐王·胡翌晨",
-        "portrait": "npc_laolu",
+        "portrait": "npc_foxking",
         "emotion": "happy",
         "side": "RIGHT",
         "text": "好啊……好啊！九尾一族忍辱多年，今日终于扬眉吐气！方天涯，星辰界与现世的未来，就托付给你们年轻人了！"

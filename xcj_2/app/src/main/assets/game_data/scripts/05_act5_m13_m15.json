@@ -327,7 +327,7 @@
       {
         "op": "SAY",
         "speaker": "阎罗王",
-        "portrait": "npc_laolu",
+        "portrait": "npc_yanluo",
         "emotion": "angry",
         "side": "RIGHT",
         "text": "早就看西王母那帮越权指手画脚的官僚不顺眼了！今天本王亲自盖下「特批双生转世红章」——轩明子，即刻转生江海现世！"
@@ -391,7 +391,7 @@
       {
         "op": "SAY",
         "speaker": "阎罗王",
-        "portrait": "npc_laolu",
+        "portrait": "npc_yanluo",
         "emotion": "normal",
         "side": "RIGHT",
         "text": "小子，看在你们帮地府清了天庭毒瘤的份上，老夫多问一句——你手里要不要顺带走一份「幽冥逆天留魂契」，强行把故人魂魄留在身边？"
@@ -427,7 +427,7 @@
               {
                 "op": "SAY",
                 "speaker": "阎罗王",
-                "portrait": "npc_laolu",
+                "portrait": "npc_yanluo",
                 "emotion": "happy",
                 "side": "RIGHT",
                 "text": "哈哈哈哈好小子，通透！比天上那群怕死怕到魔怔的老神仙强一万倍！"
@@ -461,7 +461,7 @@
               {
                 "op": "SAY",
                 "speaker": "阎罗王",
-                "portrait": "npc_laolu",
+                "portrait": "npc_yanluo",
                 "emotion": "deadpan",
                 "side": "RIGHT",
                 "text": "……执念太重往往会变成你最讨厌的模样。罢了，契约收回，去面对你的宿命吧。"
