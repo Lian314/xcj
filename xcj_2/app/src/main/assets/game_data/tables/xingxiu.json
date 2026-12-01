@@ -775,7 +775,7 @@
     "name": "牛金牛",
     "palace": "NORTH_XUANWU",
     "legacySpriteId": null,
-    "modernPortrait": "art_generated/xx_xx24.jpg",
+    "modernPortrait": "art_generated/xx_xx24.png",
     "modernTitle": "粉碎打卡机的996觉醒黄牛",
     "apCostPerBattle": 44,
     "activeSkillId": "SK_XX_24",

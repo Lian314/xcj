@@ -270,7 +270,7 @@ class CoreDataTest {
             assertEquals(expected, AssetPortraitResolver.resolvePortraitPath(npcKey))
             assertTrue(File(assetsDir, expected).exists(), "Missing $expected")
         }
-        (14..22).forEach { idx ->
+        ((14..22) + listOf(24)).forEach { idx ->
             val key = "xx_xx$idx"
             val expected = "art_generated/$key.png"
             assertEquals(expected, AssetPortraitResolver.resolvePortraitPath(key))
